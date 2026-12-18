@@ -1,0 +1,6 @@
+{"id":"880001","name":"示例酒店·中原路店","cityName":"郑州","address":"郑州市中原区示例路88号","star":"4","score":"4.8","comments":"320","price":"399","url":"https://example.test/hotel/880001","sourceBatch":"示例名单"}
+{"id":"880002","name":"示例酒店·金水店","cityName":"郑州","address":"郑州市金水区示例路66号","star":"5","score":"4.9","comments":"1280","price":"529","url":"https://example.test/hotel/880002","sourceBatch":"示例名单"}
+{"id":"880003","name":"示例酒店·洛河店","cityName":"洛阳","address":"洛阳市洛龙区示例路1号","star":"4","score":"4.6","comments":"86","price":"268","url":"https://example.test/hotel/880003","sourceBatch":"示例名单"}
+{"id":"880004","name":"示例酒店·曲江店","cityName":"西安","address":"西安市雁塔区示例路9号","star":"5","score":"4.7","comments":"410","price":"488","url":"https://example.test/hotel/880004","sourceBatch":"示例名单"}
+{"id":"880005","name":"示例酒店·二七店","cityName":"郑州","address":"郑州市二七区示例路20号","sourceBatch":"示例名单"}
+{"id":"880006","name":"示例酒店·高新店","cityName":"郑州","address":"郑州市高新区示例路100号","star":"3","score":"4.3","comments":"12","price":"199","url":"https://example.test/hotel/880006","sourceBatch":"示例名单"}

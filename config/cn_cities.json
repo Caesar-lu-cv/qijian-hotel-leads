@@ -1,0 +1,11207 @@
+[
+  {
+    "name": "北京",
+    "cityId": "1",
+    "province": "北京"
+  },
+  {
+    "name": "天津",
+    "cityId": "3",
+    "province": "天津"
+  },
+  {
+    "name": "石家庄",
+    "cityId": "428",
+    "province": "河北"
+  },
+  {
+    "name": "唐山",
+    "cityId": "468",
+    "province": "河北"
+  },
+  {
+    "name": "秦皇岛",
+    "cityId": "147",
+    "province": "河北"
+  },
+  {
+    "name": "邯郸",
+    "cityId": "275",
+    "province": "河北"
+  },
+  {
+    "name": "邢台",
+    "cityId": "21842",
+    "province": "河北"
+  },
+  {
+    "name": "保定",
+    "cityId": "185",
+    "province": "河北"
+  },
+  {
+    "name": "张家口",
+    "cityId": "550",
+    "province": "河北"
+  },
+  {
+    "name": "承德",
+    "cityId": "21919",
+    "province": "河北"
+  },
+  {
+    "name": "沧州",
+    "cityId": "216",
+    "province": "河北"
+  },
+  {
+    "name": "廊坊",
+    "cityId": "340",
+    "province": "河北"
+  },
+  {
+    "name": "衡水",
+    "cityId": "290",
+    "province": "河北"
+  },
+  {
+    "name": "隆化",
+    "cityId": "373",
+    "province": "河北"
+  },
+  {
+    "name": "兴隆",
+    "cityId": "499",
+    "province": "河北"
+  },
+  {
+    "name": "青",
+    "cityId": "502",
+    "province": "河北"
+  },
+  {
+    "name": "遵化",
+    "cityId": "545",
+    "province": "河北"
+  },
+  {
+    "name": "吴桥",
+    "cityId": "887",
+    "province": "河北"
+  },
+  {
+    "name": "辛集",
+    "cityId": "905",
+    "province": "河北"
+  },
+  {
+    "name": "沙河",
+    "cityId": "949",
+    "province": "河北"
+  },
+  {
+    "name": "昌黎",
+    "cityId": "1052",
+    "province": "河北"
+  },
+  {
+    "name": "霸州",
+    "cityId": "1068",
+    "province": "河北"
+  },
+  {
+    "name": "任丘",
+    "cityId": "1069",
+    "province": "河北"
+  },
+  {
+    "name": "肃宁",
+    "cityId": "1070",
+    "province": "河北"
+  },
+  {
+    "name": "定州",
+    "cityId": "1090",
+    "province": "河北"
+  },
+  {
+    "name": "平泉",
+    "cityId": "1118",
+    "province": "河北"
+  },
+  {
+    "name": "涉",
+    "cityId": "1221",
+    "province": "河北"
+  },
+  {
+    "name": "临西",
+    "cityId": "1306",
+    "province": "河北"
+  },
+  {
+    "name": "滦平",
+    "cityId": "1485",
+    "province": "河北"
+  },
+  {
+    "name": "高碑店",
+    "cityId": "1501",
+    "province": "河北"
+  },
+  {
+    "name": "涞源",
+    "cityId": "1522",
+    "province": "河北"
+  },
+  {
+    "name": "安平",
+    "cityId": "1575",
+    "province": "河北"
+  },
+  {
+    "name": "三河",
+    "cityId": "1632",
+    "province": "河北"
+  },
+  {
+    "name": "玉田",
+    "cityId": "1633",
+    "province": "河北"
+  },
+  {
+    "name": "定兴",
+    "cityId": "1980",
+    "province": "河北"
+  },
+  {
+    "name": "望都",
+    "cityId": "1987",
+    "province": "河北"
+  },
+  {
+    "name": "新乐",
+    "cityId": "1991",
+    "province": "河北"
+  },
+  {
+    "name": "正定",
+    "cityId": "1993",
+    "province": "河北"
+  },
+  {
+    "name": "元氏",
+    "cityId": "1996",
+    "province": "河北"
+  },
+  {
+    "name": "高邑",
+    "cityId": "1997",
+    "province": "河北"
+  },
+  {
+    "name": "临城",
+    "cityId": "1999",
+    "province": "河北"
+  },
+  {
+    "name": "隆尧",
+    "cityId": "2000",
+    "province": "河北"
+  },
+  {
+    "name": "武安",
+    "cityId": "2033",
+    "province": "河北"
+  },
+  {
+    "name": "迁安",
+    "cityId": "2230",
+    "province": "河北"
+  },
+  {
+    "name": "卢龙",
+    "cityId": "2232",
+    "province": "河北"
+  },
+  {
+    "name": "香河",
+    "cityId": "4132",
+    "province": "河北"
+  },
+  {
+    "name": "涿州",
+    "cityId": "7605",
+    "province": "河北"
+  },
+  {
+    "name": "泊头",
+    "cityId": "7629",
+    "province": "河北"
+  },
+  {
+    "name": "黄骅",
+    "cityId": "7644",
+    "province": "河北"
+  },
+  {
+    "name": "乐亭",
+    "cityId": "7688",
+    "province": "河北"
+  },
+  {
+    "name": "盐山",
+    "cityId": "7733",
+    "province": "河北"
+  },
+  {
+    "name": "河间",
+    "cityId": "7759",
+    "province": "河北"
+  },
+  {
+    "name": "沽源",
+    "cityId": "7840",
+    "province": "河北"
+  },
+  {
+    "name": "怀安",
+    "cityId": "20841",
+    "province": "河北"
+  },
+  {
+    "name": "鸡泽",
+    "cityId": "20842",
+    "province": "河北"
+  },
+  {
+    "name": "康保",
+    "cityId": "20850",
+    "province": "河北"
+  },
+  {
+    "name": "博野",
+    "cityId": "20875",
+    "province": "河北"
+  },
+  {
+    "name": "柏乡",
+    "cityId": "20904",
+    "province": "河北"
+  },
+  {
+    "name": "曲周",
+    "cityId": "20908",
+    "province": "河北"
+  },
+  {
+    "name": "宁晋",
+    "cityId": "20918",
+    "province": "河北"
+  },
+  {
+    "name": "灵寿",
+    "cityId": "20954",
+    "province": "河北"
+  },
+  {
+    "name": "饶阳",
+    "cityId": "20959",
+    "province": "河北"
+  },
+  {
+    "name": "魏",
+    "cityId": "20962",
+    "province": "河北"
+  },
+  {
+    "name": "晋州",
+    "cityId": "20990",
+    "province": "河北"
+  },
+  {
+    "name": "大名",
+    "cityId": "20997",
+    "province": "河北"
+  },
+  {
+    "name": "景",
+    "cityId": "21004",
+    "province": "河北"
+  },
+  {
+    "name": "巨鹿",
+    "cityId": "21013",
+    "province": "河北"
+  },
+  {
+    "name": "沧",
+    "cityId": "21042",
+    "province": "河北"
+  },
+  {
+    "name": "雄",
+    "cityId": "21060",
+    "province": "河北"
+  },
+  {
+    "name": "涞水",
+    "cityId": "21089",
+    "province": "河北"
+  },
+  {
+    "name": "肥乡",
+    "cityId": "21144",
+    "province": "河北"
+  },
+  {
+    "name": "蔚",
+    "cityId": "21152",
+    "province": "河北"
+  },
+  {
+    "name": "阳原",
+    "cityId": "21153",
+    "province": "河北"
+  },
+  {
+    "name": "南皮",
+    "cityId": "21161",
+    "province": "河北"
+  },
+  {
+    "name": "枣强",
+    "cityId": "21253",
+    "province": "河北"
+  },
+  {
+    "name": "唐",
+    "cityId": "21258",
+    "province": "河北"
+  },
+  {
+    "name": "永清",
+    "cityId": "21275",
+    "province": "河北"
+  },
+  {
+    "name": "广平",
+    "cityId": "21307",
+    "province": "河北"
+  },
+  {
+    "name": "易",
+    "cityId": "21312",
+    "province": "河北"
+  },
+  {
+    "name": "武强",
+    "cityId": "21322",
+    "province": "河北"
+  },
+  {
+    "name": "迁西",
+    "cityId": "21330",
+    "province": "河北"
+  },
+  {
+    "name": "顺平",
+    "cityId": "21333",
+    "province": "河北"
+  },
+  {
+    "name": "广宗",
+    "cityId": "21359",
+    "province": "河北"
+  },
+  {
+    "name": "万全",
+    "cityId": "21425",
+    "province": "河北"
+  },
+  {
+    "name": "馆陶",
+    "cityId": "21448",
+    "province": "河北"
+  },
+  {
+    "name": "赞皇",
+    "cityId": "21485",
+    "province": "河北"
+  },
+  {
+    "name": "文安",
+    "cityId": "21490",
+    "province": "河北"
+  },
+  {
+    "name": "阜城",
+    "cityId": "21497",
+    "province": "河北"
+  },
+  {
+    "name": "蠡",
+    "cityId": "21553",
+    "province": "河北"
+  },
+  {
+    "name": "平乡",
+    "cityId": "21559",
+    "province": "河北"
+  },
+  {
+    "name": "深泽",
+    "cityId": "21587",
+    "province": "河北"
+  },
+  {
+    "name": "固安",
+    "cityId": "21601",
+    "province": "河北"
+  },
+  {
+    "name": "武邑",
+    "cityId": "21617",
+    "province": "河北"
+  },
+  {
+    "name": "献",
+    "cityId": "21624",
+    "province": "河北"
+  },
+  {
+    "name": "高阳",
+    "cityId": "21627",
+    "province": "河北"
+  },
+  {
+    "name": "成安",
+    "cityId": "21640",
+    "province": "河北"
+  },
+  {
+    "name": "东光",
+    "cityId": "21646",
+    "province": "河北"
+  },
+  {
+    "name": "磁",
+    "cityId": "21707",
+    "province": "河北"
+  },
+  {
+    "name": "威",
+    "cityId": "21738",
+    "province": "河北"
+  },
+  {
+    "name": "赵",
+    "cityId": "21750",
+    "province": "河北"
+  },
+  {
+    "name": "涿鹿",
+    "cityId": "21757",
+    "province": "河北"
+  },
+  {
+    "name": "赤城",
+    "cityId": "21758",
+    "province": "河北"
+  },
+  {
+    "name": "邱",
+    "cityId": "21767",
+    "province": "河北"
+  },
+  {
+    "name": "井陉",
+    "cityId": "21769",
+    "province": "河北"
+  },
+  {
+    "name": "滦南",
+    "cityId": "21784",
+    "province": "河北"
+  },
+  {
+    "name": "张北",
+    "cityId": "21790",
+    "province": "河北"
+  },
+  {
+    "name": "无极",
+    "cityId": "21799",
+    "province": "河北"
+  },
+  {
+    "name": "内丘",
+    "cityId": "21819",
+    "province": "河北"
+  },
+  {
+    "name": "怀来",
+    "cityId": "21858",
+    "province": "河北"
+  },
+  {
+    "name": "临漳",
+    "cityId": "21867",
+    "province": "河北"
+  },
+  {
+    "name": "故城",
+    "cityId": "21870",
+    "province": "河北"
+  },
+  {
+    "name": "容城",
+    "cityId": "21872",
+    "province": "河北"
+  },
+  {
+    "name": "阜平",
+    "cityId": "21881",
+    "province": "河北"
+  },
+  {
+    "name": "尚义",
+    "cityId": "21887",
+    "province": "河北"
+  },
+  {
+    "name": "海兴",
+    "cityId": "21893",
+    "province": "河北"
+  },
+  {
+    "name": "深州",
+    "cityId": "21897",
+    "province": "河北"
+  },
+  {
+    "name": "安新",
+    "cityId": "21900",
+    "province": "河北"
+  },
+  {
+    "name": "新河",
+    "cityId": "21906",
+    "province": "河北"
+  },
+  {
+    "name": "安国",
+    "cityId": "21908",
+    "province": "河北"
+  },
+  {
+    "name": "行唐",
+    "cityId": "21917",
+    "province": "河北"
+  },
+  {
+    "name": "曲阳",
+    "cityId": "21964",
+    "province": "河北"
+  },
+  {
+    "name": "南宫",
+    "cityId": "21969",
+    "province": "河北"
+  },
+  {
+    "name": "大城",
+    "cityId": "22005",
+    "province": "河北"
+  },
+  {
+    "name": "太原",
+    "cityId": "105",
+    "province": "山西"
+  },
+  {
+    "name": "大同",
+    "cityId": "136",
+    "province": "山西"
+  },
+  {
+    "name": "阳泉",
+    "cityId": "907",
+    "province": "山西"
+  },
+  {
+    "name": "长治",
+    "cityId": "137",
+    "province": "山西"
+  },
+  {
+    "name": "晋城",
+    "cityId": "1092",
+    "province": "山西"
+  },
+  {
+    "name": "朔州",
+    "cityId": "1317",
+    "province": "山西"
+  },
+  {
+    "name": "晋中",
+    "cityId": "1453",
+    "province": "山西"
+  },
+  {
+    "name": "运城",
+    "cityId": "140",
+    "province": "山西"
+  },
+  {
+    "name": "忻州",
+    "cityId": "513",
+    "province": "山西"
+  },
+  {
+    "name": "临汾",
+    "cityId": "139",
+    "province": "山西"
+  },
+  {
+    "name": "吕梁",
+    "cityId": "7631",
+    "province": "山西"
+  },
+  {
+    "name": "平遥",
+    "cityId": "104",
+    "province": "山西"
+  },
+  {
+    "name": "灵石",
+    "cityId": "134",
+    "province": "山西"
+  },
+  {
+    "name": "介休",
+    "cityId": "135",
+    "province": "山西"
+  },
+  {
+    "name": "浑源",
+    "cityId": "557",
+    "province": "山西"
+  },
+  {
+    "name": "寿阳",
+    "cityId": "908",
+    "province": "山西"
+  },
+  {
+    "name": "侯马",
+    "cityId": "1095",
+    "province": "山西"
+  },
+  {
+    "name": "永济",
+    "cityId": "1315",
+    "province": "山西"
+  },
+  {
+    "name": "岢岚",
+    "cityId": "1316",
+    "province": "山西"
+  },
+  {
+    "name": "怀仁",
+    "cityId": "1509",
+    "province": "山西"
+  },
+  {
+    "name": "宁武",
+    "cityId": "1510",
+    "province": "山西"
+  },
+  {
+    "name": "原平",
+    "cityId": "1511",
+    "province": "山西"
+  },
+  {
+    "name": "灵丘",
+    "cityId": "1523",
+    "province": "山西"
+  },
+  {
+    "name": "代",
+    "cityId": "1524",
+    "province": "山西"
+  },
+  {
+    "name": "古交",
+    "cityId": "1550",
+    "province": "山西"
+  },
+  {
+    "name": "榆社",
+    "cityId": "1964",
+    "province": "山西"
+  },
+  {
+    "name": "武乡",
+    "cityId": "1968",
+    "province": "山西"
+  },
+  {
+    "name": "沁",
+    "cityId": "1971",
+    "province": "山西"
+  },
+  {
+    "name": "襄垣",
+    "cityId": "1976",
+    "province": "山西"
+  },
+  {
+    "name": "黎城",
+    "cityId": "2036",
+    "province": "山西"
+  },
+  {
+    "name": "高平",
+    "cityId": "2057",
+    "province": "山西"
+  },
+  {
+    "name": "永和",
+    "cityId": "2351",
+    "province": "山西"
+  },
+  {
+    "name": "襄汾",
+    "cityId": "2882",
+    "province": "山西"
+  },
+  {
+    "name": "闻喜",
+    "cityId": "2886",
+    "province": "山西"
+  },
+  {
+    "name": "孝义",
+    "cityId": "3934",
+    "province": "山西"
+  },
+  {
+    "name": "蒲",
+    "cityId": "3936",
+    "province": "山西"
+  },
+  {
+    "name": "阳城",
+    "cityId": "4131",
+    "province": "山西"
+  },
+  {
+    "name": "平定",
+    "cityId": "7552",
+    "province": "山西"
+  },
+  {
+    "name": "汾阳",
+    "cityId": "7604",
+    "province": "山西"
+  },
+  {
+    "name": "右玉",
+    "cityId": "7702",
+    "province": "山西"
+  },
+  {
+    "name": "河津",
+    "cityId": "7772",
+    "province": "山西"
+  },
+  {
+    "name": "吉",
+    "cityId": "20808",
+    "province": "山西"
+  },
+  {
+    "name": "柳林",
+    "cityId": "20826",
+    "province": "山西"
+  },
+  {
+    "name": "安泽",
+    "cityId": "20844",
+    "province": "山西"
+  },
+  {
+    "name": "夏",
+    "cityId": "20902",
+    "province": "山西"
+  },
+  {
+    "name": "石楼",
+    "cityId": "20945",
+    "province": "山西"
+  },
+  {
+    "name": "盂",
+    "cityId": "20950",
+    "province": "山西"
+  },
+  {
+    "name": "古",
+    "cityId": "20984",
+    "province": "山西"
+  },
+  {
+    "name": "岚",
+    "cityId": "20994",
+    "province": "山西"
+  },
+  {
+    "name": "新绛",
+    "cityId": "21032",
+    "province": "山西"
+  },
+  {
+    "name": "应",
+    "cityId": "21041",
+    "province": "山西"
+  },
+  {
+    "name": "绛",
+    "cityId": "21047",
+    "province": "山西"
+  },
+  {
+    "name": "洪洞",
+    "cityId": "21066",
+    "province": "山西"
+  },
+  {
+    "name": "临猗",
+    "cityId": "21078",
+    "province": "山西"
+  },
+  {
+    "name": "长子",
+    "cityId": "21083",
+    "province": "山西"
+  },
+  {
+    "name": "阳曲",
+    "cityId": "21097",
+    "province": "山西"
+  },
+  {
+    "name": "定襄",
+    "cityId": "21113",
+    "province": "山西"
+  },
+  {
+    "name": "中阳",
+    "cityId": "21119",
+    "province": "山西"
+  },
+  {
+    "name": "交城",
+    "cityId": "21170",
+    "province": "山西"
+  },
+  {
+    "name": "沁源",
+    "cityId": "21175",
+    "province": "山西"
+  },
+  {
+    "name": "陵川",
+    "cityId": "21188",
+    "province": "山西"
+  },
+  {
+    "name": "天镇",
+    "cityId": "21209",
+    "province": "山西"
+  },
+  {
+    "name": "五台",
+    "cityId": "21210",
+    "province": "山西"
+  },
+  {
+    "name": "霍州",
+    "cityId": "21212",
+    "province": "山西"
+  },
+  {
+    "name": "昔阳",
+    "cityId": "21260",
+    "province": "山西"
+  },
+  {
+    "name": "左权",
+    "cityId": "21279",
+    "province": "山西"
+  },
+  {
+    "name": "芮城",
+    "cityId": "21298",
+    "province": "山西"
+  },
+  {
+    "name": "浮山",
+    "cityId": "21326",
+    "province": "山西"
+  },
+  {
+    "name": "大宁",
+    "cityId": "21352",
+    "province": "山西"
+  },
+  {
+    "name": "山阴",
+    "cityId": "21371",
+    "province": "山西"
+  },
+  {
+    "name": "娄烦",
+    "cityId": "21377",
+    "province": "山西"
+  },
+  {
+    "name": "壶关",
+    "cityId": "21397",
+    "province": "山西"
+  },
+  {
+    "name": "乡宁",
+    "cityId": "21413",
+    "province": "山西"
+  },
+  {
+    "name": "五寨",
+    "cityId": "21426",
+    "province": "山西"
+  },
+  {
+    "name": "文水",
+    "cityId": "21449",
+    "province": "山西"
+  },
+  {
+    "name": "汾西",
+    "cityId": "21457",
+    "province": "山西"
+  },
+  {
+    "name": "临",
+    "cityId": "21467",
+    "province": "山西"
+  },
+  {
+    "name": "神池",
+    "cityId": "21503",
+    "province": "山西"
+  },
+  {
+    "name": "祁",
+    "cityId": "21511",
+    "province": "山西"
+  },
+  {
+    "name": "翼城",
+    "cityId": "21513",
+    "province": "山西"
+  },
+  {
+    "name": "垣曲",
+    "cityId": "21522",
+    "province": "山西"
+  },
+  {
+    "name": "曲沃",
+    "cityId": "21563",
+    "province": "山西"
+  },
+  {
+    "name": "泽州",
+    "cityId": "21579",
+    "province": "山西"
+  },
+  {
+    "name": "保德",
+    "cityId": "21615",
+    "province": "山西"
+  },
+  {
+    "name": "左云",
+    "cityId": "21673",
+    "province": "山西"
+  },
+  {
+    "name": "河曲",
+    "cityId": "21692",
+    "province": "山西"
+  },
+  {
+    "name": "静乐",
+    "cityId": "21724",
+    "province": "山西"
+  },
+  {
+    "name": "沁水",
+    "cityId": "21754",
+    "province": "山西"
+  },
+  {
+    "name": "清徐",
+    "cityId": "21786",
+    "province": "山西"
+  },
+  {
+    "name": "偏关",
+    "cityId": "21833",
+    "province": "山西"
+  },
+  {
+    "name": "太谷",
+    "cityId": "21860",
+    "province": "山西"
+  },
+  {
+    "name": "交口",
+    "cityId": "21874",
+    "province": "山西"
+  },
+  {
+    "name": "阳高",
+    "cityId": "21879",
+    "province": "山西"
+  },
+  {
+    "name": "平陆",
+    "cityId": "21891",
+    "province": "山西"
+  },
+  {
+    "name": "隰",
+    "cityId": "21905",
+    "province": "山西"
+  },
+  {
+    "name": "广灵",
+    "cityId": "21924",
+    "province": "山西"
+  },
+  {
+    "name": "方山",
+    "cityId": "21935",
+    "province": "山西"
+  },
+  {
+    "name": "万荣",
+    "cityId": "21944",
+    "province": "山西"
+  },
+  {
+    "name": "兴",
+    "cityId": "21957",
+    "province": "山西"
+  },
+  {
+    "name": "稷山",
+    "cityId": "21995",
+    "province": "山西"
+  },
+  {
+    "name": "平顺",
+    "cityId": "21997",
+    "province": "山西"
+  },
+  {
+    "name": "繁峙",
+    "cityId": "22027",
+    "province": "山西"
+  },
+  {
+    "name": "和顺",
+    "cityId": "22034",
+    "province": "山西"
+  },
+  {
+    "name": "呼和浩特",
+    "cityId": "103",
+    "province": "内蒙古"
+  },
+  {
+    "name": "包头",
+    "cityId": "141",
+    "province": "内蒙古"
+  },
+  {
+    "name": "乌海",
+    "cityId": "1133",
+    "province": "内蒙古"
+  },
+  {
+    "name": "赤峰",
+    "cityId": "202",
+    "province": "内蒙古"
+  },
+  {
+    "name": "通辽",
+    "cityId": "458",
+    "province": "内蒙古"
+  },
+  {
+    "name": "鄂尔多斯",
+    "cityId": "3976",
+    "province": "内蒙古"
+  },
+  {
+    "name": "呼伦贝尔",
+    "cityId": "4255",
+    "province": "内蒙古"
+  },
+  {
+    "name": "巴彦淖尔",
+    "cityId": "3887",
+    "province": "内蒙古"
+  },
+  {
+    "name": "乌兰察布",
+    "cityId": "7518",
+    "province": "内蒙古"
+  },
+  {
+    "name": "兴安",
+    "cityId": "21021",
+    "province": "内蒙古"
+  },
+  {
+    "name": "锡林郭勒",
+    "cityId": "7576",
+    "province": "内蒙古"
+  },
+  {
+    "name": "阿拉善",
+    "cityId": "7548",
+    "province": "内蒙古"
+  },
+  {
+    "name": "乌兰浩特",
+    "cityId": "484",
+    "province": "内蒙古"
+  },
+  {
+    "name": "锡林浩特",
+    "cityId": "500",
+    "province": "内蒙古"
+  },
+  {
+    "name": "满洲里",
+    "cityId": "1083",
+    "province": "内蒙古"
+  },
+  {
+    "name": "扎兰屯",
+    "cityId": "1135",
+    "province": "内蒙古"
+  },
+  {
+    "name": "牙克石",
+    "cityId": "1136",
+    "province": "内蒙古"
+  },
+  {
+    "name": "阿尔山",
+    "cityId": "1658",
+    "province": "内蒙古"
+  },
+  {
+    "name": "根河",
+    "cityId": "2651",
+    "province": "内蒙古"
+  },
+  {
+    "name": "五原",
+    "cityId": "2809",
+    "province": "内蒙古"
+  },
+  {
+    "name": "乌拉特后",
+    "cityId": "4254",
+    "province": "内蒙古"
+  },
+  {
+    "name": "二连浩特",
+    "cityId": "7626",
+    "province": "内蒙古"
+  },
+  {
+    "name": "额尔古纳",
+    "cityId": "7638",
+    "province": "内蒙古"
+  },
+  {
+    "name": "宁城",
+    "cityId": "7651",
+    "province": "内蒙古"
+  },
+  {
+    "name": "伊金霍洛",
+    "cityId": "7748",
+    "province": "内蒙古"
+  },
+  {
+    "name": "达拉特",
+    "cityId": "7749",
+    "province": "内蒙古"
+  },
+  {
+    "name": "鄂托克",
+    "cityId": "7793",
+    "province": "内蒙古"
+  },
+  {
+    "name": "林西",
+    "cityId": "20851",
+    "province": "内蒙古"
+  },
+  {
+    "name": "四子王",
+    "cityId": "20852",
+    "province": "内蒙古"
+  },
+  {
+    "name": "正镶白",
+    "cityId": "20858",
+    "province": "内蒙古"
+  },
+  {
+    "name": "突泉",
+    "cityId": "20867",
+    "province": "内蒙古"
+  },
+  {
+    "name": "阿巴嘎",
+    "cityId": "20883",
+    "province": "内蒙古"
+  },
+  {
+    "name": "武川",
+    "cityId": "20888",
+    "province": "内蒙古"
+  },
+  {
+    "name": "杭锦后",
+    "cityId": "20921",
+    "province": "内蒙古"
+  },
+  {
+    "name": "商都",
+    "cityId": "20925",
+    "province": "内蒙古"
+  },
+  {
+    "name": "多伦",
+    "cityId": "20976",
+    "province": "内蒙古"
+  },
+  {
+    "name": "克什克腾",
+    "cityId": "21001",
+    "province": "内蒙古"
+  },
+  {
+    "name": "阿鲁科尔沁",
+    "cityId": "21084",
+    "province": "内蒙古"
+  },
+  {
+    "name": "霍林郭勒",
+    "cityId": "21091",
+    "province": "内蒙古"
+  },
+  {
+    "name": "土默特右",
+    "cityId": "21099",
+    "province": "内蒙古"
+  },
+  {
+    "name": "和林格尔",
+    "cityId": "21108",
+    "province": "内蒙古"
+  },
+  {
+    "name": "乌审",
+    "cityId": "21148",
+    "province": "内蒙古"
+  },
+  {
+    "name": "乌拉特中",
+    "cityId": "21184",
+    "province": "内蒙古"
+  },
+  {
+    "name": "卓资",
+    "cityId": "21197",
+    "province": "内蒙古"
+  },
+  {
+    "name": "磴口",
+    "cityId": "21198",
+    "province": "内蒙古"
+  },
+  {
+    "name": "新巴尔虎左",
+    "cityId": "21200",
+    "province": "内蒙古"
+  },
+  {
+    "name": "奈曼",
+    "cityId": "21235",
+    "province": "内蒙古"
+  },
+  {
+    "name": "凉城",
+    "cityId": "21265",
+    "province": "内蒙古"
+  },
+  {
+    "name": "阿拉善左",
+    "cityId": "21269",
+    "province": "内蒙古"
+  },
+  {
+    "name": "扎赉特",
+    "cityId": "21284",
+    "province": "内蒙古"
+  },
+  {
+    "name": "额济纳",
+    "cityId": "21339",
+    "province": "内蒙古"
+  },
+  {
+    "name": "苏尼特左",
+    "cityId": "21341",
+    "province": "内蒙古"
+  },
+  {
+    "name": "正蓝",
+    "cityId": "21373",
+    "province": "内蒙古"
+  },
+  {
+    "name": "杭锦",
+    "cityId": "21391",
+    "province": "内蒙古"
+  },
+  {
+    "name": "敖汉",
+    "cityId": "21402",
+    "province": "内蒙古"
+  },
+  {
+    "name": "乌拉特前",
+    "cityId": "21415",
+    "province": "内蒙古"
+  },
+  {
+    "name": "鄂托克前",
+    "cityId": "21432",
+    "province": "内蒙古"
+  },
+  {
+    "name": "库伦",
+    "cityId": "21537",
+    "province": "内蒙古"
+  },
+  {
+    "name": "巴林左",
+    "cityId": "21584",
+    "province": "内蒙古"
+  },
+  {
+    "name": "扎鲁特",
+    "cityId": "21612",
+    "province": "内蒙古"
+  },
+  {
+    "name": "开鲁",
+    "cityId": "21639",
+    "province": "内蒙古"
+  },
+  {
+    "name": "准格尔",
+    "cityId": "21662",
+    "province": "内蒙古"
+  },
+  {
+    "name": "巴林右",
+    "cityId": "21667",
+    "province": "内蒙古"
+  },
+  {
+    "name": "丰镇",
+    "cityId": "21705",
+    "province": "内蒙古"
+  },
+  {
+    "name": "陈巴尔虎",
+    "cityId": "21753",
+    "province": "内蒙古"
+  },
+  {
+    "name": "太仆寺",
+    "cityId": "21765",
+    "province": "内蒙古"
+  },
+  {
+    "name": "镶黄",
+    "cityId": "21775",
+    "province": "内蒙古"
+  },
+  {
+    "name": "阿荣",
+    "cityId": "21800",
+    "province": "内蒙古"
+  },
+  {
+    "name": "阿拉善右",
+    "cityId": "21863",
+    "province": "内蒙古"
+  },
+  {
+    "name": "喀喇沁",
+    "cityId": "21886",
+    "province": "内蒙古"
+  },
+  {
+    "name": "翁牛特",
+    "cityId": "21898",
+    "province": "内蒙古"
+  },
+  {
+    "name": "新巴尔虎右",
+    "cityId": "21923",
+    "province": "内蒙古"
+  },
+  {
+    "name": "兴和",
+    "cityId": "21929",
+    "province": "内蒙古"
+  },
+  {
+    "name": "化德",
+    "cityId": "21949",
+    "province": "内蒙古"
+  },
+  {
+    "name": "固阳",
+    "cityId": "21975",
+    "province": "内蒙古"
+  },
+  {
+    "name": "土默特左",
+    "cityId": "21987",
+    "province": "内蒙古"
+  },
+  {
+    "name": "苏尼特右",
+    "cityId": "21998",
+    "province": "内蒙古"
+  },
+  {
+    "name": "托克托",
+    "cityId": "22010",
+    "province": "内蒙古"
+  },
+  {
+    "name": "清水河",
+    "cityId": "63090",
+    "province": "内蒙古"
+  },
+  {
+    "name": "沈阳",
+    "cityId": "451",
+    "province": "辽宁"
+  },
+  {
+    "name": "大连",
+    "cityId": "6",
+    "province": "辽宁"
+  },
+  {
+    "name": "鞍山",
+    "cityId": "178",
+    "province": "辽宁"
+  },
+  {
+    "name": "抚顺",
+    "cityId": "21134",
+    "province": "辽宁"
+  },
+  {
+    "name": "本溪",
+    "cityId": "21302",
+    "province": "辽宁"
+  },
+  {
+    "name": "丹东",
+    "cityId": "221",
+    "province": "辽宁"
+  },
+  {
+    "name": "锦州",
+    "cityId": "327",
+    "province": "辽宁"
+  },
+  {
+    "name": "营口",
+    "cityId": "1300",
+    "province": "辽宁"
+  },
+  {
+    "name": "阜新",
+    "cityId": "21665",
+    "province": "辽宁"
+  },
+  {
+    "name": "辽阳",
+    "cityId": "21237",
+    "province": "辽宁"
+  },
+  {
+    "name": "盘锦",
+    "cityId": "387",
+    "province": "辽宁"
+  },
+  {
+    "name": "铁岭",
+    "cityId": "21890",
+    "province": "辽宁"
+  },
+  {
+    "name": "朝阳",
+    "cityId": "21384",
+    "province": "辽宁"
+  },
+  {
+    "name": "葫芦岛",
+    "cityId": "1050",
+    "province": "辽宁"
+  },
+  {
+    "name": "瓦房店",
+    "cityId": "966",
+    "province": "辽宁"
+  },
+  {
+    "name": "大石桥",
+    "cityId": "967",
+    "province": "辽宁"
+  },
+  {
+    "name": "昌图",
+    "cityId": "1047",
+    "province": "辽宁"
+  },
+  {
+    "name": "兴城",
+    "cityId": "1051",
+    "province": "辽宁"
+  },
+  {
+    "name": "凌源",
+    "cityId": "1119",
+    "province": "辽宁"
+  },
+  {
+    "name": "义",
+    "cityId": "1157",
+    "province": "辽宁"
+  },
+  {
+    "name": "彰武",
+    "cityId": "1544",
+    "province": "辽宁"
+  },
+  {
+    "name": "绥中",
+    "cityId": "1564",
+    "province": "辽宁"
+  },
+  {
+    "name": "开原",
+    "cityId": "1565",
+    "province": "辽宁"
+  },
+  {
+    "name": "新民",
+    "cityId": "1638",
+    "province": "辽宁"
+  },
+  {
+    "name": "灯塔",
+    "cityId": "1641",
+    "province": "辽宁"
+  },
+  {
+    "name": "庄河",
+    "cityId": "1646",
+    "province": "辽宁"
+  },
+  {
+    "name": "建昌",
+    "cityId": "2288",
+    "province": "辽宁"
+  },
+  {
+    "name": "北票",
+    "cityId": "2415",
+    "province": "辽宁"
+  },
+  {
+    "name": "黑山",
+    "cityId": "2599",
+    "province": "辽宁"
+  },
+  {
+    "name": "盖州",
+    "cityId": "7569",
+    "province": "辽宁"
+  },
+  {
+    "name": "凤城",
+    "cityId": "7671",
+    "province": "辽宁"
+  },
+  {
+    "name": "北镇",
+    "cityId": "7698",
+    "province": "辽宁"
+  },
+  {
+    "name": "法库",
+    "cityId": "7823",
+    "province": "辽宁"
+  },
+  {
+    "name": "调兵山",
+    "cityId": "20917",
+    "province": "辽宁"
+  },
+  {
+    "name": "康平",
+    "cityId": "20979",
+    "province": "辽宁"
+  },
+  {
+    "name": "台安",
+    "cityId": "21062",
+    "province": "辽宁"
+  },
+  {
+    "name": "长海",
+    "cityId": "21121",
+    "province": "辽宁"
+  },
+  {
+    "name": "凌海",
+    "cityId": "21234",
+    "province": "辽宁"
+  },
+  {
+    "name": "盘山",
+    "cityId": "21456",
+    "province": "辽宁"
+  },
+  {
+    "name": "建平",
+    "cityId": "21494",
+    "province": "辽宁"
+  },
+  {
+    "name": "连山",
+    "cityId": "21569",
+    "province": "辽宁"
+  },
+  {
+    "name": "西丰",
+    "cityId": "21572",
+    "province": "辽宁"
+  },
+  {
+    "name": "长春",
+    "cityId": "158",
+    "province": "吉林"
+  },
+  {
+    "name": "吉林",
+    "cityId": "159",
+    "province": "吉林"
+  },
+  {
+    "name": "四平",
+    "cityId": "440",
+    "province": "吉林"
+  },
+  {
+    "name": "辽源",
+    "cityId": "352",
+    "province": "吉林"
+  },
+  {
+    "name": "通化",
+    "cityId": "21709",
+    "province": "吉林"
+  },
+  {
+    "name": "白山",
+    "cityId": "3886",
+    "province": "吉林"
+  },
+  {
+    "name": "松原",
+    "cityId": "1303",
+    "province": "吉林"
+  },
+  {
+    "name": "白城",
+    "cityId": "1116",
+    "province": "吉林"
+  },
+  {
+    "name": "延边",
+    "cityId": "867",
+    "province": "吉林"
+  },
+  {
+    "name": "集安",
+    "cityId": "161",
+    "province": "吉林"
+  },
+  {
+    "name": "农安",
+    "cityId": "162",
+    "province": "吉林"
+  },
+  {
+    "name": "敦化",
+    "cityId": "165",
+    "province": "吉林"
+  },
+  {
+    "name": "图们",
+    "cityId": "463",
+    "province": "吉林"
+  },
+  {
+    "name": "延吉",
+    "cityId": "523",
+    "province": "吉林"
+  },
+  {
+    "name": "扶余",
+    "cityId": "962",
+    "province": "吉林"
+  },
+  {
+    "name": "公主岭",
+    "cityId": "1046",
+    "province": "吉林"
+  },
+  {
+    "name": "梅河口",
+    "cityId": "1115",
+    "province": "吉林"
+  },
+  {
+    "name": "临江",
+    "cityId": "1302",
+    "province": "吉林"
+  },
+  {
+    "name": "安图",
+    "cityId": "1466",
+    "province": "吉林"
+  },
+  {
+    "name": "洮南",
+    "cityId": "1507",
+    "province": "吉林"
+  },
+  {
+    "name": "镇赉",
+    "cityId": "1545",
+    "province": "吉林"
+  },
+  {
+    "name": "舒兰",
+    "cityId": "1584",
+    "province": "吉林"
+  },
+  {
+    "name": "蛟河",
+    "cityId": "1585",
+    "province": "吉林"
+  },
+  {
+    "name": "汪清",
+    "cityId": "1588",
+    "province": "吉林"
+  },
+  {
+    "name": "榆树",
+    "cityId": "1610",
+    "province": "吉林"
+  },
+  {
+    "name": "磐石",
+    "cityId": "1654",
+    "province": "吉林"
+  },
+  {
+    "name": "德惠",
+    "cityId": "1661",
+    "province": "吉林"
+  },
+  {
+    "name": "柳河",
+    "cityId": "2853",
+    "province": "吉林"
+  },
+  {
+    "name": "珲春",
+    "cityId": "4137",
+    "province": "吉林"
+  },
+  {
+    "name": "和龙",
+    "cityId": "7572",
+    "province": "吉林"
+  },
+  {
+    "name": "桦甸",
+    "cityId": "7814",
+    "province": "吉林"
+  },
+  {
+    "name": "靖宇",
+    "cityId": "20869",
+    "province": "吉林"
+  },
+  {
+    "name": "双辽",
+    "cityId": "20882",
+    "province": "吉林"
+  },
+  {
+    "name": "宽城",
+    "cityId": "21022",
+    "province": "吉林"
+  },
+  {
+    "name": "东辽",
+    "cityId": "21043",
+    "province": "吉林"
+  },
+  {
+    "name": "通榆",
+    "cityId": "21128",
+    "province": "吉林"
+  },
+  {
+    "name": "东丰",
+    "cityId": "21233",
+    "province": "吉林"
+  },
+  {
+    "name": "抚松",
+    "cityId": "21464",
+    "province": "吉林"
+  },
+  {
+    "name": "龙井",
+    "cityId": "21521",
+    "province": "吉林"
+  },
+  {
+    "name": "乾安",
+    "cityId": "21718",
+    "province": "吉林"
+  },
+  {
+    "name": "永吉",
+    "cityId": "21740",
+    "province": "吉林"
+  },
+  {
+    "name": "长岭",
+    "cityId": "21911",
+    "province": "吉林"
+  },
+  {
+    "name": "辉南",
+    "cityId": "21937",
+    "province": "吉林"
+  },
+  {
+    "name": "哈尔滨",
+    "cityId": "5",
+    "province": "黑龙江"
+  },
+  {
+    "name": "齐齐哈尔",
+    "cityId": "149",
+    "province": "黑龙江"
+  },
+  {
+    "name": "鸡西",
+    "cityId": "157",
+    "province": "黑龙江"
+  },
+  {
+    "name": "鹤岗",
+    "cityId": "1611",
+    "province": "黑龙江"
+  },
+  {
+    "name": "双鸭山",
+    "cityId": "1617",
+    "province": "黑龙江"
+  },
+  {
+    "name": "大庆",
+    "cityId": "231",
+    "province": "黑龙江"
+  },
+  {
+    "name": "伊春",
+    "cityId": "517",
+    "province": "黑龙江"
+  },
+  {
+    "name": "佳木斯",
+    "cityId": "317",
+    "province": "黑龙江"
+  },
+  {
+    "name": "七台河",
+    "cityId": "1599",
+    "province": "黑龙江"
+  },
+  {
+    "name": "牡丹江",
+    "cityId": "150",
+    "province": "黑龙江"
+  },
+  {
+    "name": "黑河",
+    "cityId": "281",
+    "province": "黑龙江"
+  },
+  {
+    "name": "绥化",
+    "cityId": "1128",
+    "province": "黑龙江"
+  },
+  {
+    "name": "大兴安岭",
+    "cityId": "7663",
+    "province": "黑龙江"
+  },
+  {
+    "name": "北安",
+    "cityId": "153",
+    "province": "黑龙江"
+  },
+  {
+    "name": "漠河",
+    "cityId": "155",
+    "province": "黑龙江"
+  },
+  {
+    "name": "虎林",
+    "cityId": "156",
+    "province": "黑龙江"
+  },
+  {
+    "name": "绥芬河",
+    "cityId": "421",
+    "province": "黑龙江"
+  },
+  {
+    "name": "五大连池",
+    "cityId": "473",
+    "province": "黑龙江"
+  },
+  {
+    "name": "依兰",
+    "cityId": "528",
+    "province": "黑龙江"
+  },
+  {
+    "name": "明水",
+    "cityId": "1045",
+    "province": "黑龙江"
+  },
+  {
+    "name": "泰来",
+    "cityId": "1127",
+    "province": "黑龙江"
+  },
+  {
+    "name": "安达",
+    "cityId": "1130",
+    "province": "黑龙江"
+  },
+  {
+    "name": "嫩江",
+    "cityId": "1142",
+    "province": "黑龙江"
+  },
+  {
+    "name": "富裕",
+    "cityId": "1546",
+    "province": "黑龙江"
+  },
+  {
+    "name": "五常",
+    "cityId": "1582",
+    "province": "黑龙江"
+  },
+  {
+    "name": "讷河",
+    "cityId": "1589",
+    "province": "黑龙江"
+  },
+  {
+    "name": "绥棱",
+    "cityId": "1596",
+    "province": "黑龙江"
+  },
+  {
+    "name": "勃利",
+    "cityId": "1600",
+    "province": "黑龙江"
+  },
+  {
+    "name": "穆棱",
+    "cityId": "1601",
+    "province": "黑龙江"
+  },
+  {
+    "name": "密山",
+    "cityId": "1609",
+    "province": "黑龙江"
+  },
+  {
+    "name": "铁力",
+    "cityId": "1618",
+    "province": "黑龙江"
+  },
+  {
+    "name": "富锦",
+    "cityId": "1622",
+    "province": "黑龙江"
+  },
+  {
+    "name": "肇东",
+    "cityId": "1624",
+    "province": "黑龙江"
+  },
+  {
+    "name": "依安",
+    "cityId": "1625",
+    "province": "黑龙江"
+  },
+  {
+    "name": "塔河",
+    "cityId": "1628",
+    "province": "黑龙江"
+  },
+  {
+    "name": "海林",
+    "cityId": "1666",
+    "province": "黑龙江"
+  },
+  {
+    "name": "孙吴",
+    "cityId": "1668",
+    "province": "黑龙江"
+  },
+  {
+    "name": "海伦",
+    "cityId": "1682",
+    "province": "黑龙江"
+  },
+  {
+    "name": "林口",
+    "cityId": "2950",
+    "province": "黑龙江"
+  },
+  {
+    "name": "桦南",
+    "cityId": "2957",
+    "province": "黑龙江"
+  },
+  {
+    "name": "尚志",
+    "cityId": "2966",
+    "province": "黑龙江"
+  },
+  {
+    "name": "宁安",
+    "cityId": "3017",
+    "province": "黑龙江"
+  },
+  {
+    "name": "延寿",
+    "cityId": "7828",
+    "province": "黑龙江"
+  },
+  {
+    "name": "木兰",
+    "cityId": "20865",
+    "province": "黑龙江"
+  },
+  {
+    "name": "萝北",
+    "cityId": "20889",
+    "province": "黑龙江"
+  },
+  {
+    "name": "龙江",
+    "cityId": "21005",
+    "province": "黑龙江"
+  },
+  {
+    "name": "克东",
+    "cityId": "21016",
+    "province": "黑龙江"
+  },
+  {
+    "name": "呼玛",
+    "cityId": "21055",
+    "province": "黑龙江"
+  },
+  {
+    "name": "望奎",
+    "cityId": "21065",
+    "province": "黑龙江"
+  },
+  {
+    "name": "友谊",
+    "cityId": "21070",
+    "province": "黑龙江"
+  },
+  {
+    "name": "克山",
+    "cityId": "21085",
+    "province": "黑龙江"
+  },
+  {
+    "name": "方正",
+    "cityId": "21102",
+    "province": "黑龙江"
+  },
+  {
+    "name": "宝清",
+    "cityId": "21131",
+    "province": "黑龙江"
+  },
+  {
+    "name": "集贤",
+    "cityId": "21195",
+    "province": "黑龙江"
+  },
+  {
+    "name": "肇源",
+    "cityId": "21242",
+    "province": "黑龙江"
+  },
+  {
+    "name": "肇州",
+    "cityId": "21263",
+    "province": "黑龙江"
+  },
+  {
+    "name": "巴彦",
+    "cityId": "21374",
+    "province": "黑龙江"
+  },
+  {
+    "name": "嘉荫",
+    "cityId": "21420",
+    "province": "黑龙江"
+  },
+  {
+    "name": "兰西",
+    "cityId": "21487",
+    "province": "黑龙江"
+  },
+  {
+    "name": "桦川",
+    "cityId": "21520",
+    "province": "黑龙江"
+  },
+  {
+    "name": "饶河",
+    "cityId": "21571",
+    "province": "黑龙江"
+  },
+  {
+    "name": "林甸",
+    "cityId": "21577",
+    "province": "黑龙江"
+  },
+  {
+    "name": "逊克",
+    "cityId": "21713",
+    "province": "黑龙江"
+  },
+  {
+    "name": "青冈",
+    "cityId": "21792",
+    "province": "黑龙江"
+  },
+  {
+    "name": "庆安",
+    "cityId": "21796",
+    "province": "黑龙江"
+  },
+  {
+    "name": "汤原",
+    "cityId": "21798",
+    "province": "黑龙江"
+  },
+  {
+    "name": "鸡东",
+    "cityId": "21831",
+    "province": "黑龙江"
+  },
+  {
+    "name": "通河",
+    "cityId": "21853",
+    "province": "黑龙江"
+  },
+  {
+    "name": "拜泉",
+    "cityId": "21855",
+    "province": "黑龙江"
+  },
+  {
+    "name": "东宁",
+    "cityId": "21873",
+    "province": "黑龙江"
+  },
+  {
+    "name": "宾",
+    "cityId": "21916",
+    "province": "黑龙江"
+  },
+  {
+    "name": "抚远",
+    "cityId": "21943",
+    "province": "黑龙江"
+  },
+  {
+    "name": "同江",
+    "cityId": "22013",
+    "province": "黑龙江"
+  },
+  {
+    "name": "绥滨",
+    "cityId": "22024",
+    "province": "黑龙江"
+  },
+  {
+    "name": "汤旺",
+    "cityId": "696970",
+    "province": "黑龙江"
+  },
+  {
+    "name": "丰林",
+    "cityId": "696971",
+    "province": "黑龙江"
+  },
+  {
+    "name": "南岔",
+    "cityId": "696972",
+    "province": "黑龙江"
+  },
+  {
+    "name": "大箐山",
+    "cityId": "696973",
+    "province": "黑龙江"
+  },
+  {
+    "name": "上海",
+    "cityId": "2",
+    "province": "上海"
+  },
+  {
+    "name": "南京",
+    "cityId": "12",
+    "province": "江苏"
+  },
+  {
+    "name": "无锡",
+    "cityId": "13",
+    "province": "江苏"
+  },
+  {
+    "name": "徐州",
+    "cityId": "512",
+    "province": "江苏"
+  },
+  {
+    "name": "常州",
+    "cityId": "213",
+    "province": "江苏"
+  },
+  {
+    "name": "苏州",
+    "cityId": "14",
+    "province": "江苏"
+  },
+  {
+    "name": "南通",
+    "cityId": "82",
+    "province": "江苏"
+  },
+  {
+    "name": "连云港",
+    "cityId": "353",
+    "province": "江苏"
+  },
+  {
+    "name": "淮安",
+    "cityId": "577",
+    "province": "江苏"
+  },
+  {
+    "name": "盐城",
+    "cityId": "1200",
+    "province": "江苏"
+  },
+  {
+    "name": "扬州",
+    "cityId": "15",
+    "province": "江苏"
+  },
+  {
+    "name": "镇江",
+    "cityId": "16",
+    "province": "江苏"
+  },
+  {
+    "name": "泰州",
+    "cityId": "579",
+    "province": "江苏"
+  },
+  {
+    "name": "宿迁",
+    "cityId": "1472",
+    "province": "江苏"
+  },
+  {
+    "name": "昆山",
+    "cityId": "83",
+    "province": "江苏"
+  },
+  {
+    "name": "常熟",
+    "cityId": "96",
+    "province": "江苏"
+  },
+  {
+    "name": "丹阳",
+    "cityId": "238",
+    "province": "江苏"
+  },
+  {
+    "name": "江阴",
+    "cityId": "325",
+    "province": "江苏"
+  },
+  {
+    "name": "宜兴",
+    "cityId": "537",
+    "province": "江苏"
+  },
+  {
+    "name": "张家港",
+    "cityId": "621",
+    "province": "江苏"
+  },
+  {
+    "name": "太仓",
+    "cityId": "654",
+    "province": "江苏"
+  },
+  {
+    "name": "盱眙",
+    "cityId": "696",
+    "province": "江苏"
+  },
+  {
+    "name": "启东",
+    "cityId": "697",
+    "province": "江苏"
+  },
+  {
+    "name": "东海",
+    "cityId": "894",
+    "province": "江苏"
+  },
+  {
+    "name": "新沂",
+    "cityId": "895",
+    "province": "江苏"
+  },
+  {
+    "name": "仪征",
+    "cityId": "1224",
+    "province": "江苏"
+  },
+  {
+    "name": "溧阳",
+    "cityId": "1358",
+    "province": "江苏"
+  },
+  {
+    "name": "句容",
+    "cityId": "3230",
+    "province": "江苏"
+  },
+  {
+    "name": "东台",
+    "cityId": "3233",
+    "province": "江苏"
+  },
+  {
+    "name": "泗阳",
+    "cityId": "3881",
+    "province": "江苏"
+  },
+  {
+    "name": "海安",
+    "cityId": "3923",
+    "province": "江苏"
+  },
+  {
+    "name": "靖江",
+    "cityId": "3926",
+    "province": "江苏"
+  },
+  {
+    "name": "邳州",
+    "cityId": "3929",
+    "province": "江苏"
+  },
+  {
+    "name": "扬中",
+    "cityId": "3937",
+    "province": "江苏"
+  },
+  {
+    "name": "泰兴",
+    "cityId": "3980",
+    "province": "江苏"
+  },
+  {
+    "name": "高邮",
+    "cityId": "4125",
+    "province": "江苏"
+  },
+  {
+    "name": "如皋",
+    "cityId": "4139",
+    "province": "江苏"
+  },
+  {
+    "name": "宝应",
+    "cityId": "4182",
+    "province": "江苏"
+  },
+  {
+    "name": "如东",
+    "cityId": "7557",
+    "province": "江苏"
+  },
+  {
+    "name": "兴化",
+    "cityId": "7578",
+    "province": "江苏"
+  },
+  {
+    "name": "新北",
+    "cityId": "7662",
+    "province": "江苏"
+  },
+  {
+    "name": "金湖",
+    "cityId": "7692",
+    "province": "江苏"
+  },
+  {
+    "name": "涟水",
+    "cityId": "7693",
+    "province": "江苏"
+  },
+  {
+    "name": "睢宁",
+    "cityId": "7694",
+    "province": "江苏"
+  },
+  {
+    "name": "响水",
+    "cityId": "7695",
+    "province": "江苏"
+  },
+  {
+    "name": "泗洪",
+    "cityId": "7767",
+    "province": "江苏"
+  },
+  {
+    "name": "灌南",
+    "cityId": "20825",
+    "province": "江苏"
+  },
+  {
+    "name": "滨海",
+    "cityId": "20916",
+    "province": "江苏"
+  },
+  {
+    "name": "丰",
+    "cityId": "20924",
+    "province": "江苏"
+  },
+  {
+    "name": "沭阳",
+    "cityId": "21111",
+    "province": "江苏"
+  },
+  {
+    "name": "阜宁",
+    "cityId": "21230",
+    "province": "江苏"
+  },
+  {
+    "name": "灌云",
+    "cityId": "21437",
+    "province": "江苏"
+  },
+  {
+    "name": "建湖",
+    "cityId": "21590",
+    "province": "江苏"
+  },
+  {
+    "name": "射阳",
+    "cityId": "21603",
+    "province": "江苏"
+  },
+  {
+    "name": "沛",
+    "cityId": "21677",
+    "province": "江苏"
+  },
+  {
+    "name": "杭州",
+    "cityId": "17",
+    "province": "浙江"
+  },
+  {
+    "name": "宁波",
+    "cityId": "375",
+    "province": "浙江"
+  },
+  {
+    "name": "温州",
+    "cityId": "491",
+    "province": "浙江"
+  },
+  {
+    "name": "嘉兴",
+    "cityId": "571",
+    "province": "浙江"
+  },
+  {
+    "name": "湖州",
+    "cityId": "86",
+    "province": "浙江"
+  },
+  {
+    "name": "绍兴",
+    "cityId": "22",
+    "province": "浙江"
+  },
+  {
+    "name": "金华",
+    "cityId": "308",
+    "province": "浙江"
+  },
+  {
+    "name": "衢州",
+    "cityId": "407",
+    "province": "浙江"
+  },
+  {
+    "name": "舟山",
+    "cityId": "19",
+    "province": "浙江"
+  },
+  {
+    "name": "台州",
+    "cityId": "578",
+    "province": "浙江"
+  },
+  {
+    "name": "丽水",
+    "cityId": "346",
+    "province": "浙江"
+  },
+  {
+    "name": "淳安",
+    "cityId": "20",
+    "province": "浙江"
+  },
+  {
+    "name": "海宁",
+    "cityId": "84",
+    "province": "浙江"
+  },
+  {
+    "name": "永嘉",
+    "cityId": "85",
+    "province": "浙江"
+  },
+  {
+    "name": "嵊泗",
+    "cityId": "208",
+    "province": "浙江"
+  },
+  {
+    "name": "瑞安",
+    "cityId": "408",
+    "province": "浙江"
+  },
+  {
+    "name": "桐庐",
+    "cityId": "460",
+    "province": "浙江"
+  },
+  {
+    "name": "天台",
+    "cityId": "470",
+    "province": "浙江"
+  },
+  {
+    "name": "义乌",
+    "cityId": "536",
+    "province": "浙江"
+  },
+  {
+    "name": "余姚",
+    "cityId": "540",
+    "province": "浙江"
+  },
+  {
+    "name": "诸暨",
+    "cityId": "548",
+    "province": "浙江"
+  },
+  {
+    "name": "桐乡",
+    "cityId": "580",
+    "province": "浙江"
+  },
+  {
+    "name": "海盐",
+    "cityId": "582",
+    "province": "浙江"
+  },
+  {
+    "name": "嘉善",
+    "cityId": "596",
+    "province": "浙江"
+  },
+  {
+    "name": "兰溪",
+    "cityId": "597",
+    "province": "浙江"
+  },
+  {
+    "name": "温岭",
+    "cityId": "619",
+    "province": "浙江"
+  },
+  {
+    "name": "缙云",
+    "cityId": "652",
+    "province": "浙江"
+  },
+  {
+    "name": "建德",
+    "cityId": "658",
+    "province": "浙江"
+  },
+  {
+    "name": "安吉",
+    "cityId": "659",
+    "province": "浙江"
+  },
+  {
+    "name": "乐清",
+    "cityId": "732",
+    "province": "浙江"
+  },
+  {
+    "name": "东阳",
+    "cityId": "755",
+    "province": "浙江"
+  },
+  {
+    "name": "仙居",
+    "cityId": "868",
+    "province": "浙江"
+  },
+  {
+    "name": "新昌",
+    "cityId": "872",
+    "province": "浙江"
+  },
+  {
+    "name": "浦江",
+    "cityId": "929",
+    "province": "浙江"
+  },
+  {
+    "name": "武义",
+    "cityId": "959",
+    "province": "浙江"
+  },
+  {
+    "name": "永康",
+    "cityId": "960",
+    "province": "浙江"
+  },
+  {
+    "name": "青田",
+    "cityId": "961",
+    "province": "浙江"
+  },
+  {
+    "name": "龙游",
+    "cityId": "973",
+    "province": "浙江"
+  },
+  {
+    "name": "江山",
+    "cityId": "1000",
+    "province": "浙江"
+  },
+  {
+    "name": "长兴",
+    "cityId": "1107",
+    "province": "浙江"
+  },
+  {
+    "name": "宁海",
+    "cityId": "1201",
+    "province": "浙江"
+  },
+  {
+    "name": "平湖",
+    "cityId": "1206",
+    "province": "浙江"
+  },
+  {
+    "name": "慈溪",
+    "cityId": "1208",
+    "province": "浙江"
+  },
+  {
+    "name": "临海",
+    "cityId": "1209",
+    "province": "浙江"
+  },
+  {
+    "name": "嵊州",
+    "cityId": "1212",
+    "province": "浙江"
+  },
+  {
+    "name": "德清",
+    "cityId": "1367",
+    "province": "浙江"
+  },
+  {
+    "name": "泰顺",
+    "cityId": "1443",
+    "province": "浙江"
+  },
+  {
+    "name": "龙泉",
+    "cityId": "3055",
+    "province": "浙江"
+  },
+  {
+    "name": "玉环",
+    "cityId": "3925",
+    "province": "浙江"
+  },
+  {
+    "name": "平阳",
+    "cityId": "7533",
+    "province": "浙江"
+  },
+  {
+    "name": "三门",
+    "cityId": "7558",
+    "province": "浙江"
+  },
+  {
+    "name": "磐安",
+    "cityId": "7571",
+    "province": "浙江"
+  },
+  {
+    "name": "开化",
+    "cityId": "7586",
+    "province": "浙江"
+  },
+  {
+    "name": "常山",
+    "cityId": "7590",
+    "province": "浙江"
+  },
+  {
+    "name": "遂昌",
+    "cityId": "7665",
+    "province": "浙江"
+  },
+  {
+    "name": "苍南",
+    "cityId": "7666",
+    "province": "浙江"
+  },
+  {
+    "name": "云和",
+    "cityId": "7789",
+    "province": "浙江"
+  },
+  {
+    "name": "文成",
+    "cityId": "7836",
+    "province": "浙江"
+  },
+  {
+    "name": "庆元",
+    "cityId": "19955",
+    "province": "浙江"
+  },
+  {
+    "name": "岱山",
+    "cityId": "21785",
+    "province": "浙江"
+  },
+  {
+    "name": "松阳",
+    "cityId": "21851",
+    "province": "浙江"
+  },
+  {
+    "name": "合肥",
+    "cityId": "278",
+    "province": "安徽"
+  },
+  {
+    "name": "芜湖",
+    "cityId": "478",
+    "province": "安徽"
+  },
+  {
+    "name": "蚌埠",
+    "cityId": "182",
+    "province": "安徽"
+  },
+  {
+    "name": "淮南",
+    "cityId": "287",
+    "province": "安徽"
+  },
+  {
+    "name": "马鞍山",
+    "cityId": "1024",
+    "province": "安徽"
+  },
+  {
+    "name": "淮北",
+    "cityId": "272",
+    "province": "安徽"
+  },
+  {
+    "name": "铜陵",
+    "cityId": "459",
+    "province": "安徽"
+  },
+  {
+    "name": "安庆",
+    "cityId": "177",
+    "province": "安徽"
+  },
+  {
+    "name": "黄山",
+    "cityId": "23",
+    "province": "安徽"
+  },
+  {
+    "name": "滁州",
+    "cityId": "214",
+    "province": "安徽"
+  },
+  {
+    "name": "阜阳",
+    "cityId": "257",
+    "province": "安徽"
+  },
+  {
+    "name": "宿州",
+    "cityId": "521",
+    "province": "安徽"
+  },
+  {
+    "name": "六安",
+    "cityId": "1705",
+    "province": "安徽"
+  },
+  {
+    "name": "亳州",
+    "cityId": "1078",
+    "province": "安徽"
+  },
+  {
+    "name": "池州",
+    "cityId": "218",
+    "province": "安徽"
+  },
+  {
+    "name": "宣城",
+    "cityId": "1006",
+    "province": "安徽"
+  },
+  {
+    "name": "广德",
+    "cityId": "209",
+    "province": "安徽"
+  },
+  {
+    "name": "黟",
+    "cityId": "403",
+    "province": "安徽"
+  },
+  {
+    "name": "歙",
+    "cityId": "508",
+    "province": "安徽"
+  },
+  {
+    "name": "巢湖",
+    "cityId": "589",
+    "province": "安徽"
+  },
+  {
+    "name": "固镇",
+    "cityId": "891",
+    "province": "安徽"
+  },
+  {
+    "name": "明光",
+    "cityId": "892",
+    "province": "安徽"
+  },
+  {
+    "name": "庐江",
+    "cityId": "893",
+    "province": "安徽"
+  },
+  {
+    "name": "砀山",
+    "cityId": "900",
+    "province": "安徽"
+  },
+  {
+    "name": "桐城",
+    "cityId": "944",
+    "province": "安徽"
+  },
+  {
+    "name": "太湖",
+    "cityId": "946",
+    "province": "安徽"
+  },
+  {
+    "name": "宿松",
+    "cityId": "948",
+    "province": "安徽"
+  },
+  {
+    "name": "宁国",
+    "cityId": "1005",
+    "province": "安徽"
+  },
+  {
+    "name": "当涂",
+    "cityId": "1007",
+    "province": "安徽"
+  },
+  {
+    "name": "绩溪",
+    "cityId": "1008",
+    "province": "安徽"
+  },
+  {
+    "name": "凤阳",
+    "cityId": "1010",
+    "province": "安徽"
+  },
+  {
+    "name": "祁门",
+    "cityId": "1026",
+    "province": "安徽"
+  },
+  {
+    "name": "舒城",
+    "cityId": "1082",
+    "province": "安徽"
+  },
+  {
+    "name": "濉溪",
+    "cityId": "1087",
+    "province": "安徽"
+  },
+  {
+    "name": "大通",
+    "cityId": "2266",
+    "province": "安徽"
+  },
+  {
+    "name": "怀远",
+    "cityId": "2394",
+    "province": "安徽"
+  },
+  {
+    "name": "枞阳",
+    "cityId": "4143",
+    "province": "安徽"
+  },
+  {
+    "name": "天长",
+    "cityId": "7577",
+    "province": "安徽"
+  },
+  {
+    "name": "蒙城",
+    "cityId": "7639",
+    "province": "安徽"
+  },
+  {
+    "name": "肥东",
+    "cityId": "20827",
+    "province": "安徽"
+  },
+  {
+    "name": "东至",
+    "cityId": "20834",
+    "province": "安徽"
+  },
+  {
+    "name": "泗",
+    "cityId": "20866",
+    "province": "安徽"
+  },
+  {
+    "name": "旌德",
+    "cityId": "20872",
+    "province": "安徽"
+  },
+  {
+    "name": "青阳",
+    "cityId": "20932",
+    "province": "安徽"
+  },
+  {
+    "name": "定远",
+    "cityId": "20978",
+    "province": "安徽"
+  },
+  {
+    "name": "休宁",
+    "cityId": "21008",
+    "province": "安徽"
+  },
+  {
+    "name": "金寨",
+    "cityId": "21115",
+    "province": "安徽"
+  },
+  {
+    "name": "潜山",
+    "cityId": "21140",
+    "province": "安徽"
+  },
+  {
+    "name": "利辛",
+    "cityId": "21157",
+    "province": "安徽"
+  },
+  {
+    "name": "霍邱",
+    "cityId": "21308",
+    "province": "安徽"
+  },
+  {
+    "name": "寿",
+    "cityId": "21380",
+    "province": "安徽"
+  },
+  {
+    "name": "石台",
+    "cityId": "21409",
+    "province": "安徽"
+  },
+  {
+    "name": "涡阳",
+    "cityId": "21410",
+    "province": "安徽"
+  },
+  {
+    "name": "萧",
+    "cityId": "21428",
+    "province": "安徽"
+  },
+  {
+    "name": "灵璧",
+    "cityId": "21434",
+    "province": "安徽"
+  },
+  {
+    "name": "岳西",
+    "cityId": "21473",
+    "province": "安徽"
+  },
+  {
+    "name": "肥西",
+    "cityId": "21488",
+    "province": "安徽"
+  },
+  {
+    "name": "凤台",
+    "cityId": "21501",
+    "province": "安徽"
+  },
+  {
+    "name": "界首",
+    "cityId": "21507",
+    "province": "安徽"
+  },
+  {
+    "name": "临泉",
+    "cityId": "21524",
+    "province": "安徽"
+  },
+  {
+    "name": "五河",
+    "cityId": "21529",
+    "province": "安徽"
+  },
+  {
+    "name": "霍山",
+    "cityId": "21531",
+    "province": "安徽"
+  },
+  {
+    "name": "阜南",
+    "cityId": "21580",
+    "province": "安徽"
+  },
+  {
+    "name": "无为",
+    "cityId": "21648",
+    "province": "安徽"
+  },
+  {
+    "name": "怀宁",
+    "cityId": "21669",
+    "province": "安徽"
+  },
+  {
+    "name": "含山",
+    "cityId": "21722",
+    "province": "安徽"
+  },
+  {
+    "name": "望江",
+    "cityId": "21731",
+    "province": "安徽"
+  },
+  {
+    "name": "来安",
+    "cityId": "21748",
+    "province": "安徽"
+  },
+  {
+    "name": "长丰",
+    "cityId": "21830",
+    "province": "安徽"
+  },
+  {
+    "name": "全椒",
+    "cityId": "21868",
+    "province": "安徽"
+  },
+  {
+    "name": "泾",
+    "cityId": "21871",
+    "province": "安徽"
+  },
+  {
+    "name": "南陵",
+    "cityId": "21914",
+    "province": "安徽"
+  },
+  {
+    "name": "郎溪",
+    "cityId": "21921",
+    "province": "安徽"
+  },
+  {
+    "name": "和",
+    "cityId": "21994",
+    "province": "安徽"
+  },
+  {
+    "name": "颍上",
+    "cityId": "22007",
+    "province": "安徽"
+  },
+  {
+    "name": "福州",
+    "cityId": "258",
+    "province": "福建"
+  },
+  {
+    "name": "厦门",
+    "cityId": "25",
+    "province": "福建"
+  },
+  {
+    "name": "莆田",
+    "cityId": "667",
+    "province": "福建"
+  },
+  {
+    "name": "三明",
+    "cityId": "437",
+    "province": "福建"
+  },
+  {
+    "name": "泉州",
+    "cityId": "406",
+    "province": "福建"
+  },
+  {
+    "name": "漳州",
+    "cityId": "560",
+    "province": "福建"
+  },
+  {
+    "name": "南平",
+    "cityId": "606",
+    "province": "福建"
+  },
+  {
+    "name": "龙岩",
+    "cityId": "348",
+    "province": "福建"
+  },
+  {
+    "name": "宁德",
+    "cityId": "378",
+    "province": "福建"
+  },
+  {
+    "name": "武夷山",
+    "cityId": "26",
+    "province": "福建"
+  },
+  {
+    "name": "安溪",
+    "cityId": "180",
+    "province": "福建"
+  },
+  {
+    "name": "福鼎",
+    "cityId": "246",
+    "province": "福建"
+  },
+  {
+    "name": "惠安",
+    "cityId": "270",
+    "province": "福建"
+  },
+  {
+    "name": "龙海",
+    "cityId": "341",
+    "province": "福建"
+  },
+  {
+    "name": "南安",
+    "cityId": "374",
+    "province": "福建"
+  },
+  {
+    "name": "平潭",
+    "cityId": "392",
+    "province": "福建"
+  },
+  {
+    "name": "石狮",
+    "cityId": "444",
+    "province": "福建"
+  },
+  {
+    "name": "邵武",
+    "cityId": "448",
+    "province": "福建"
+  },
+  {
+    "name": "永安",
+    "cityId": "485",
+    "province": "福建"
+  },
+  {
+    "name": "漳平",
+    "cityId": "600",
+    "province": "福建"
+  },
+  {
+    "name": "顺昌",
+    "cityId": "995",
+    "province": "福建"
+  },
+  {
+    "name": "古田",
+    "cityId": "996",
+    "province": "福建"
+  },
+  {
+    "name": "连城",
+    "cityId": "1373",
+    "province": "福建"
+  },
+  {
+    "name": "晋江",
+    "cityId": "1803",
+    "province": "福建"
+  },
+  {
+    "name": "福清",
+    "cityId": "3917",
+    "province": "福建"
+  },
+  {
+    "name": "建瓯",
+    "cityId": "3961",
+    "province": "福建"
+  },
+  {
+    "name": "上杭",
+    "cityId": "3962",
+    "province": "福建"
+  },
+  {
+    "name": "福安",
+    "cityId": "3963",
+    "province": "福建"
+  },
+  {
+    "name": "长汀",
+    "cityId": "3964",
+    "province": "福建"
+  },
+  {
+    "name": "金门",
+    "cityId": "7203",
+    "province": "福建"
+  },
+  {
+    "name": "长泰",
+    "cityId": "7595",
+    "province": "福建"
+  },
+  {
+    "name": "武平",
+    "cityId": "20801",
+    "province": "福建"
+  },
+  {
+    "name": "永泰",
+    "cityId": "20849",
+    "province": "福建"
+  },
+  {
+    "name": "平和",
+    "cityId": "20946",
+    "province": "福建"
+  },
+  {
+    "name": "将乐",
+    "cityId": "20968",
+    "province": "福建"
+  },
+  {
+    "name": "霞浦",
+    "cityId": "20980",
+    "province": "福建"
+  },
+  {
+    "name": "光泽",
+    "cityId": "21045",
+    "province": "福建"
+  },
+  {
+    "name": "柘荣",
+    "cityId": "21046",
+    "province": "福建"
+  },
+  {
+    "name": "寿宁",
+    "cityId": "21064",
+    "province": "福建"
+  },
+  {
+    "name": "华安",
+    "cityId": "21090",
+    "province": "福建"
+  },
+  {
+    "name": "屏南",
+    "cityId": "21127",
+    "province": "福建"
+  },
+  {
+    "name": "浦城",
+    "cityId": "21223",
+    "province": "福建"
+  },
+  {
+    "name": "云霄",
+    "cityId": "21319",
+    "province": "福建"
+  },
+  {
+    "name": "松溪",
+    "cityId": "21365",
+    "province": "福建"
+  },
+  {
+    "name": "南靖",
+    "cityId": "21416",
+    "province": "福建"
+  },
+  {
+    "name": "永春",
+    "cityId": "21452",
+    "province": "福建"
+  },
+  {
+    "name": "明溪",
+    "cityId": "21460",
+    "province": "福建"
+  },
+  {
+    "name": "连江",
+    "cityId": "21509",
+    "province": "福建"
+  },
+  {
+    "name": "诏安",
+    "cityId": "21516",
+    "province": "福建"
+  },
+  {
+    "name": "仙游",
+    "cityId": "21560",
+    "province": "福建"
+  },
+  {
+    "name": "泰宁",
+    "cityId": "21574",
+    "province": "福建"
+  },
+  {
+    "name": "闽清",
+    "cityId": "21616",
+    "province": "福建"
+  },
+  {
+    "name": "大田",
+    "cityId": "21652",
+    "province": "福建"
+  },
+  {
+    "name": "建宁",
+    "cityId": "21661",
+    "province": "福建"
+  },
+  {
+    "name": "宁化",
+    "cityId": "21726",
+    "province": "福建"
+  },
+  {
+    "name": "政和",
+    "cityId": "21746",
+    "province": "福建"
+  },
+  {
+    "name": "周宁",
+    "cityId": "21803",
+    "province": "福建"
+  },
+  {
+    "name": "闽侯",
+    "cityId": "21902",
+    "province": "福建"
+  },
+  {
+    "name": "清流",
+    "cityId": "21904",
+    "province": "福建"
+  },
+  {
+    "name": "尤溪",
+    "cityId": "21907",
+    "province": "福建"
+  },
+  {
+    "name": "德化",
+    "cityId": "21936",
+    "province": "福建"
+  },
+  {
+    "name": "漳浦",
+    "cityId": "21954",
+    "province": "福建"
+  },
+  {
+    "name": "罗源",
+    "cityId": "22012",
+    "province": "福建"
+  },
+  {
+    "name": "南昌",
+    "cityId": "21959",
+    "province": "江西"
+  },
+  {
+    "name": "景德镇",
+    "cityId": "305",
+    "province": "江西"
+  },
+  {
+    "name": "萍乡",
+    "cityId": "1840",
+    "province": "江西"
+  },
+  {
+    "name": "九江",
+    "cityId": "24",
+    "province": "江西"
+  },
+  {
+    "name": "新余",
+    "cityId": "603",
+    "province": "江西"
+  },
+  {
+    "name": "鹰潭",
+    "cityId": "534",
+    "province": "江西"
+  },
+  {
+    "name": "赣州",
+    "cityId": "268",
+    "province": "江西"
+  },
+  {
+    "name": "吉安",
+    "cityId": "21666",
+    "province": "江西"
+  },
+  {
+    "name": "宜春",
+    "cityId": "518",
+    "province": "江西"
+  },
+  {
+    "name": "抚州",
+    "cityId": "3884",
+    "province": "江西"
+  },
+  {
+    "name": "上饶",
+    "cityId": "411",
+    "province": "江西"
+  },
+  {
+    "name": "昌江",
+    "cityId": "56",
+    "province": "江西"
+  },
+  {
+    "name": "井冈山",
+    "cityId": "307",
+    "province": "江西"
+  },
+  {
+    "name": "庐山",
+    "cityId": "344",
+    "province": "江西"
+  },
+  {
+    "name": "婺源",
+    "cityId": "489",
+    "province": "江西"
+  },
+  {
+    "name": "新干",
+    "cityId": "932",
+    "province": "江西"
+  },
+  {
+    "name": "兴国",
+    "cityId": "934",
+    "province": "江西"
+  },
+  {
+    "name": "信丰",
+    "cityId": "935",
+    "province": "江西"
+  },
+  {
+    "name": "定南",
+    "cityId": "936",
+    "province": "江西"
+  },
+  {
+    "name": "德安",
+    "cityId": "942",
+    "province": "江西"
+  },
+  {
+    "name": "永修",
+    "cityId": "943",
+    "province": "江西"
+  },
+  {
+    "name": "樟树",
+    "cityId": "979",
+    "province": "江西"
+  },
+  {
+    "name": "进贤",
+    "cityId": "991",
+    "province": "江西"
+  },
+  {
+    "name": "玉山",
+    "cityId": "1001",
+    "province": "江西"
+  },
+  {
+    "name": "弋阳",
+    "cityId": "1002",
+    "province": "江西"
+  },
+  {
+    "name": "丰城",
+    "cityId": "1003",
+    "province": "江西"
+  },
+  {
+    "name": "分宜",
+    "cityId": "1004",
+    "province": "江西"
+  },
+  {
+    "name": "万年",
+    "cityId": "1028",
+    "province": "江西"
+  },
+  {
+    "name": "乐平",
+    "cityId": "1089",
+    "province": "江西"
+  },
+  {
+    "name": "龙南",
+    "cityId": "1108",
+    "province": "江西"
+  },
+  {
+    "name": "瑞昌",
+    "cityId": "1700",
+    "province": "江西"
+  },
+  {
+    "name": "贵溪",
+    "cityId": "3919",
+    "province": "江西"
+  },
+  {
+    "name": "德兴",
+    "cityId": "3927",
+    "province": "江西"
+  },
+  {
+    "name": "高安",
+    "cityId": "3970",
+    "province": "江西"
+  },
+  {
+    "name": "瑞金",
+    "cityId": "3971",
+    "province": "江西"
+  },
+  {
+    "name": "大余",
+    "cityId": "20838",
+    "province": "江西"
+  },
+  {
+    "name": "广昌",
+    "cityId": "20857",
+    "province": "江西"
+  },
+  {
+    "name": "黎川",
+    "cityId": "20878",
+    "province": "江西"
+  },
+  {
+    "name": "浮梁",
+    "cityId": "20885",
+    "province": "江西"
+  },
+  {
+    "name": "寻乌",
+    "cityId": "20910",
+    "province": "江西"
+  },
+  {
+    "name": "安福",
+    "cityId": "20915",
+    "province": "江西"
+  },
+  {
+    "name": "横峰",
+    "cityId": "20935",
+    "province": "江西"
+  },
+  {
+    "name": "上犹",
+    "cityId": "20944",
+    "province": "江西"
+  },
+  {
+    "name": "余干",
+    "cityId": "20989",
+    "province": "江西"
+  },
+  {
+    "name": "泰和",
+    "cityId": "21002",
+    "province": "江西"
+  },
+  {
+    "name": "吉水",
+    "cityId": "21012",
+    "province": "江西"
+  },
+  {
+    "name": "崇仁",
+    "cityId": "21015",
+    "province": "江西"
+  },
+  {
+    "name": "铜鼓",
+    "cityId": "21024",
+    "province": "江西"
+  },
+  {
+    "name": "安义",
+    "cityId": "21033",
+    "province": "江西"
+  },
+  {
+    "name": "会昌",
+    "cityId": "21035",
+    "province": "江西"
+  },
+  {
+    "name": "芦溪",
+    "cityId": "21056",
+    "province": "江西"
+  },
+  {
+    "name": "资溪",
+    "cityId": "21088",
+    "province": "江西"
+  },
+  {
+    "name": "万载",
+    "cityId": "21123",
+    "province": "江西"
+  },
+  {
+    "name": "永新",
+    "cityId": "21124",
+    "province": "江西"
+  },
+  {
+    "name": "修水",
+    "cityId": "21206",
+    "province": "江西"
+  },
+  {
+    "name": "奉新",
+    "cityId": "21211",
+    "province": "江西"
+  },
+  {
+    "name": "永丰",
+    "cityId": "21221",
+    "province": "江西"
+  },
+  {
+    "name": "金溪",
+    "cityId": "21229",
+    "province": "江西"
+  },
+  {
+    "name": "崇义",
+    "cityId": "21238",
+    "province": "江西"
+  },
+  {
+    "name": "武宁",
+    "cityId": "21239",
+    "province": "江西"
+  },
+  {
+    "name": "铅山",
+    "cityId": "21243",
+    "province": "江西"
+  },
+  {
+    "name": "乐安",
+    "cityId": "21276",
+    "province": "江西"
+  },
+  {
+    "name": "石城",
+    "cityId": "21277",
+    "province": "江西"
+  },
+  {
+    "name": "宁都",
+    "cityId": "21332",
+    "province": "江西"
+  },
+  {
+    "name": "峡江",
+    "cityId": "21393",
+    "province": "江西"
+  },
+  {
+    "name": "上栗",
+    "cityId": "21398",
+    "province": "江西"
+  },
+  {
+    "name": "都昌",
+    "cityId": "21463",
+    "province": "江西"
+  },
+  {
+    "name": "共青城",
+    "cityId": "21465",
+    "province": "江西"
+  },
+  {
+    "name": "宜丰",
+    "cityId": "21500",
+    "province": "江西"
+  },
+  {
+    "name": "湖口",
+    "cityId": "21502",
+    "province": "江西"
+  },
+  {
+    "name": "于都",
+    "cityId": "21542",
+    "province": "江西"
+  },
+  {
+    "name": "莲花",
+    "cityId": "21573",
+    "province": "江西"
+  },
+  {
+    "name": "宜黄",
+    "cityId": "21578",
+    "province": "江西"
+  },
+  {
+    "name": "靖安",
+    "cityId": "21582",
+    "province": "江西"
+  },
+  {
+    "name": "南丰",
+    "cityId": "21586",
+    "province": "江西"
+  },
+  {
+    "name": "遂川",
+    "cityId": "21685",
+    "province": "江西"
+  },
+  {
+    "name": "全南",
+    "cityId": "21711",
+    "province": "江西"
+  },
+  {
+    "name": "万安",
+    "cityId": "21745",
+    "province": "江西"
+  },
+  {
+    "name": "彭泽",
+    "cityId": "21838",
+    "province": "江西"
+  },
+  {
+    "name": "上高",
+    "cityId": "21839",
+    "province": "江西"
+  },
+  {
+    "name": "南城",
+    "cityId": "21844",
+    "province": "江西"
+  },
+  {
+    "name": "安远",
+    "cityId": "21974",
+    "province": "江西"
+  },
+  {
+    "name": "鄱阳",
+    "cityId": "22016",
+    "province": "江西"
+  },
+  {
+    "name": "济南",
+    "cityId": "144",
+    "province": "山东"
+  },
+  {
+    "name": "青岛",
+    "cityId": "7",
+    "province": "山东"
+  },
+  {
+    "name": "淄博",
+    "cityId": "542",
+    "province": "山东"
+  },
+  {
+    "name": "枣庄",
+    "cityId": "614",
+    "province": "山东"
+  },
+  {
+    "name": "东营",
+    "cityId": "236",
+    "province": "山东"
+  },
+  {
+    "name": "烟台",
+    "cityId": "533",
+    "province": "山东"
+  },
+  {
+    "name": "潍坊",
+    "cityId": "475",
+    "province": "山东"
+  },
+  {
+    "name": "济宁",
+    "cityId": "318",
+    "province": "山东"
+  },
+  {
+    "name": "泰安",
+    "cityId": "454",
+    "province": "山东"
+  },
+  {
+    "name": "威海",
+    "cityId": "479",
+    "province": "山东"
+  },
+  {
+    "name": "日照",
+    "cityId": "1106",
+    "province": "山东"
+  },
+  {
+    "name": "临沂",
+    "cityId": "569",
+    "province": "山东"
+  },
+  {
+    "name": "德州",
+    "cityId": "1370",
+    "province": "山东"
+  },
+  {
+    "name": "聊城",
+    "cityId": "1071",
+    "province": "山东"
+  },
+  {
+    "name": "滨州",
+    "cityId": "1820",
+    "province": "山东"
+  },
+  {
+    "name": "菏泽",
+    "cityId": "1074",
+    "province": "山东"
+  },
+  {
+    "name": "曲阜",
+    "cityId": "143",
+    "province": "山东"
+  },
+  {
+    "name": "泗水",
+    "cityId": "443",
+    "province": "山东"
+  },
+  {
+    "name": "荣成",
+    "cityId": "833",
+    "province": "山东"
+  },
+  {
+    "name": "禹城",
+    "cityId": "888",
+    "province": "山东"
+  },
+  {
+    "name": "滕州",
+    "cityId": "909",
+    "province": "山东"
+  },
+  {
+    "name": "海阳",
+    "cityId": "1037",
+    "province": "山东"
+  },
+  {
+    "name": "莱阳",
+    "cityId": "1038",
+    "province": "山东"
+  },
+  {
+    "name": "高密",
+    "cityId": "1040",
+    "province": "山东"
+  },
+  {
+    "name": "胶州",
+    "cityId": "1043",
+    "province": "山东"
+  },
+  {
+    "name": "青州",
+    "cityId": "1044",
+    "province": "山东"
+  },
+  {
+    "name": "梁山",
+    "cityId": "1073",
+    "province": "山东"
+  },
+  {
+    "name": "东明",
+    "cityId": "1322",
+    "province": "山东"
+  },
+  {
+    "name": "河口",
+    "cityId": "1495",
+    "province": "山东"
+  },
+  {
+    "name": "曹",
+    "cityId": "1696",
+    "province": "山东"
+  },
+  {
+    "name": "莱西",
+    "cityId": "1804",
+    "province": "山东"
+  },
+  {
+    "name": "肥城",
+    "cityId": "1884",
+    "province": "山东"
+  },
+  {
+    "name": "寿光",
+    "cityId": "3863",
+    "province": "山东"
+  },
+  {
+    "name": "沂源",
+    "cityId": "3913",
+    "province": "山东"
+  },
+  {
+    "name": "莱州",
+    "cityId": "3915",
+    "province": "山东"
+  },
+  {
+    "name": "无棣",
+    "cityId": "3940",
+    "province": "山东"
+  },
+  {
+    "name": "平度",
+    "cityId": "3943",
+    "province": "山东"
+  },
+  {
+    "name": "龙口",
+    "cityId": "3946",
+    "province": "山东"
+  },
+  {
+    "name": "东阿",
+    "cityId": "3990",
+    "province": "山东"
+  },
+  {
+    "name": "夏津",
+    "cityId": "4013",
+    "province": "山东"
+  },
+  {
+    "name": "博兴",
+    "cityId": "4141",
+    "province": "山东"
+  },
+  {
+    "name": "诸城",
+    "cityId": "4144",
+    "province": "山东"
+  },
+  {
+    "name": "招远",
+    "cityId": "4251",
+    "province": "山东"
+  },
+  {
+    "name": "邹城",
+    "cityId": "7519",
+    "province": "山东"
+  },
+  {
+    "name": "平邑",
+    "cityId": "7536",
+    "province": "山东"
+  },
+  {
+    "name": "乳山",
+    "cityId": "7554",
+    "province": "山东"
+  },
+  {
+    "name": "广饶",
+    "cityId": "7625",
+    "province": "山东"
+  },
+  {
+    "name": "沂水",
+    "cityId": "7630",
+    "province": "山东"
+  },
+  {
+    "name": "郓城",
+    "cityId": "7673",
+    "province": "山东"
+  },
+  {
+    "name": "沂南",
+    "cityId": "7675",
+    "province": "山东"
+  },
+  {
+    "name": "五莲",
+    "cityId": "7700",
+    "province": "山东"
+  },
+  {
+    "name": "莒南",
+    "cityId": "7714",
+    "province": "山东"
+  },
+  {
+    "name": "东平",
+    "cityId": "7728",
+    "province": "山东"
+  },
+  {
+    "name": "安丘",
+    "cityId": "7736",
+    "province": "山东"
+  },
+  {
+    "name": "金乡",
+    "cityId": "7745",
+    "province": "山东"
+  },
+  {
+    "name": "邹平",
+    "cityId": "7758",
+    "province": "山东"
+  },
+  {
+    "name": "新泰",
+    "cityId": "7771",
+    "province": "山东"
+  },
+  {
+    "name": "乐陵",
+    "cityId": "7783",
+    "province": "山东"
+  },
+  {
+    "name": "宁阳",
+    "cityId": "7806",
+    "province": "山东"
+  },
+  {
+    "name": "齐河",
+    "cityId": "7839",
+    "province": "山东"
+  },
+  {
+    "name": "茌平",
+    "cityId": "7842",
+    "province": "山东"
+  },
+  {
+    "name": "莒",
+    "cityId": "10273",
+    "province": "山东"
+  },
+  {
+    "name": "昌乐",
+    "cityId": "10297",
+    "province": "山东"
+  },
+  {
+    "name": "平原",
+    "cityId": "19953",
+    "province": "山东"
+  },
+  {
+    "name": "庆云",
+    "cityId": "19954",
+    "province": "山东"
+  },
+  {
+    "name": "高唐",
+    "cityId": "19956",
+    "province": "山东"
+  },
+  {
+    "name": "蒙阴",
+    "cityId": "19959",
+    "province": "山东"
+  },
+  {
+    "name": "微山",
+    "cityId": "20743",
+    "province": "山东"
+  },
+  {
+    "name": "平阴",
+    "cityId": "20756",
+    "province": "山东"
+  },
+  {
+    "name": "桓台",
+    "cityId": "20805",
+    "province": "山东"
+  },
+  {
+    "name": "临朐",
+    "cityId": "20806",
+    "province": "山东"
+  },
+  {
+    "name": "临沭",
+    "cityId": "20809",
+    "province": "山东"
+  },
+  {
+    "name": "阳谷",
+    "cityId": "20833",
+    "province": "山东"
+  },
+  {
+    "name": "阳信",
+    "cityId": "20923",
+    "province": "山东"
+  },
+  {
+    "name": "郯城",
+    "cityId": "20938",
+    "province": "山东"
+  },
+  {
+    "name": "单",
+    "cityId": "20996",
+    "province": "山东"
+  },
+  {
+    "name": "武城",
+    "cityId": "21049",
+    "province": "山东"
+  },
+  {
+    "name": "巨野",
+    "cityId": "21138",
+    "province": "山东"
+  },
+  {
+    "name": "汶上",
+    "cityId": "21168",
+    "province": "山东"
+  },
+  {
+    "name": "兰陵",
+    "cityId": "21180",
+    "province": "山东"
+  },
+  {
+    "name": "高青",
+    "cityId": "21181",
+    "province": "山东"
+  },
+  {
+    "name": "临邑",
+    "cityId": "21331",
+    "province": "山东"
+  },
+  {
+    "name": "冠",
+    "cityId": "21343",
+    "province": "山东"
+  },
+  {
+    "name": "莘",
+    "cityId": "21351",
+    "province": "山东"
+  },
+  {
+    "name": "费",
+    "cityId": "21385",
+    "province": "山东"
+  },
+  {
+    "name": "鄄城",
+    "cityId": "21399",
+    "province": "山东"
+  },
+  {
+    "name": "宁津",
+    "cityId": "21418",
+    "province": "山东"
+  },
+  {
+    "name": "鱼台",
+    "cityId": "21510",
+    "province": "山东"
+  },
+  {
+    "name": "商河",
+    "cityId": "21515",
+    "province": "山东"
+  },
+  {
+    "name": "成武",
+    "cityId": "21680",
+    "province": "山东"
+  },
+  {
+    "name": "嘉祥",
+    "cityId": "21783",
+    "province": "山东"
+  },
+  {
+    "name": "惠民",
+    "cityId": "21993",
+    "province": "山东"
+  },
+  {
+    "name": "利津",
+    "cityId": "21996",
+    "province": "山东"
+  },
+  {
+    "name": "临清",
+    "cityId": "22004",
+    "province": "山东"
+  },
+  {
+    "name": "郑州",
+    "cityId": "559",
+    "province": "河南"
+  },
+  {
+    "name": "开封",
+    "cityId": "331",
+    "province": "河南"
+  },
+  {
+    "name": "洛阳",
+    "cityId": "350",
+    "province": "河南"
+  },
+  {
+    "name": "平顶山",
+    "cityId": "3222",
+    "province": "河南"
+  },
+  {
+    "name": "安阳",
+    "cityId": "21877",
+    "province": "河南"
+  },
+  {
+    "name": "鹤壁",
+    "cityId": "951",
+    "province": "河南"
+  },
+  {
+    "name": "新乡",
+    "cityId": "21930",
+    "province": "河南"
+  },
+  {
+    "name": "焦作",
+    "cityId": "1093",
+    "province": "河南"
+  },
+  {
+    "name": "濮阳",
+    "cityId": "21082",
+    "province": "河南"
+  },
+  {
+    "name": "许昌",
+    "cityId": "1094",
+    "province": "河南"
+  },
+  {
+    "name": "漯河",
+    "cityId": "1088",
+    "province": "河南"
+  },
+  {
+    "name": "三门峡",
+    "cityId": "436",
+    "province": "河南"
+  },
+  {
+    "name": "南阳",
+    "cityId": "385",
+    "province": "河南"
+  },
+  {
+    "name": "商丘",
+    "cityId": "441",
+    "province": "河南"
+  },
+  {
+    "name": "信阳",
+    "cityId": "510",
+    "province": "河南"
+  },
+  {
+    "name": "周口",
+    "cityId": "3221",
+    "province": "河南"
+  },
+  {
+    "name": "驻马店",
+    "cityId": "551",
+    "province": "河南"
+  },
+  {
+    "name": "登封",
+    "cityId": "222",
+    "province": "河南"
+  },
+  {
+    "name": "兰考",
+    "cityId": "897",
+    "province": "河南"
+  },
+  {
+    "name": "民权",
+    "cityId": "898",
+    "province": "河南"
+  },
+  {
+    "name": "虞城",
+    "cityId": "899",
+    "province": "河南"
+  },
+  {
+    "name": "汤阴",
+    "cityId": "950",
+    "province": "河南"
+  },
+  {
+    "name": "夏邑",
+    "cityId": "952",
+    "province": "河南"
+  },
+  {
+    "name": "偃师",
+    "cityId": "957",
+    "province": "河南"
+  },
+  {
+    "name": "巩义",
+    "cityId": "958",
+    "province": "河南"
+  },
+  {
+    "name": "荥阳",
+    "cityId": "969",
+    "province": "河南"
+  },
+  {
+    "name": "灵宝",
+    "cityId": "1023",
+    "province": "河南"
+  },
+  {
+    "name": "渑池",
+    "cityId": "1025",
+    "province": "河南"
+  },
+  {
+    "name": "义马",
+    "cityId": "1029",
+    "province": "河南"
+  },
+  {
+    "name": "邓州",
+    "cityId": "1058",
+    "province": "河南"
+  },
+  {
+    "name": "汝州",
+    "cityId": "1060",
+    "province": "河南"
+  },
+  {
+    "name": "台前",
+    "cityId": "1072",
+    "province": "河南"
+  },
+  {
+    "name": "潢川",
+    "cityId": "1075",
+    "province": "河南"
+  },
+  {
+    "name": "新",
+    "cityId": "1076",
+    "province": "河南"
+  },
+  {
+    "name": "沈丘",
+    "cityId": "1320",
+    "province": "河南"
+  },
+  {
+    "name": "济源",
+    "cityId": "1454",
+    "province": "河南"
+  },
+  {
+    "name": "淮滨",
+    "cityId": "1685",
+    "province": "河南"
+  },
+  {
+    "name": "长垣",
+    "cityId": "2042",
+    "province": "河南"
+  },
+  {
+    "name": "封丘",
+    "cityId": "2044",
+    "province": "河南"
+  },
+  {
+    "name": "延津",
+    "cityId": "2045",
+    "province": "河南"
+  },
+  {
+    "name": "获嘉",
+    "cityId": "2047",
+    "province": "河南"
+  },
+  {
+    "name": "修武",
+    "cityId": "2049",
+    "province": "河南"
+  },
+  {
+    "name": "沁阳",
+    "cityId": "2063",
+    "province": "河南"
+  },
+  {
+    "name": "孟津",
+    "cityId": "2071",
+    "province": "河南"
+  },
+  {
+    "name": "伊川",
+    "cityId": "2109",
+    "province": "河南"
+  },
+  {
+    "name": "汝阳",
+    "cityId": "2110",
+    "province": "河南"
+  },
+  {
+    "name": "宝丰",
+    "cityId": "2118",
+    "province": "河南"
+  },
+  {
+    "name": "鲁山",
+    "cityId": "2122",
+    "province": "河南"
+  },
+  {
+    "name": "南召",
+    "cityId": "2128",
+    "province": "河南"
+  },
+  {
+    "name": "新安",
+    "cityId": "2708",
+    "province": "河南"
+  },
+  {
+    "name": "舞钢",
+    "cityId": "3995",
+    "province": "河南"
+  },
+  {
+    "name": "永城",
+    "cityId": "4020",
+    "province": "河南"
+  },
+  {
+    "name": "新密",
+    "cityId": "4136",
+    "province": "河南"
+  },
+  {
+    "name": "林州",
+    "cityId": "7545",
+    "province": "河南"
+  },
+  {
+    "name": "栾川",
+    "cityId": "7637",
+    "province": "河南"
+  },
+  {
+    "name": "长葛",
+    "cityId": "7650",
+    "province": "河南"
+  },
+  {
+    "name": "舞阳",
+    "cityId": "7703",
+    "province": "河南"
+  },
+  {
+    "name": "光山",
+    "cityId": "7710",
+    "province": "河南"
+  },
+  {
+    "name": "禹州",
+    "cityId": "7766",
+    "province": "河南"
+  },
+  {
+    "name": "太康",
+    "cityId": "7770",
+    "province": "河南"
+  },
+  {
+    "name": "洛宁",
+    "cityId": "10271",
+    "province": "河南"
+  },
+  {
+    "name": "武陟",
+    "cityId": "19960",
+    "province": "河南"
+  },
+  {
+    "name": "嵩",
+    "cityId": "20812",
+    "province": "河南"
+  },
+  {
+    "name": "新野",
+    "cityId": "20831",
+    "province": "河南"
+  },
+  {
+    "name": "睢",
+    "cityId": "20890",
+    "province": "河南"
+  },
+  {
+    "name": "汝南",
+    "cityId": "20901",
+    "province": "河南"
+  },
+  {
+    "name": "郏",
+    "cityId": "20952",
+    "province": "河南"
+  },
+  {
+    "name": "范",
+    "cityId": "20957",
+    "province": "河南"
+  },
+  {
+    "name": "扶沟",
+    "cityId": "20982",
+    "province": "河南"
+  },
+  {
+    "name": "宁陵",
+    "cityId": "20987",
+    "province": "河南"
+  },
+  {
+    "name": "鄢陵",
+    "cityId": "21000",
+    "province": "河南"
+  },
+  {
+    "name": "新郑",
+    "cityId": "21009",
+    "province": "河南"
+  },
+  {
+    "name": "泌阳",
+    "cityId": "21020",
+    "province": "河南"
+  },
+  {
+    "name": "淇",
+    "cityId": "21072",
+    "province": "河南"
+  },
+  {
+    "name": "固始",
+    "cityId": "21094",
+    "province": "河南"
+  },
+  {
+    "name": "杞",
+    "cityId": "21110",
+    "province": "河南"
+  },
+  {
+    "name": "平舆",
+    "cityId": "21126",
+    "province": "河南"
+  },
+  {
+    "name": "新蔡",
+    "cityId": "21133",
+    "province": "河南"
+  },
+  {
+    "name": "卫辉",
+    "cityId": "21143",
+    "province": "河南"
+  },
+  {
+    "name": "西平",
+    "cityId": "21159",
+    "province": "河南"
+  },
+  {
+    "name": "上蔡",
+    "cityId": "21164",
+    "province": "河南"
+  },
+  {
+    "name": "项城",
+    "cityId": "21185",
+    "province": "河南"
+  },
+  {
+    "name": "中牟",
+    "cityId": "21194",
+    "province": "河南"
+  },
+  {
+    "name": "浚",
+    "cityId": "21207",
+    "province": "河南"
+  },
+  {
+    "name": "内黄",
+    "cityId": "21226",
+    "province": "河南"
+  },
+  {
+    "name": "镇平",
+    "cityId": "21236",
+    "province": "河南"
+  },
+  {
+    "name": "原阳",
+    "cityId": "21240",
+    "province": "河南"
+  },
+  {
+    "name": "南乐",
+    "cityId": "21282",
+    "province": "河南"
+  },
+  {
+    "name": "西峡",
+    "cityId": "21283",
+    "province": "河南"
+  },
+  {
+    "name": "鹿邑",
+    "cityId": "21297",
+    "province": "河南"
+  },
+  {
+    "name": "清丰",
+    "cityId": "21320",
+    "province": "河南"
+  },
+  {
+    "name": "正阳",
+    "cityId": "21388",
+    "province": "河南"
+  },
+  {
+    "name": "河南",
+    "cityId": "21389",
+    "province": "河南"
+  },
+  {
+    "name": "宜阳",
+    "cityId": "21427",
+    "province": "河南"
+  },
+  {
+    "name": "博爱",
+    "cityId": "21469",
+    "province": "河南"
+  },
+  {
+    "name": "郸城",
+    "cityId": "21491",
+    "province": "河南"
+  },
+  {
+    "name": "通许",
+    "cityId": "21504",
+    "province": "河南"
+  },
+  {
+    "name": "罗山",
+    "cityId": "21526",
+    "province": "河南"
+  },
+  {
+    "name": "叶",
+    "cityId": "21545",
+    "province": "河南"
+  },
+  {
+    "name": "临颍",
+    "cityId": "21548",
+    "province": "河南"
+  },
+  {
+    "name": "卢氏",
+    "cityId": "21583",
+    "province": "河南"
+  },
+  {
+    "name": "温",
+    "cityId": "21598",
+    "province": "河南"
+  },
+  {
+    "name": "遂平",
+    "cityId": "21619",
+    "province": "河南"
+  },
+  {
+    "name": "桐柏",
+    "cityId": "21651",
+    "province": "河南"
+  },
+  {
+    "name": "商水",
+    "cityId": "21681",
+    "province": "河南"
+  },
+  {
+    "name": "唐河",
+    "cityId": "21688",
+    "province": "河南"
+  },
+  {
+    "name": "孟州",
+    "cityId": "21699",
+    "province": "河南"
+  },
+  {
+    "name": "息",
+    "cityId": "21732",
+    "province": "河南"
+  },
+  {
+    "name": "滑",
+    "cityId": "21795",
+    "province": "河南"
+  },
+  {
+    "name": "内乡",
+    "cityId": "21812",
+    "province": "河南"
+  },
+  {
+    "name": "商城",
+    "cityId": "21813",
+    "province": "河南"
+  },
+  {
+    "name": "确山",
+    "cityId": "21926",
+    "province": "河南"
+  },
+  {
+    "name": "淅川",
+    "cityId": "21933",
+    "province": "河南"
+  },
+  {
+    "name": "方城",
+    "cityId": "21960",
+    "province": "河南"
+  },
+  {
+    "name": "柘城",
+    "cityId": "21973",
+    "province": "河南"
+  },
+  {
+    "name": "尉氏",
+    "cityId": "21991",
+    "province": "河南"
+  },
+  {
+    "name": "西华",
+    "cityId": "22022",
+    "province": "河南"
+  },
+  {
+    "name": "武汉",
+    "cityId": "477",
+    "province": "湖北"
+  },
+  {
+    "name": "黄石",
+    "cityId": "292",
+    "province": "湖北"
+  },
+  {
+    "name": "十堰",
+    "cityId": "452",
+    "province": "湖北"
+  },
+  {
+    "name": "宜昌",
+    "cityId": "515",
+    "province": "湖北"
+  },
+  {
+    "name": "襄阳",
+    "cityId": "496",
+    "province": "湖北"
+  },
+  {
+    "name": "鄂州",
+    "cityId": "992",
+    "province": "湖北"
+  },
+  {
+    "name": "荆门",
+    "cityId": "1121",
+    "province": "湖北"
+  },
+  {
+    "name": "孝感",
+    "cityId": "1490",
+    "province": "湖北"
+  },
+  {
+    "name": "荆州",
+    "cityId": "328",
+    "province": "湖北"
+  },
+  {
+    "name": "黄冈",
+    "cityId": "3885",
+    "province": "湖北"
+  },
+  {
+    "name": "咸宁",
+    "cityId": "937",
+    "province": "湖北"
+  },
+  {
+    "name": "随州",
+    "cityId": "1117",
+    "province": "湖北"
+  },
+  {
+    "name": "恩施",
+    "cityId": "20893",
+    "province": "湖北"
+  },
+  {
+    "name": "黄梅",
+    "cityId": "941",
+    "province": "湖北"
+  },
+  {
+    "name": "麻城",
+    "cityId": "1079",
+    "province": "湖北"
+  },
+  {
+    "name": "蕲春",
+    "cityId": "1081",
+    "province": "湖北"
+  },
+  {
+    "name": "当阳",
+    "cityId": "1122",
+    "province": "湖北"
+  },
+  {
+    "name": "武穴",
+    "cityId": "1219",
+    "province": "湖北"
+  },
+  {
+    "name": "赤壁",
+    "cityId": "1521",
+    "province": "湖北"
+  },
+  {
+    "name": "枣阳",
+    "cityId": "1555",
+    "province": "湖北"
+  },
+  {
+    "name": "安陆",
+    "cityId": "1556",
+    "province": "湖北"
+  },
+  {
+    "name": "枝江",
+    "cityId": "1557",
+    "province": "湖北"
+  },
+  {
+    "name": "松滋",
+    "cityId": "1558",
+    "province": "湖北"
+  },
+  {
+    "name": "浠水",
+    "cityId": "1697",
+    "province": "湖北"
+  },
+  {
+    "name": "仙桃",
+    "cityId": "1882",
+    "province": "湖北"
+  },
+  {
+    "name": "老河口",
+    "cityId": "2155",
+    "province": "湖北"
+  },
+  {
+    "name": "谷城",
+    "cityId": "2157",
+    "province": "湖北"
+  },
+  {
+    "name": "大冶",
+    "cityId": "3914",
+    "province": "湖北"
+  },
+  {
+    "name": "天门",
+    "cityId": "3920",
+    "province": "湖北"
+  },
+  {
+    "name": "应城",
+    "cityId": "3935",
+    "province": "湖北"
+  },
+  {
+    "name": "钟祥",
+    "cityId": "3938",
+    "province": "湖北"
+  },
+  {
+    "name": "宜都",
+    "cityId": "3972",
+    "province": "湖北"
+  },
+  {
+    "name": "潜江",
+    "cityId": "4154",
+    "province": "湖北"
+  },
+  {
+    "name": "洪湖",
+    "cityId": "7618",
+    "province": "湖北"
+  },
+  {
+    "name": "罗田",
+    "cityId": "7667",
+    "province": "湖北"
+  },
+  {
+    "name": "丹江口",
+    "cityId": "7685",
+    "province": "湖北"
+  },
+  {
+    "name": "利川",
+    "cityId": "7779",
+    "province": "湖北"
+  },
+  {
+    "name": "公安",
+    "cityId": "20876",
+    "province": "湖北"
+  },
+  {
+    "name": "郧西",
+    "cityId": "20880",
+    "province": "湖北"
+  },
+  {
+    "name": "建始",
+    "cityId": "20922",
+    "province": "湖北"
+  },
+  {
+    "name": "江陵",
+    "cityId": "20937",
+    "province": "湖北"
+  },
+  {
+    "name": "汉川",
+    "cityId": "21061",
+    "province": "湖北"
+  },
+  {
+    "name": "竹山",
+    "cityId": "21155",
+    "province": "湖北"
+  },
+  {
+    "name": "大悟",
+    "cityId": "21215",
+    "province": "湖北"
+  },
+  {
+    "name": "宜城",
+    "cityId": "21245",
+    "province": "湖北"
+  },
+  {
+    "name": "沙洋",
+    "cityId": "21261",
+    "province": "湖北"
+  },
+  {
+    "name": "房",
+    "cityId": "21349",
+    "province": "湖北"
+  },
+  {
+    "name": "红安",
+    "cityId": "21369",
+    "province": "湖北"
+  },
+  {
+    "name": "秭归",
+    "cityId": "21431",
+    "province": "湖北"
+  },
+  {
+    "name": "石首",
+    "cityId": "21442",
+    "province": "湖北"
+  },
+  {
+    "name": "保康",
+    "cityId": "21445",
+    "province": "湖北"
+  },
+  {
+    "name": "孝昌",
+    "cityId": "21505",
+    "province": "湖北"
+  },
+  {
+    "name": "崇阳",
+    "cityId": "21512",
+    "province": "湖北"
+  },
+  {
+    "name": "嘉鱼",
+    "cityId": "21532",
+    "province": "湖北"
+  },
+  {
+    "name": "京山",
+    "cityId": "21581",
+    "province": "湖北"
+  },
+  {
+    "name": "来凤",
+    "cityId": "21621",
+    "province": "湖北"
+  },
+  {
+    "name": "竹溪",
+    "cityId": "21649",
+    "province": "湖北"
+  },
+  {
+    "name": "鹤峰",
+    "cityId": "21663",
+    "province": "湖北"
+  },
+  {
+    "name": "咸丰",
+    "cityId": "21684",
+    "province": "湖北"
+  },
+  {
+    "name": "团风",
+    "cityId": "21693",
+    "province": "湖北"
+  },
+  {
+    "name": "南漳",
+    "cityId": "21701",
+    "province": "湖北"
+  },
+  {
+    "name": "通城",
+    "cityId": "21768",
+    "province": "湖北"
+  },
+  {
+    "name": "云梦",
+    "cityId": "21777",
+    "province": "湖北"
+  },
+  {
+    "name": "远安",
+    "cityId": "21810",
+    "province": "湖北"
+  },
+  {
+    "name": "阳新",
+    "cityId": "21815",
+    "province": "湖北"
+  },
+  {
+    "name": "广水",
+    "cityId": "21818",
+    "province": "湖北"
+  },
+  {
+    "name": "监利",
+    "cityId": "21843",
+    "province": "湖北"
+  },
+  {
+    "name": "巴东",
+    "cityId": "21880",
+    "province": "湖北"
+  },
+  {
+    "name": "宣恩",
+    "cityId": "21940",
+    "province": "湖北"
+  },
+  {
+    "name": "通山",
+    "cityId": "21966",
+    "province": "湖北"
+  },
+  {
+    "name": "英山",
+    "cityId": "21992",
+    "province": "湖北"
+  },
+  {
+    "name": "随",
+    "cityId": "62229",
+    "province": "湖北"
+  },
+  {
+    "name": "长沙",
+    "cityId": "21421",
+    "province": "湖南"
+  },
+  {
+    "name": "株洲",
+    "cityId": "601",
+    "province": "湖南"
+  },
+  {
+    "name": "湘潭",
+    "cityId": "21638",
+    "province": "湖南"
+  },
+  {
+    "name": "衡阳",
+    "cityId": "20898",
+    "province": "湖南"
+  },
+  {
+    "name": "邵阳",
+    "cityId": "21664",
+    "province": "湖南"
+  },
+  {
+    "name": "岳阳",
+    "cityId": "20822",
+    "province": "湖南"
+  },
+  {
+    "name": "常德",
+    "cityId": "201",
+    "province": "湖南"
+  },
+  {
+    "name": "张家界",
+    "cityId": "27",
+    "province": "湖南"
+  },
+  {
+    "name": "益阳",
+    "cityId": "1125",
+    "province": "湖南"
+  },
+  {
+    "name": "郴州",
+    "cityId": "612",
+    "province": "湖南"
+  },
+  {
+    "name": "永州",
+    "cityId": "970",
+    "province": "湖南"
+  },
+  {
+    "name": "怀化",
+    "cityId": "282",
+    "province": "湖南"
+  },
+  {
+    "name": "娄底",
+    "cityId": "918",
+    "province": "湖南"
+  },
+  {
+    "name": "湘西",
+    "cityId": "3910",
+    "province": "湖南"
+  },
+  {
+    "name": "汉寿",
+    "cityId": "433",
+    "province": "湖南"
+  },
+  {
+    "name": "韶山",
+    "cityId": "446",
+    "province": "湖南"
+  },
+  {
+    "name": "衡山",
+    "cityId": "677",
+    "province": "湖南"
+  },
+  {
+    "name": "凤凰",
+    "cityId": "866",
+    "province": "湖南"
+  },
+  {
+    "name": "湘乡",
+    "cityId": "917",
+    "province": "湖南"
+  },
+  {
+    "name": "冷水江",
+    "cityId": "920",
+    "province": "湖南"
+  },
+  {
+    "name": "新化",
+    "cityId": "921",
+    "province": "湖南"
+  },
+  {
+    "name": "溆浦",
+    "cityId": "925",
+    "province": "湖南"
+  },
+  {
+    "name": "辰溪",
+    "cityId": "926",
+    "province": "湖南"
+  },
+  {
+    "name": "耒阳",
+    "cityId": "940",
+    "province": "湖南"
+  },
+  {
+    "name": "醴陵",
+    "cityId": "981",
+    "province": "湖南"
+  },
+  {
+    "name": "祁东",
+    "cityId": "989",
+    "province": "湖南"
+  },
+  {
+    "name": "宁乡",
+    "cityId": "1011",
+    "province": "湖南"
+  },
+  {
+    "name": "吉首",
+    "cityId": "1110",
+    "province": "湖南"
+  },
+  {
+    "name": "石门",
+    "cityId": "1123",
+    "province": "湖南"
+  },
+  {
+    "name": "临澧",
+    "cityId": "1124",
+    "province": "湖南"
+  },
+  {
+    "name": "茶陵",
+    "cityId": "1321",
+    "province": "湖南"
+  },
+  {
+    "name": "澧",
+    "cityId": "1323",
+    "province": "湖南"
+  },
+  {
+    "name": "慈利",
+    "cityId": "1559",
+    "province": "湖南"
+  },
+  {
+    "name": "安化",
+    "cityId": "2242",
+    "province": "湖南"
+  },
+  {
+    "name": "涟源",
+    "cityId": "2248",
+    "province": "湖南"
+  },
+  {
+    "name": "邵东",
+    "cityId": "2339",
+    "province": "湖南"
+  },
+  {
+    "name": "中方",
+    "cityId": "2348",
+    "province": "湖南"
+  },
+  {
+    "name": "会同",
+    "cityId": "2352",
+    "province": "湖南"
+  },
+  {
+    "name": "资兴",
+    "cityId": "3977",
+    "province": "湖南"
+  },
+  {
+    "name": "浏阳",
+    "cityId": "4185",
+    "province": "湖南"
+  },
+  {
+    "name": "汨罗",
+    "cityId": "7560",
+    "province": "湖南"
+  },
+  {
+    "name": "武冈",
+    "cityId": "7632",
+    "province": "湖南"
+  },
+  {
+    "name": "洪江",
+    "cityId": "7803",
+    "province": "湖南"
+  },
+  {
+    "name": "汝城",
+    "cityId": "20860",
+    "province": "湖南"
+  },
+  {
+    "name": "衡南",
+    "cityId": "20863",
+    "province": "湖南"
+  },
+  {
+    "name": "宁远",
+    "cityId": "20936",
+    "province": "湖南"
+  },
+  {
+    "name": "双牌",
+    "cityId": "20948",
+    "province": "湖南"
+  },
+  {
+    "name": "桂东",
+    "cityId": "20951",
+    "province": "湖南"
+  },
+  {
+    "name": "花垣",
+    "cityId": "20958",
+    "province": "湖南"
+  },
+  {
+    "name": "隆回",
+    "cityId": "21006",
+    "province": "湖南"
+  },
+  {
+    "name": "炎陵",
+    "cityId": "21010",
+    "province": "湖南"
+  },
+  {
+    "name": "双峰",
+    "cityId": "21048",
+    "province": "湖南"
+  },
+  {
+    "name": "南",
+    "cityId": "21086",
+    "province": "湖南"
+  },
+  {
+    "name": "新邵",
+    "cityId": "21204",
+    "province": "湖南"
+  },
+  {
+    "name": "衡东",
+    "cityId": "21217",
+    "province": "湖南"
+  },
+  {
+    "name": "临湘",
+    "cityId": "21219",
+    "province": "湖南"
+  },
+  {
+    "name": "攸",
+    "cityId": "21274",
+    "province": "湖南"
+  },
+  {
+    "name": "常宁",
+    "cityId": "21291",
+    "province": "湖南"
+  },
+  {
+    "name": "嘉禾",
+    "cityId": "21327",
+    "province": "湖南"
+  },
+  {
+    "name": "祁阳",
+    "cityId": "21382",
+    "province": "湖南"
+  },
+  {
+    "name": "沅江",
+    "cityId": "21383",
+    "province": "湖南"
+  },
+  {
+    "name": "保靖",
+    "cityId": "21390",
+    "province": "湖南"
+  },
+  {
+    "name": "沅陵",
+    "cityId": "21400",
+    "province": "湖南"
+  },
+  {
+    "name": "永兴",
+    "cityId": "21429",
+    "province": "湖南"
+  },
+  {
+    "name": "宜章",
+    "cityId": "21433",
+    "province": "湖南"
+  },
+  {
+    "name": "临武",
+    "cityId": "21450",
+    "province": "湖南"
+  },
+  {
+    "name": "桃源",
+    "cityId": "21451",
+    "province": "湖南"
+  },
+  {
+    "name": "泸溪",
+    "cityId": "21459",
+    "province": "湖南"
+  },
+  {
+    "name": "安仁",
+    "cityId": "21462",
+    "province": "湖南"
+  },
+  {
+    "name": "永顺",
+    "cityId": "21508",
+    "province": "湖南"
+  },
+  {
+    "name": "蓝山",
+    "cityId": "21561",
+    "province": "湖南"
+  },
+  {
+    "name": "湘阴",
+    "cityId": "21633",
+    "province": "湖南"
+  },
+  {
+    "name": "新宁",
+    "cityId": "21656",
+    "province": "湖南"
+  },
+  {
+    "name": "桂阳",
+    "cityId": "21675",
+    "province": "湖南"
+  },
+  {
+    "name": "桃江",
+    "cityId": "21715",
+    "province": "湖南"
+  },
+  {
+    "name": "洞口",
+    "cityId": "21734",
+    "province": "湖南"
+  },
+  {
+    "name": "安乡",
+    "cityId": "21787",
+    "province": "湖南"
+  },
+  {
+    "name": "江永",
+    "cityId": "21806",
+    "province": "湖南"
+  },
+  {
+    "name": "新田",
+    "cityId": "21817",
+    "province": "湖南"
+  },
+  {
+    "name": "古丈",
+    "cityId": "21825",
+    "province": "湖南"
+  },
+  {
+    "name": "桑植",
+    "cityId": "21869",
+    "province": "湖南"
+  },
+  {
+    "name": "平江",
+    "cityId": "21903",
+    "province": "湖南"
+  },
+  {
+    "name": "绥宁",
+    "cityId": "21990",
+    "province": "湖南"
+  },
+  {
+    "name": "道",
+    "cityId": "22000",
+    "province": "湖南"
+  },
+  {
+    "name": "广州",
+    "cityId": "32",
+    "province": "广东"
+  },
+  {
+    "name": "韶关",
+    "cityId": "422",
+    "province": "广东"
+  },
+  {
+    "name": "深圳",
+    "cityId": "30",
+    "province": "广东"
+  },
+  {
+    "name": "珠海",
+    "cityId": "31",
+    "province": "广东"
+  },
+  {
+    "name": "汕头",
+    "cityId": "447",
+    "province": "广东"
+  },
+  {
+    "name": "佛山",
+    "cityId": "251",
+    "province": "广东"
+  },
+  {
+    "name": "江门",
+    "cityId": "316",
+    "province": "广东"
+  },
+  {
+    "name": "湛江",
+    "cityId": "547",
+    "province": "广东"
+  },
+  {
+    "name": "茂名",
+    "cityId": "1105",
+    "province": "广东"
+  },
+  {
+    "name": "肇庆",
+    "cityId": "552",
+    "province": "广东"
+  },
+  {
+    "name": "惠州",
+    "cityId": "299",
+    "province": "广东"
+  },
+  {
+    "name": "梅州",
+    "cityId": "3053",
+    "province": "广东"
+  },
+  {
+    "name": "汕尾",
+    "cityId": "1436",
+    "province": "广东"
+  },
+  {
+    "name": "河源",
+    "cityId": "693",
+    "province": "广东"
+  },
+  {
+    "name": "阳江",
+    "cityId": "692",
+    "province": "广东"
+  },
+  {
+    "name": "清远",
+    "cityId": "1422",
+    "province": "广东"
+  },
+  {
+    "name": "东莞",
+    "cityId": "223",
+    "province": "广东"
+  },
+  {
+    "name": "中山",
+    "cityId": "553",
+    "province": "广东"
+  },
+  {
+    "name": "潮州",
+    "cityId": "215",
+    "province": "广东"
+  },
+  {
+    "name": "揭阳",
+    "cityId": "956",
+    "province": "广东"
+  },
+  {
+    "name": "云浮",
+    "cityId": "3933",
+    "province": "广东"
+  },
+  {
+    "name": "罗定",
+    "cityId": "339",
+    "province": "广东"
+  },
+  {
+    "name": "普宁",
+    "cityId": "389",
+    "province": "广东"
+  },
+  {
+    "name": "高州",
+    "cityId": "686",
+    "province": "广东"
+  },
+  {
+    "name": "台山",
+    "cityId": "729",
+    "province": "广东"
+  },
+  {
+    "name": "英德",
+    "cityId": "884",
+    "province": "广东"
+  },
+  {
+    "name": "龙川",
+    "cityId": "928",
+    "province": "广东"
+  },
+  {
+    "name": "乐昌",
+    "cityId": "938",
+    "province": "广东"
+  },
+  {
+    "name": "丰顺",
+    "cityId": "955",
+    "province": "广东"
+  },
+  {
+    "name": "阳春",
+    "cityId": "1103",
+    "province": "广东"
+  },
+  {
+    "name": "恩平",
+    "cityId": "1428",
+    "province": "广东"
+  },
+  {
+    "name": "遂溪",
+    "cityId": "2267",
+    "province": "广东"
+  },
+  {
+    "name": "连州",
+    "cityId": "3931",
+    "province": "广东"
+  },
+  {
+    "name": "阳山",
+    "cityId": "3932",
+    "province": "广东"
+  },
+  {
+    "name": "陆丰",
+    "cityId": "4145",
+    "province": "广东"
+  },
+  {
+    "name": "吴川",
+    "cityId": "7606",
+    "province": "广东"
+  },
+  {
+    "name": "四会",
+    "cityId": "7624",
+    "province": "广东"
+  },
+  {
+    "name": "怀集",
+    "cityId": "20828",
+    "province": "广东"
+  },
+  {
+    "name": "蕉岭",
+    "cityId": "20895",
+    "province": "广东"
+  },
+  {
+    "name": "陆河",
+    "cityId": "20928",
+    "province": "广东"
+  },
+  {
+    "name": "仁化",
+    "cityId": "20939",
+    "province": "广东"
+  },
+  {
+    "name": "信宜",
+    "cityId": "20956",
+    "province": "广东"
+  },
+  {
+    "name": "平远",
+    "cityId": "21058",
+    "province": "广东"
+  },
+  {
+    "name": "龙门",
+    "cityId": "21075",
+    "province": "广东"
+  },
+  {
+    "name": "徐闻",
+    "cityId": "21100",
+    "province": "广东"
+  },
+  {
+    "name": "金平",
+    "cityId": "21142",
+    "province": "广东"
+  },
+  {
+    "name": "阳西",
+    "cityId": "21162",
+    "province": "广东"
+  },
+  {
+    "name": "新丰",
+    "cityId": "21205",
+    "province": "广东"
+  },
+  {
+    "name": "始兴",
+    "cityId": "21216",
+    "province": "广东"
+  },
+  {
+    "name": "海丰",
+    "cityId": "21255",
+    "province": "广东"
+  },
+  {
+    "name": "江城",
+    "cityId": "21266",
+    "province": "广东"
+  },
+  {
+    "name": "翁源",
+    "cityId": "21347",
+    "province": "广东"
+  },
+  {
+    "name": "佛冈",
+    "cityId": "21375",
+    "province": "广东"
+  },
+  {
+    "name": "廉江",
+    "cityId": "21547",
+    "province": "广东"
+  },
+  {
+    "name": "连平",
+    "cityId": "21550",
+    "province": "广东"
+  },
+  {
+    "name": "广宁",
+    "cityId": "21585",
+    "province": "广东"
+  },
+  {
+    "name": "封开",
+    "cityId": "21595",
+    "province": "广东"
+  },
+  {
+    "name": "郁南",
+    "cityId": "21634",
+    "province": "广东"
+  },
+  {
+    "name": "大埔",
+    "cityId": "21645",
+    "province": "广东"
+  },
+  {
+    "name": "南雄",
+    "cityId": "21670",
+    "province": "广东"
+  },
+  {
+    "name": "饶平",
+    "cityId": "21696",
+    "province": "广东"
+  },
+  {
+    "name": "紫金",
+    "cityId": "21716",
+    "province": "广东"
+  },
+  {
+    "name": "博罗",
+    "cityId": "21728",
+    "province": "广东"
+  },
+  {
+    "name": "惠来",
+    "cityId": "21816",
+    "province": "广东"
+  },
+  {
+    "name": "德庆",
+    "cityId": "21918",
+    "province": "广东"
+  },
+  {
+    "name": "南澳",
+    "cityId": "21939",
+    "province": "广东"
+  },
+  {
+    "name": "雷州",
+    "cityId": "21970",
+    "province": "广东"
+  },
+  {
+    "name": "惠东",
+    "cityId": "21976",
+    "province": "广东"
+  },
+  {
+    "name": "东源",
+    "cityId": "21989",
+    "province": "广东"
+  },
+  {
+    "name": "揭西",
+    "cityId": "22003",
+    "province": "广东"
+  },
+  {
+    "name": "化州",
+    "cityId": "22017",
+    "province": "广东"
+  },
+  {
+    "name": "南宁",
+    "cityId": "380",
+    "province": "广西"
+  },
+  {
+    "name": "柳州",
+    "cityId": "354",
+    "province": "广西"
+  },
+  {
+    "name": "桂林",
+    "cityId": "33",
+    "province": "广西"
+  },
+  {
+    "name": "梧州",
+    "cityId": "492",
+    "province": "广西"
+  },
+  {
+    "name": "北海",
+    "cityId": "189",
+    "province": "广西"
+  },
+  {
+    "name": "防城港",
+    "cityId": "1677",
+    "province": "广西"
+  },
+  {
+    "name": "钦州",
+    "cityId": "1899",
+    "province": "广西"
+  },
+  {
+    "name": "贵港",
+    "cityId": "1518",
+    "province": "广西"
+  },
+  {
+    "name": "玉林",
+    "cityId": "1113",
+    "province": "广西"
+  },
+  {
+    "name": "百色",
+    "cityId": "1140",
+    "province": "广西"
+  },
+  {
+    "name": "贺州",
+    "cityId": "4146",
+    "province": "广西"
+  },
+  {
+    "name": "河池",
+    "cityId": "3969",
+    "province": "广西"
+  },
+  {
+    "name": "来宾",
+    "cityId": "1892",
+    "province": "广西"
+  },
+  {
+    "name": "崇左",
+    "cityId": "1896",
+    "province": "广西"
+  },
+  {
+    "name": "凭祥",
+    "cityId": "396",
+    "province": "广西"
+  },
+  {
+    "name": "阳朔",
+    "cityId": "871",
+    "province": "广西"
+  },
+  {
+    "name": "全州",
+    "cityId": "971",
+    "province": "广西"
+  },
+  {
+    "name": "平果",
+    "cityId": "1141",
+    "province": "广西"
+  },
+  {
+    "name": "陆川",
+    "cityId": "1494",
+    "province": "广西"
+  },
+  {
+    "name": "永福",
+    "cityId": "1890",
+    "province": "广西"
+  },
+  {
+    "name": "鹿寨",
+    "cityId": "1891",
+    "province": "广西"
+  },
+  {
+    "name": "南丹",
+    "cityId": "1893",
+    "province": "广西"
+  },
+  {
+    "name": "扶绥",
+    "cityId": "1895",
+    "province": "广西"
+  },
+  {
+    "name": "宁明",
+    "cityId": "1897",
+    "province": "广西"
+  },
+  {
+    "name": "隆安",
+    "cityId": "1900",
+    "province": "广西"
+  },
+  {
+    "name": "田东",
+    "cityId": "1901",
+    "province": "广西"
+  },
+  {
+    "name": "田林",
+    "cityId": "1903",
+    "province": "广西"
+  },
+  {
+    "name": "灵川",
+    "cityId": "2376",
+    "province": "广西"
+  },
+  {
+    "name": "合山",
+    "cityId": "3941",
+    "province": "广西"
+  },
+  {
+    "name": "桂平",
+    "cityId": "3968",
+    "province": "广西"
+  },
+  {
+    "name": "大新",
+    "cityId": "7531",
+    "province": "广西"
+  },
+  {
+    "name": "平南",
+    "cityId": "7538",
+    "province": "广西"
+  },
+  {
+    "name": "资源",
+    "cityId": "7541",
+    "province": "广西"
+  },
+  {
+    "name": "荔浦",
+    "cityId": "7607",
+    "province": "广西"
+  },
+  {
+    "name": "凤山",
+    "cityId": "7652",
+    "province": "广西"
+  },
+  {
+    "name": "象州",
+    "cityId": "20855",
+    "province": "广西"
+  },
+  {
+    "name": "灌阳",
+    "cityId": "20894",
+    "province": "广西"
+  },
+  {
+    "name": "苍梧",
+    "cityId": "20934",
+    "province": "广西"
+  },
+  {
+    "name": "灵山",
+    "cityId": "20953",
+    "province": "广西"
+  },
+  {
+    "name": "天等",
+    "cityId": "20992",
+    "province": "广西"
+  },
+  {
+    "name": "德保",
+    "cityId": "21037",
+    "province": "广西"
+  },
+  {
+    "name": "龙州",
+    "cityId": "21039",
+    "province": "广西"
+  },
+  {
+    "name": "宾阳",
+    "cityId": "21071",
+    "province": "广西"
+  },
+  {
+    "name": "上林",
+    "cityId": "21073",
+    "province": "广西"
+  },
+  {
+    "name": "藤",
+    "cityId": "21095",
+    "province": "广西"
+  },
+  {
+    "name": "昭平",
+    "cityId": "21172",
+    "province": "广西"
+  },
+  {
+    "name": "平乐",
+    "cityId": "21294",
+    "province": "广西"
+  },
+  {
+    "name": "岑溪",
+    "cityId": "21296",
+    "province": "广西"
+  },
+  {
+    "name": "上思",
+    "cityId": "21356",
+    "province": "广西"
+  },
+  {
+    "name": "靖西",
+    "cityId": "21417",
+    "province": "广西"
+  },
+  {
+    "name": "凌云",
+    "cityId": "21471",
+    "province": "广西"
+  },
+  {
+    "name": "柳城",
+    "cityId": "21479",
+    "province": "广西"
+  },
+  {
+    "name": "那坡",
+    "cityId": "21519",
+    "province": "广西"
+  },
+  {
+    "name": "东兰",
+    "cityId": "21566",
+    "province": "广西"
+  },
+  {
+    "name": "蒙山",
+    "cityId": "21591",
+    "province": "广西"
+  },
+  {
+    "name": "博白",
+    "cityId": "21659",
+    "province": "广西"
+  },
+  {
+    "name": "马山",
+    "cityId": "21676",
+    "province": "广西"
+  },
+  {
+    "name": "天峨",
+    "cityId": "21686",
+    "province": "广西"
+  },
+  {
+    "name": "北流",
+    "cityId": "21691",
+    "province": "广西"
+  },
+  {
+    "name": "融安",
+    "cityId": "21727",
+    "province": "广西"
+  },
+  {
+    "name": "西林",
+    "cityId": "21789",
+    "province": "广西"
+  },
+  {
+    "name": "容",
+    "cityId": "21797",
+    "province": "广西"
+  },
+  {
+    "name": "兴业",
+    "cityId": "21823",
+    "province": "广西"
+  },
+  {
+    "name": "乐业",
+    "cityId": "21836",
+    "province": "广西"
+  },
+  {
+    "name": "合浦",
+    "cityId": "21885",
+    "province": "广西"
+  },
+  {
+    "name": "忻城",
+    "cityId": "21922",
+    "province": "广西"
+  },
+  {
+    "name": "武宣",
+    "cityId": "21982",
+    "province": "广西"
+  },
+  {
+    "name": "浦北",
+    "cityId": "22009",
+    "province": "广西"
+  },
+  {
+    "name": "海口",
+    "cityId": "42",
+    "province": "海南"
+  },
+  {
+    "name": "三亚",
+    "cityId": "43",
+    "province": "海南"
+  },
+  {
+    "name": "三沙",
+    "cityId": "78689",
+    "province": "海南"
+  },
+  {
+    "name": "儋州",
+    "cityId": "57",
+    "province": "海南"
+  },
+  {
+    "name": "文昌",
+    "cityId": "44",
+    "province": "海南"
+  },
+  {
+    "name": "万宁",
+    "cityId": "45",
+    "province": "海南"
+  },
+  {
+    "name": "五指山",
+    "cityId": "46",
+    "province": "海南"
+  },
+  {
+    "name": "屯昌",
+    "cityId": "47",
+    "province": "海南"
+  },
+  {
+    "name": "东方",
+    "cityId": "48",
+    "province": "海南"
+  },
+  {
+    "name": "定安",
+    "cityId": "50",
+    "province": "海南"
+  },
+  {
+    "name": "琼海",
+    "cityId": "52",
+    "province": "海南"
+  },
+  {
+    "name": "海南",
+    "cityId": "7794",
+    "province": "海南"
+  },
+  {
+    "name": "澄迈",
+    "cityId": "20836",
+    "province": "海南"
+  },
+  {
+    "name": "临高",
+    "cityId": "20868",
+    "province": "海南"
+  },
+  {
+    "name": "重庆",
+    "cityId": "4",
+    "province": "重庆"
+  },
+  {
+    "name": "成都",
+    "cityId": "28",
+    "province": "四川"
+  },
+  {
+    "name": "自贡",
+    "cityId": "544",
+    "province": "四川"
+  },
+  {
+    "name": "攀枝花",
+    "cityId": "1097",
+    "province": "四川"
+  },
+  {
+    "name": "泸州",
+    "cityId": "355",
+    "province": "四川"
+  },
+  {
+    "name": "德阳",
+    "cityId": "237",
+    "province": "四川"
+  },
+  {
+    "name": "绵阳",
+    "cityId": "370",
+    "province": "四川"
+  },
+  {
+    "name": "广元",
+    "cityId": "267",
+    "province": "四川"
+  },
+  {
+    "name": "遂宁",
+    "cityId": "1371",
+    "province": "四川"
+  },
+  {
+    "name": "内江",
+    "cityId": "1597",
+    "province": "四川"
+  },
+  {
+    "name": "乐山",
+    "cityId": "345",
+    "province": "四川"
+  },
+  {
+    "name": "南充",
+    "cityId": "377",
+    "province": "四川"
+  },
+  {
+    "name": "眉山",
+    "cityId": "1148",
+    "province": "四川"
+  },
+  {
+    "name": "宜宾",
+    "cityId": "514",
+    "province": "四川"
+  },
+  {
+    "name": "广安",
+    "cityId": "1100",
+    "province": "四川"
+  },
+  {
+    "name": "达州",
+    "cityId": "1233",
+    "province": "四川"
+  },
+  {
+    "name": "雅安",
+    "cityId": "3277",
+    "province": "四川"
+  },
+  {
+    "name": "巴中",
+    "cityId": "3966",
+    "province": "四川"
+  },
+  {
+    "name": "资阳",
+    "cityId": "1560",
+    "province": "四川"
+  },
+  {
+    "name": "阿坝",
+    "cityId": "21958",
+    "province": "四川"
+  },
+  {
+    "name": "甘孜",
+    "cityId": "21672",
+    "province": "四川"
+  },
+  {
+    "name": "凉山",
+    "cityId": "7537",
+    "province": "四川"
+  },
+  {
+    "name": "九寨沟",
+    "cityId": "91",
+    "province": "四川"
+  },
+  {
+    "name": "都江堰",
+    "cityId": "94",
+    "province": "四川"
+  },
+  {
+    "name": "峨眉山",
+    "cityId": "95",
+    "province": "四川"
+  },
+  {
+    "name": "西昌",
+    "cityId": "494",
+    "province": "四川"
+  },
+  {
+    "name": "广汉",
+    "cityId": "750",
+    "province": "四川"
+  },
+  {
+    "name": "江油",
+    "cityId": "1054",
+    "province": "四川"
+  },
+  {
+    "name": "万源",
+    "cityId": "1099",
+    "province": "四川"
+  },
+  {
+    "name": "稻城",
+    "cityId": "1222",
+    "province": "四川"
+  },
+  {
+    "name": "营山",
+    "cityId": "1336",
+    "province": "四川"
+  },
+  {
+    "name": "松潘",
+    "cityId": "1372",
+    "province": "四川"
+  },
+  {
+    "name": "资中",
+    "cityId": "1491",
+    "province": "四川"
+  },
+  {
+    "name": "米易",
+    "cityId": "1515",
+    "province": "四川"
+  },
+  {
+    "name": "德昌",
+    "cityId": "1516",
+    "province": "四川"
+  },
+  {
+    "name": "汉源",
+    "cityId": "1517",
+    "province": "四川"
+  },
+  {
+    "name": "隆昌",
+    "cityId": "1593",
+    "province": "四川"
+  },
+  {
+    "name": "宣汉",
+    "cityId": "2204",
+    "province": "四川"
+  },
+  {
+    "name": "渠",
+    "cityId": "2219",
+    "province": "四川"
+  },
+  {
+    "name": "开江",
+    "cityId": "2249",
+    "province": "四川"
+  },
+  {
+    "name": "蓬安",
+    "cityId": "2550",
+    "province": "四川"
+  },
+  {
+    "name": "蓬溪",
+    "cityId": "2551",
+    "province": "四川"
+  },
+  {
+    "name": "大英",
+    "cityId": "2552",
+    "province": "四川"
+  },
+  {
+    "name": "金堂",
+    "cityId": "2553",
+    "province": "四川"
+  },
+  {
+    "name": "梓潼",
+    "cityId": "2555",
+    "province": "四川"
+  },
+  {
+    "name": "绵竹",
+    "cityId": "2625",
+    "province": "四川"
+  },
+  {
+    "name": "三台",
+    "cityId": "2735",
+    "province": "四川"
+  },
+  {
+    "name": "阆中",
+    "cityId": "3275",
+    "province": "四川"
+  },
+  {
+    "name": "康定",
+    "cityId": "4130",
+    "province": "四川"
+  },
+  {
+    "name": "马尔康",
+    "cityId": "7540",
+    "province": "四川"
+  },
+  {
+    "name": "泸定",
+    "cityId": "7549",
+    "province": "四川"
+  },
+  {
+    "name": "彭州",
+    "cityId": "7550",
+    "province": "四川"
+  },
+  {
+    "name": "邛崃",
+    "cityId": "7553",
+    "province": "四川"
+  },
+  {
+    "name": "射洪",
+    "cityId": "7575",
+    "province": "四川"
+  },
+  {
+    "name": "天全",
+    "cityId": "7599",
+    "province": "四川"
+  },
+  {
+    "name": "崇州",
+    "cityId": "7678",
+    "province": "四川"
+  },
+  {
+    "name": "大邑",
+    "cityId": "7716",
+    "province": "四川"
+  },
+  {
+    "name": "简阳",
+    "cityId": "7744",
+    "province": "四川"
+  },
+  {
+    "name": "理",
+    "cityId": "7751",
+    "province": "四川"
+  },
+  {
+    "name": "若尔盖",
+    "cityId": "7834",
+    "province": "四川"
+  },
+  {
+    "name": "红原",
+    "cityId": "7835",
+    "province": "四川"
+  },
+  {
+    "name": "布拖",
+    "cityId": "10252",
+    "province": "四川"
+  },
+  {
+    "name": "丹巴",
+    "cityId": "10272",
+    "province": "四川"
+  },
+  {
+    "name": "洪雅",
+    "cityId": "10296",
+    "province": "四川"
+  },
+  {
+    "name": "茂",
+    "cityId": "10298",
+    "province": "四川"
+  },
+  {
+    "name": "兴文",
+    "cityId": "20856",
+    "province": "四川"
+  },
+  {
+    "name": "盐边",
+    "cityId": "20903",
+    "province": "四川"
+  },
+  {
+    "name": "壤塘",
+    "cityId": "20913",
+    "province": "四川"
+  },
+  {
+    "name": "得荣",
+    "cityId": "20920",
+    "province": "四川"
+  },
+  {
+    "name": "青神",
+    "cityId": "20940",
+    "province": "四川"
+  },
+  {
+    "name": "昭觉",
+    "cityId": "20966",
+    "province": "四川"
+  },
+  {
+    "name": "长宁",
+    "cityId": "20967",
+    "province": "四川"
+  },
+  {
+    "name": "理塘",
+    "cityId": "20972",
+    "province": "四川"
+  },
+  {
+    "name": "乐至",
+    "cityId": "20974",
+    "province": "四川"
+  },
+  {
+    "name": "江安",
+    "cityId": "20977",
+    "province": "四川"
+  },
+  {
+    "name": "炉霍",
+    "cityId": "20986",
+    "province": "四川"
+  },
+  {
+    "name": "井研",
+    "cityId": "20999",
+    "province": "四川"
+  },
+  {
+    "name": "邻水",
+    "cityId": "21036",
+    "province": "四川"
+  },
+  {
+    "name": "西充",
+    "cityId": "21040",
+    "province": "四川"
+  },
+  {
+    "name": "雷波",
+    "cityId": "21057",
+    "province": "四川"
+  },
+  {
+    "name": "威远",
+    "cityId": "21077",
+    "province": "四川"
+  },
+  {
+    "name": "荣",
+    "cityId": "21092",
+    "province": "四川"
+  },
+  {
+    "name": "雅江",
+    "cityId": "21096",
+    "province": "四川"
+  },
+  {
+    "name": "旺苍",
+    "cityId": "21106",
+    "province": "四川"
+  },
+  {
+    "name": "通江",
+    "cityId": "21112",
+    "province": "四川"
+  },
+  {
+    "name": "色达",
+    "cityId": "21116",
+    "province": "四川"
+  },
+  {
+    "name": "芦山",
+    "cityId": "21145",
+    "province": "四川"
+  },
+  {
+    "name": "盐源",
+    "cityId": "21182",
+    "province": "四川"
+  },
+  {
+    "name": "丹棱",
+    "cityId": "21191",
+    "province": "四川"
+  },
+  {
+    "name": "宝兴",
+    "cityId": "21202",
+    "province": "四川"
+  },
+  {
+    "name": "合江",
+    "cityId": "21213",
+    "province": "四川"
+  },
+  {
+    "name": "武胜",
+    "cityId": "21232",
+    "province": "四川"
+  },
+  {
+    "name": "石渠",
+    "cityId": "21247",
+    "province": "四川"
+  },
+  {
+    "name": "盐亭",
+    "cityId": "21248",
+    "province": "四川"
+  },
+  {
+    "name": "筠连",
+    "cityId": "21250",
+    "province": "四川"
+  },
+  {
+    "name": "会理",
+    "cityId": "21272",
+    "province": "四川"
+  },
+  {
+    "name": "喜德",
+    "cityId": "21292",
+    "province": "四川"
+  },
+  {
+    "name": "犍为",
+    "cityId": "21293",
+    "province": "四川"
+  },
+  {
+    "name": "南部",
+    "cityId": "21301",
+    "province": "四川"
+  },
+  {
+    "name": "高",
+    "cityId": "21306",
+    "province": "四川"
+  },
+  {
+    "name": "普格",
+    "cityId": "21329",
+    "province": "四川"
+  },
+  {
+    "name": "西",
+    "cityId": "21344",
+    "province": "四川"
+  },
+  {
+    "name": "宁南",
+    "cityId": "21346",
+    "province": "四川"
+  },
+  {
+    "name": "新龙",
+    "cityId": "21348",
+    "province": "四川"
+  },
+  {
+    "name": "道孚",
+    "cityId": "21366",
+    "province": "四川"
+  },
+  {
+    "name": "荥经",
+    "cityId": "21372",
+    "province": "四川"
+  },
+  {
+    "name": "富顺",
+    "cityId": "21386",
+    "province": "四川"
+  },
+  {
+    "name": "越西",
+    "cityId": "21453",
+    "province": "四川"
+  },
+  {
+    "name": "夹江",
+    "cityId": "21458",
+    "province": "四川"
+  },
+  {
+    "name": "金阳",
+    "cityId": "21476",
+    "province": "四川"
+  },
+  {
+    "name": "屏山",
+    "cityId": "21492",
+    "province": "四川"
+  },
+  {
+    "name": "珙",
+    "cityId": "21544",
+    "province": "四川"
+  },
+  {
+    "name": "仪陇",
+    "cityId": "21552",
+    "province": "四川"
+  },
+  {
+    "name": "青川",
+    "cityId": "21555",
+    "province": "四川"
+  },
+  {
+    "name": "巴塘",
+    "cityId": "21557",
+    "province": "四川"
+  },
+  {
+    "name": "什邡",
+    "cityId": "21564",
+    "province": "四川"
+  },
+  {
+    "name": "华蓥",
+    "cityId": "21588",
+    "province": "四川"
+  },
+  {
+    "name": "苍溪",
+    "cityId": "21605",
+    "province": "四川"
+  },
+  {
+    "name": "泸",
+    "cityId": "21607",
+    "province": "四川"
+  },
+  {
+    "name": "小金",
+    "cityId": "21609",
+    "province": "四川"
+  },
+  {
+    "name": "安岳",
+    "cityId": "21636",
+    "province": "四川"
+  },
+  {
+    "name": "古蔺",
+    "cityId": "21655",
+    "province": "四川"
+  },
+  {
+    "name": "蒲江",
+    "cityId": "21687",
+    "province": "四川"
+  },
+  {
+    "name": "平昌",
+    "cityId": "21689",
+    "province": "四川"
+  },
+  {
+    "name": "中江",
+    "cityId": "21704",
+    "province": "四川"
+  },
+  {
+    "name": "叙永",
+    "cityId": "21719",
+    "province": "四川"
+  },
+  {
+    "name": "冕宁",
+    "cityId": "21742",
+    "province": "四川"
+  },
+  {
+    "name": "岳池",
+    "cityId": "21755",
+    "province": "四川"
+  },
+  {
+    "name": "白玉",
+    "cityId": "21805",
+    "province": "四川"
+  },
+  {
+    "name": "剑阁",
+    "cityId": "21826",
+    "province": "四川"
+  },
+  {
+    "name": "沐川",
+    "cityId": "21856",
+    "province": "四川"
+  },
+  {
+    "name": "石棉",
+    "cityId": "21865",
+    "province": "四川"
+  },
+  {
+    "name": "美姑",
+    "cityId": "21875",
+    "province": "四川"
+  },
+  {
+    "name": "汶川",
+    "cityId": "21883",
+    "province": "四川"
+  },
+  {
+    "name": "会东",
+    "cityId": "21895",
+    "province": "四川"
+  },
+  {
+    "name": "平武",
+    "cityId": "21909",
+    "province": "四川"
+  },
+  {
+    "name": "罗江",
+    "cityId": "21910",
+    "province": "四川"
+  },
+  {
+    "name": "黑水",
+    "cityId": "21928",
+    "province": "四川"
+  },
+  {
+    "name": "甘洛",
+    "cityId": "21931",
+    "province": "四川"
+  },
+  {
+    "name": "大竹",
+    "cityId": "21952",
+    "province": "四川"
+  },
+  {
+    "name": "乡城",
+    "cityId": "21972",
+    "province": "四川"
+  },
+  {
+    "name": "南江",
+    "cityId": "21980",
+    "province": "四川"
+  },
+  {
+    "name": "德格",
+    "cityId": "21999",
+    "province": "四川"
+  },
+  {
+    "name": "仁寿",
+    "cityId": "22001",
+    "province": "四川"
+  },
+  {
+    "name": "九龙",
+    "cityId": "78690",
+    "province": "四川"
+  },
+  {
+    "name": "贵阳",
+    "cityId": "38",
+    "province": "贵州"
+  },
+  {
+    "name": "六盘水",
+    "cityId": "605",
+    "province": "贵州"
+  },
+  {
+    "name": "遵义",
+    "cityId": "558",
+    "province": "贵州"
+  },
+  {
+    "name": "安顺",
+    "cityId": "179",
+    "province": "贵州"
+  },
+  {
+    "name": "毕节",
+    "cityId": "22031",
+    "province": "贵州"
+  },
+  {
+    "name": "铜仁",
+    "cityId": "22033",
+    "province": "贵州"
+  },
+  {
+    "name": "黔西南",
+    "cityId": "21613",
+    "province": "贵州"
+  },
+  {
+    "name": "黔东南",
+    "cityId": "21778",
+    "province": "贵州"
+  },
+  {
+    "name": "黔南",
+    "cityId": "21179",
+    "province": "贵州"
+  },
+  {
+    "name": "施秉",
+    "cityId": "312",
+    "province": "贵州"
+  },
+  {
+    "name": "凯里",
+    "cityId": "333",
+    "province": "贵州"
+  },
+  {
+    "name": "都匀",
+    "cityId": "975",
+    "province": "贵州"
+  },
+  {
+    "name": "贵定",
+    "cityId": "976",
+    "province": "贵州"
+  },
+  {
+    "name": "桐梓",
+    "cityId": "983",
+    "province": "贵州"
+  },
+  {
+    "name": "镇远",
+    "cityId": "986",
+    "province": "贵州"
+  },
+  {
+    "name": "独山",
+    "cityId": "1114",
+    "province": "贵州"
+  },
+  {
+    "name": "兴义",
+    "cityId": "1139",
+    "province": "贵州"
+  },
+  {
+    "name": "绥阳",
+    "cityId": "1603",
+    "province": "贵州"
+  },
+  {
+    "name": "荔波",
+    "cityId": "1708",
+    "province": "贵州"
+  },
+  {
+    "name": "龙里",
+    "cityId": "1888",
+    "province": "贵州"
+  },
+  {
+    "name": "修文",
+    "cityId": "1953",
+    "province": "贵州"
+  },
+  {
+    "name": "册亨",
+    "cityId": "2462",
+    "province": "贵州"
+  },
+  {
+    "name": "安龙",
+    "cityId": "2465",
+    "province": "贵州"
+  },
+  {
+    "name": "麻江",
+    "cityId": "2485",
+    "province": "贵州"
+  },
+  {
+    "name": "福泉",
+    "cityId": "2487",
+    "province": "贵州"
+  },
+  {
+    "name": "黎平",
+    "cityId": "3852",
+    "province": "贵州"
+  },
+  {
+    "name": "赤水",
+    "cityId": "7544",
+    "province": "贵州"
+  },
+  {
+    "name": "仁怀",
+    "cityId": "7619",
+    "province": "贵州"
+  },
+  {
+    "name": "清镇",
+    "cityId": "7642",
+    "province": "贵州"
+  },
+  {
+    "name": "瓮安",
+    "cityId": "7711",
+    "province": "贵州"
+  },
+  {
+    "name": "石阡",
+    "cityId": "7723",
+    "province": "贵州"
+  },
+  {
+    "name": "长顺",
+    "cityId": "20793",
+    "province": "贵州"
+  },
+  {
+    "name": "惠水",
+    "cityId": "20846",
+    "province": "贵州"
+  },
+  {
+    "name": "盘州",
+    "cityId": "20854",
+    "province": "贵州"
+  },
+  {
+    "name": "开阳",
+    "cityId": "20877",
+    "province": "贵州"
+  },
+  {
+    "name": "丹寨",
+    "cityId": "20941",
+    "province": "贵州"
+  },
+  {
+    "name": "普定",
+    "cityId": "20973",
+    "province": "贵州"
+  },
+  {
+    "name": "从江",
+    "cityId": "20995",
+    "province": "贵州"
+  },
+  {
+    "name": "榕江",
+    "cityId": "21080",
+    "province": "贵州"
+  },
+  {
+    "name": "三穗",
+    "cityId": "21087",
+    "province": "贵州"
+  },
+  {
+    "name": "息烽",
+    "cityId": "21093",
+    "province": "贵州"
+  },
+  {
+    "name": "凤冈",
+    "cityId": "21105",
+    "province": "贵州"
+  },
+  {
+    "name": "正安",
+    "cityId": "21173",
+    "province": "贵州"
+  },
+  {
+    "name": "思南",
+    "cityId": "21193",
+    "province": "贵州"
+  },
+  {
+    "name": "黔西",
+    "cityId": "21199",
+    "province": "贵州"
+  },
+  {
+    "name": "习水",
+    "cityId": "21203",
+    "province": "贵州"
+  },
+  {
+    "name": "剑河",
+    "cityId": "21231",
+    "province": "贵州"
+  },
+  {
+    "name": "湄潭",
+    "cityId": "21251",
+    "province": "贵州"
+  },
+  {
+    "name": "雷山",
+    "cityId": "21286",
+    "province": "贵州"
+  },
+  {
+    "name": "兴仁",
+    "cityId": "21287",
+    "province": "贵州"
+  },
+  {
+    "name": "德江",
+    "cityId": "21303",
+    "province": "贵州"
+  },
+  {
+    "name": "江口",
+    "cityId": "21408",
+    "province": "贵州"
+  },
+  {
+    "name": "织金",
+    "cityId": "21436",
+    "province": "贵州"
+  },
+  {
+    "name": "纳雍",
+    "cityId": "21481",
+    "province": "贵州"
+  },
+  {
+    "name": "晴隆",
+    "cityId": "21496",
+    "province": "贵州"
+  },
+  {
+    "name": "望谟",
+    "cityId": "21539",
+    "province": "贵州"
+  },
+  {
+    "name": "赫章",
+    "cityId": "21575",
+    "province": "贵州"
+  },
+  {
+    "name": "金沙",
+    "cityId": "21629",
+    "province": "贵州"
+  },
+  {
+    "name": "岑巩",
+    "cityId": "21679",
+    "province": "贵州"
+  },
+  {
+    "name": "锦屏",
+    "cityId": "21702",
+    "province": "贵州"
+  },
+  {
+    "name": "大方",
+    "cityId": "21759",
+    "province": "贵州"
+  },
+  {
+    "name": "罗甸",
+    "cityId": "21832",
+    "province": "贵州"
+  },
+  {
+    "name": "天柱",
+    "cityId": "21849",
+    "province": "贵州"
+  },
+  {
+    "name": "黄平",
+    "cityId": "21894",
+    "province": "贵州"
+  },
+  {
+    "name": "贞丰",
+    "cityId": "21913",
+    "province": "贵州"
+  },
+  {
+    "name": "余庆",
+    "cityId": "21915",
+    "province": "贵州"
+  },
+  {
+    "name": "普安",
+    "cityId": "21942",
+    "province": "贵州"
+  },
+  {
+    "name": "平塘",
+    "cityId": "21962",
+    "province": "贵州"
+  },
+  {
+    "name": "昆明",
+    "cityId": "34",
+    "province": "云南"
+  },
+  {
+    "name": "曲靖",
+    "cityId": "985",
+    "province": "云南"
+  },
+  {
+    "name": "玉溪",
+    "cityId": "186",
+    "province": "云南"
+  },
+  {
+    "name": "保山",
+    "cityId": "197",
+    "province": "云南"
+  },
+  {
+    "name": "昭通",
+    "cityId": "555",
+    "province": "云南"
+  },
+  {
+    "name": "丽江",
+    "cityId": "37",
+    "province": "云南"
+  },
+  {
+    "name": "普洱",
+    "cityId": "3996",
+    "province": "云南"
+  },
+  {
+    "name": "临沧",
+    "cityId": "1236",
+    "province": "云南"
+  },
+  {
+    "name": "楚雄",
+    "cityId": "21658",
+    "province": "云南"
+  },
+  {
+    "name": "红河",
+    "cityId": "21262",
+    "province": "云南"
+  },
+  {
+    "name": "文山",
+    "cityId": "20963",
+    "province": "云南"
+  },
+  {
+    "name": "西双版纳",
+    "cityId": "35",
+    "province": "云南"
+  },
+  {
+    "name": "大理",
+    "cityId": "669326",
+    "province": "云南"
+  },
+  {
+    "name": "德宏",
+    "cityId": "365",
+    "province": "云南"
+  },
+  {
+    "name": "怒江",
+    "cityId": "1806",
+    "province": "云南"
+  },
+  {
+    "name": "迪庆",
+    "cityId": "93",
+    "province": "云南"
+  },
+  {
+    "name": "景洪",
+    "cityId": "309",
+    "province": "云南"
+  },
+  {
+    "name": "瑞丽",
+    "cityId": "412",
+    "province": "云南"
+  },
+  {
+    "name": "香格里拉",
+    "cityId": "660",
+    "province": "云南"
+  },
+  {
+    "name": "罗平",
+    "cityId": "869",
+    "province": "云南"
+  },
+  {
+    "name": "宣威",
+    "cityId": "984",
+    "province": "云南"
+  },
+  {
+    "name": "石屏",
+    "cityId": "1330",
+    "province": "云南"
+  },
+  {
+    "name": "永平",
+    "cityId": "1331",
+    "province": "云南"
+  },
+  {
+    "name": "开远",
+    "cityId": "1333",
+    "province": "云南"
+  },
+  {
+    "name": "腾冲",
+    "cityId": "1819",
+    "province": "云南"
+  },
+  {
+    "name": "师宗",
+    "cityId": "1904",
+    "province": "云南"
+  },
+  {
+    "name": "彝良",
+    "cityId": "2308",
+    "province": "云南"
+  },
+  {
+    "name": "大关",
+    "cityId": "2309",
+    "province": "云南"
+  },
+  {
+    "name": "盐津",
+    "cityId": "2311",
+    "province": "云南"
+  },
+  {
+    "name": "水富",
+    "cityId": "2313",
+    "province": "云南"
+  },
+  {
+    "name": "蒙自",
+    "cityId": "2431",
+    "province": "云南"
+  },
+  {
+    "name": "建水",
+    "cityId": "2442",
+    "province": "云南"
+  },
+  {
+    "name": "永胜",
+    "cityId": "2788",
+    "province": "云南"
+  },
+  {
+    "name": "个旧",
+    "cityId": "3922",
+    "province": "云南"
+  },
+  {
+    "name": "德钦",
+    "cityId": "3928",
+    "province": "云南"
+  },
+  {
+    "name": "陆良",
+    "cityId": "3930",
+    "province": "云南"
+  },
+  {
+    "name": "芒",
+    "cityId": "3997",
+    "province": "云南"
+  },
+  {
+    "name": "弥勒",
+    "cityId": "4243",
+    "province": "云南"
+  },
+  {
+    "name": "元阳",
+    "cityId": "7594",
+    "province": "云南"
+  },
+  {
+    "name": "泸西",
+    "cityId": "7682",
+    "province": "云南"
+  },
+  {
+    "name": "宜良",
+    "cityId": "7791",
+    "province": "云南"
+  },
+  {
+    "name": "洱源",
+    "cityId": "7843",
+    "province": "云南"
+  },
+  {
+    "name": "广南",
+    "cityId": "20862",
+    "province": "云南"
+  },
+  {
+    "name": "禄丰",
+    "cityId": "20879",
+    "province": "云南"
+  },
+  {
+    "name": "会泽",
+    "cityId": "20899",
+    "province": "云南"
+  },
+  {
+    "name": "澄江",
+    "cityId": "20919",
+    "province": "云南"
+  },
+  {
+    "name": "元谋",
+    "cityId": "20960",
+    "province": "云南"
+  },
+  {
+    "name": "双柏",
+    "cityId": "20965",
+    "province": "云南"
+  },
+  {
+    "name": "盈江",
+    "cityId": "20975",
+    "province": "云南"
+  },
+  {
+    "name": "姚安",
+    "cityId": "21076",
+    "province": "云南"
+  },
+  {
+    "name": "马龙",
+    "cityId": "21098",
+    "province": "云南"
+  },
+  {
+    "name": "龙陵",
+    "cityId": "21103",
+    "province": "云南"
+  },
+  {
+    "name": "西畴",
+    "cityId": "21117",
+    "province": "云南"
+  },
+  {
+    "name": "马关",
+    "cityId": "21125",
+    "province": "云南"
+  },
+  {
+    "name": "牟定",
+    "cityId": "21146",
+    "province": "云南"
+  },
+  {
+    "name": "大姚",
+    "cityId": "21150",
+    "province": "云南"
+  },
+  {
+    "name": "勐腊",
+    "cityId": "21208",
+    "province": "云南"
+  },
+  {
+    "name": "鲁甸",
+    "cityId": "21218",
+    "province": "云南"
+  },
+  {
+    "name": "巧家",
+    "cityId": "21220",
+    "province": "云南"
+  },
+  {
+    "name": "通海",
+    "cityId": "21244",
+    "province": "云南"
+  },
+  {
+    "name": "福贡",
+    "cityId": "21246",
+    "province": "云南"
+  },
+  {
+    "name": "云",
+    "cityId": "21252",
+    "province": "云南"
+  },
+  {
+    "name": "昌宁",
+    "cityId": "21264",
+    "province": "云南"
+  },
+  {
+    "name": "弥渡",
+    "cityId": "21267",
+    "province": "云南"
+  },
+  {
+    "name": "镇雄",
+    "cityId": "21313",
+    "province": "云南"
+  },
+  {
+    "name": "永善",
+    "cityId": "21345",
+    "province": "云南"
+  },
+  {
+    "name": "永德",
+    "cityId": "21381",
+    "province": "云南"
+  },
+  {
+    "name": "南华",
+    "cityId": "21440",
+    "province": "云南"
+  },
+  {
+    "name": "武定",
+    "cityId": "21443",
+    "province": "云南"
+  },
+  {
+    "name": "华坪",
+    "cityId": "21446",
+    "province": "云南"
+  },
+  {
+    "name": "勐海",
+    "cityId": "21474",
+    "province": "云南"
+  },
+  {
+    "name": "陇川",
+    "cityId": "21525",
+    "province": "云南"
+  },
+  {
+    "name": "嵩明",
+    "cityId": "21528",
+    "province": "云南"
+  },
+  {
+    "name": "鹤庆",
+    "cityId": "21530",
+    "province": "云南"
+  },
+  {
+    "name": "泸水",
+    "cityId": "21567",
+    "province": "云南"
+  },
+  {
+    "name": "易门",
+    "cityId": "21599",
+    "province": "云南"
+  },
+  {
+    "name": "绿春",
+    "cityId": "21623",
+    "province": "云南"
+  },
+  {
+    "name": "麻栗坡",
+    "cityId": "21625",
+    "province": "云南"
+  },
+  {
+    "name": "富民",
+    "cityId": "21631",
+    "province": "云南"
+  },
+  {
+    "name": "富宁",
+    "cityId": "21698",
+    "province": "云南"
+  },
+  {
+    "name": "施甸",
+    "cityId": "21743",
+    "province": "云南"
+  },
+  {
+    "name": "永仁",
+    "cityId": "21751",
+    "province": "云南"
+  },
+  {
+    "name": "富源",
+    "cityId": "21772",
+    "province": "云南"
+  },
+  {
+    "name": "梁河",
+    "cityId": "21802",
+    "province": "云南"
+  },
+  {
+    "name": "丘北",
+    "cityId": "21807",
+    "province": "云南"
+  },
+  {
+    "name": "凤庆",
+    "cityId": "21808",
+    "province": "云南"
+  },
+  {
+    "name": "宾川",
+    "cityId": "21857",
+    "province": "云南"
+  },
+  {
+    "name": "威信",
+    "cityId": "21889",
+    "province": "云南"
+  },
+  {
+    "name": "剑川",
+    "cityId": "21899",
+    "province": "云南"
+  },
+  {
+    "name": "华宁",
+    "cityId": "21901",
+    "province": "云南"
+  },
+  {
+    "name": "绥江",
+    "cityId": "21947",
+    "province": "云南"
+  },
+  {
+    "name": "祥云",
+    "cityId": "22002",
+    "province": "云南"
+  },
+  {
+    "name": "砚山",
+    "cityId": "22006",
+    "province": "云南"
+  },
+  {
+    "name": "镇康",
+    "cityId": "22015",
+    "province": "云南"
+  },
+  {
+    "name": "拉萨",
+    "cityId": "41",
+    "province": "西藏"
+  },
+  {
+    "name": "日喀则",
+    "cityId": "92",
+    "province": "西藏"
+  },
+  {
+    "name": "昌都",
+    "cityId": "575",
+    "province": "西藏"
+  },
+  {
+    "name": "林芝",
+    "cityId": "108",
+    "province": "西藏"
+  },
+  {
+    "name": "山南",
+    "cityId": "439",
+    "province": "西藏"
+  },
+  {
+    "name": "那曲",
+    "cityId": "3839",
+    "province": "西藏"
+  },
+  {
+    "name": "阿里",
+    "cityId": "97",
+    "province": "西藏"
+  },
+  {
+    "name": "曲水",
+    "cityId": "3008",
+    "province": "西藏"
+  },
+  {
+    "name": "申扎",
+    "cityId": "20839",
+    "province": "西藏"
+  },
+  {
+    "name": "比如",
+    "cityId": "20845",
+    "province": "西藏"
+  },
+  {
+    "name": "错那",
+    "cityId": "20848",
+    "province": "西藏"
+  },
+  {
+    "name": "江孜",
+    "cityId": "20859",
+    "province": "西藏"
+  },
+  {
+    "name": "察雅",
+    "cityId": "20870",
+    "province": "西藏"
+  },
+  {
+    "name": "尼木",
+    "cityId": "20912",
+    "province": "西藏"
+  },
+  {
+    "name": "萨迦",
+    "cityId": "20961",
+    "province": "西藏"
+  },
+  {
+    "name": "边坝",
+    "cityId": "20981",
+    "province": "西藏"
+  },
+  {
+    "name": "拉孜",
+    "cityId": "20991",
+    "province": "西藏"
+  },
+  {
+    "name": "措勤",
+    "cityId": "21028",
+    "province": "西藏"
+  },
+  {
+    "name": "墨脱",
+    "cityId": "21031",
+    "province": "西藏"
+  },
+  {
+    "name": "亚东",
+    "cityId": "21050",
+    "province": "西藏"
+  },
+  {
+    "name": "噶尔",
+    "cityId": "21068",
+    "province": "西藏"
+  },
+  {
+    "name": "八宿",
+    "cityId": "21120",
+    "province": "西藏"
+  },
+  {
+    "name": "定日",
+    "cityId": "21137",
+    "province": "西藏"
+  },
+  {
+    "name": "仲巴",
+    "cityId": "21149",
+    "province": "西藏"
+  },
+  {
+    "name": "左贡",
+    "cityId": "21163",
+    "province": "西藏"
+  },
+  {
+    "name": "日土",
+    "cityId": "21167",
+    "province": "西藏"
+  },
+  {
+    "name": "江达",
+    "cityId": "21169",
+    "province": "西藏"
+  },
+  {
+    "name": "昂仁",
+    "cityId": "21176",
+    "province": "西藏"
+  },
+  {
+    "name": "墨竹工卡",
+    "cityId": "21178",
+    "province": "西藏"
+  },
+  {
+    "name": "乃东",
+    "cityId": "21222",
+    "province": "西藏"
+  },
+  {
+    "name": "浪卡子",
+    "cityId": "21285",
+    "province": "西藏"
+  },
+  {
+    "name": "改则",
+    "cityId": "21289",
+    "province": "西藏"
+  },
+  {
+    "name": "札达",
+    "cityId": "21290",
+    "province": "西藏"
+  },
+  {
+    "name": "白朗",
+    "cityId": "21310",
+    "province": "西藏"
+  },
+  {
+    "name": "丁青",
+    "cityId": "21315",
+    "province": "西藏"
+  },
+  {
+    "name": "达孜",
+    "cityId": "21325",
+    "province": "西藏"
+  },
+  {
+    "name": "工布江达",
+    "cityId": "21350",
+    "province": "西藏"
+  },
+  {
+    "name": "洛隆",
+    "cityId": "21363",
+    "province": "西藏"
+  },
+  {
+    "name": "米林",
+    "cityId": "21368",
+    "province": "西藏"
+  },
+  {
+    "name": "隆子",
+    "cityId": "21370",
+    "province": "西藏"
+  },
+  {
+    "name": "安多",
+    "cityId": "21401",
+    "province": "西藏"
+  },
+  {
+    "name": "巴青",
+    "cityId": "21403",
+    "province": "西藏"
+  },
+  {
+    "name": "仁布",
+    "cityId": "21441",
+    "province": "西藏"
+  },
+  {
+    "name": "尼玛",
+    "cityId": "21498",
+    "province": "西藏"
+  },
+  {
+    "name": "贡嘎",
+    "cityId": "21518",
+    "province": "西藏"
+  },
+  {
+    "name": "类乌齐",
+    "cityId": "21533",
+    "province": "西藏"
+  },
+  {
+    "name": "康马",
+    "cityId": "21536",
+    "province": "西藏"
+  },
+  {
+    "name": "索",
+    "cityId": "21538",
+    "province": "西藏"
+  },
+  {
+    "name": "萨嘎",
+    "cityId": "21549",
+    "province": "西藏"
+  },
+  {
+    "name": "扎囊",
+    "cityId": "21556",
+    "province": "西藏"
+  },
+  {
+    "name": "谢通门",
+    "cityId": "21593",
+    "province": "西藏"
+  },
+  {
+    "name": "当雄",
+    "cityId": "21594",
+    "province": "西藏"
+  },
+  {
+    "name": "加查",
+    "cityId": "21644",
+    "province": "西藏"
+  },
+  {
+    "name": "班戈",
+    "cityId": "21657",
+    "province": "西藏"
+  },
+  {
+    "name": "措美",
+    "cityId": "21694",
+    "province": "西藏"
+  },
+  {
+    "name": "聂拉木",
+    "cityId": "21717",
+    "province": "西藏"
+  },
+  {
+    "name": "朗",
+    "cityId": "21756",
+    "province": "西藏"
+  },
+  {
+    "name": "聂荣",
+    "cityId": "21770",
+    "province": "西藏"
+  },
+  {
+    "name": "普兰",
+    "cityId": "21774",
+    "province": "西藏"
+  },
+  {
+    "name": "察隅",
+    "cityId": "21781",
+    "province": "西藏"
+  },
+  {
+    "name": "革吉",
+    "cityId": "21782",
+    "province": "西藏"
+  },
+  {
+    "name": "南木林",
+    "cityId": "21820",
+    "province": "西藏"
+  },
+  {
+    "name": "芒康",
+    "cityId": "21835",
+    "province": "西藏"
+  },
+  {
+    "name": "定结",
+    "cityId": "21845",
+    "province": "西藏"
+  },
+  {
+    "name": "曲松",
+    "cityId": "21859",
+    "province": "西藏"
+  },
+  {
+    "name": "洛扎",
+    "cityId": "21861",
+    "province": "西藏"
+  },
+  {
+    "name": "林周",
+    "cityId": "21932",
+    "province": "西藏"
+  },
+  {
+    "name": "嘉黎",
+    "cityId": "21946",
+    "province": "西藏"
+  },
+  {
+    "name": "贡觉",
+    "cityId": "21948",
+    "province": "西藏"
+  },
+  {
+    "name": "桑日",
+    "cityId": "21956",
+    "province": "西藏"
+  },
+  {
+    "name": "岗巴",
+    "cityId": "21963",
+    "province": "西藏"
+  },
+  {
+    "name": "波密",
+    "cityId": "21979",
+    "province": "西藏"
+  },
+  {
+    "name": "琼结",
+    "cityId": "21981",
+    "province": "西藏"
+  },
+  {
+    "name": "吉隆",
+    "cityId": "22023",
+    "province": "西藏"
+  },
+  {
+    "name": "双湖",
+    "cityId": "78691",
+    "province": "西藏"
+  },
+  {
+    "name": "西安",
+    "cityId": "10",
+    "province": "陕西"
+  },
+  {
+    "name": "铜川",
+    "cityId": "118",
+    "province": "陕西"
+  },
+  {
+    "name": "宝鸡",
+    "cityId": "112",
+    "province": "陕西"
+  },
+  {
+    "name": "咸阳",
+    "cityId": "111",
+    "province": "陕西"
+  },
+  {
+    "name": "渭南",
+    "cityId": "1030",
+    "province": "陕西"
+  },
+  {
+    "name": "延安",
+    "cityId": "110",
+    "province": "陕西"
+  },
+  {
+    "name": "汉中",
+    "cityId": "129",
+    "province": "陕西"
+  },
+  {
+    "name": "榆林",
+    "cityId": "527",
+    "province": "陕西"
+  },
+  {
+    "name": "安康",
+    "cityId": "171",
+    "province": "陕西"
+  },
+  {
+    "name": "商洛",
+    "cityId": "7551",
+    "province": "陕西"
+  },
+  {
+    "name": "潼关",
+    "cityId": "117",
+    "province": "陕西"
+  },
+  {
+    "name": "华阴",
+    "cityId": "119",
+    "province": "陕西"
+  },
+  {
+    "name": "丹凤",
+    "cityId": "123",
+    "province": "陕西"
+  },
+  {
+    "name": "佳",
+    "cityId": "126",
+    "province": "陕西"
+  },
+  {
+    "name": "黄陵",
+    "cityId": "127",
+    "province": "陕西"
+  },
+  {
+    "name": "韩城",
+    "cityId": "128",
+    "province": "陕西"
+  },
+  {
+    "name": "岐山",
+    "cityId": "131",
+    "province": "陕西"
+  },
+  {
+    "name": "白河",
+    "cityId": "190",
+    "province": "陕西"
+  },
+  {
+    "name": "兴平",
+    "cityId": "1022",
+    "province": "陕西"
+  },
+  {
+    "name": "勉",
+    "cityId": "1055",
+    "province": "陕西"
+  },
+  {
+    "name": "西乡",
+    "cityId": "1056",
+    "province": "陕西"
+  },
+  {
+    "name": "略阳",
+    "cityId": "1064",
+    "province": "陕西"
+  },
+  {
+    "name": "武功",
+    "cityId": "1067",
+    "province": "陕西"
+  },
+  {
+    "name": "清涧",
+    "cityId": "1159",
+    "province": "陕西"
+  },
+  {
+    "name": "旬阳",
+    "cityId": "1548",
+    "province": "陕西"
+  },
+  {
+    "name": "石泉",
+    "cityId": "1549",
+    "province": "陕西"
+  },
+  {
+    "name": "神木",
+    "cityId": "1680",
+    "province": "陕西"
+  },
+  {
+    "name": "柞水",
+    "cityId": "1905",
+    "province": "陕西"
+  },
+  {
+    "name": "镇安",
+    "cityId": "1906",
+    "province": "陕西"
+  },
+  {
+    "name": "汉阴",
+    "cityId": "1910",
+    "province": "陕西"
+  },
+  {
+    "name": "洋",
+    "cityId": "1920",
+    "province": "陕西"
+  },
+  {
+    "name": "城固",
+    "cityId": "1921",
+    "province": "陕西"
+  },
+  {
+    "name": "千阳",
+    "cityId": "1923",
+    "province": "陕西"
+  },
+  {
+    "name": "陇",
+    "cityId": "1924",
+    "province": "陕西"
+  },
+  {
+    "name": "米脂",
+    "cityId": "1937",
+    "province": "陕西"
+  },
+  {
+    "name": "绥德",
+    "cityId": "1938",
+    "province": "陕西"
+  },
+  {
+    "name": "子长",
+    "cityId": "1940",
+    "province": "陕西"
+  },
+  {
+    "name": "甘泉",
+    "cityId": "1941",
+    "province": "陕西"
+  },
+  {
+    "name": "富",
+    "cityId": "1942",
+    "province": "陕西"
+  },
+  {
+    "name": "蒲城",
+    "cityId": "1946",
+    "province": "陕西"
+  },
+  {
+    "name": "三原",
+    "cityId": "1950",
+    "province": "陕西"
+  },
+  {
+    "name": "黄龙",
+    "cityId": "2170",
+    "province": "陕西"
+  },
+  {
+    "name": "紫阳",
+    "cityId": "2189",
+    "province": "陕西"
+  },
+  {
+    "name": "凤翔",
+    "cityId": "2569",
+    "province": "陕西"
+  },
+  {
+    "name": "洛川",
+    "cityId": "2580",
+    "province": "陕西"
+  },
+  {
+    "name": "彬州",
+    "cityId": "3944",
+    "province": "陕西"
+  },
+  {
+    "name": "靖边",
+    "cityId": "4004",
+    "province": "陕西"
+  },
+  {
+    "name": "佛坪",
+    "cityId": "7568",
+    "province": "陕西"
+  },
+  {
+    "name": "扶风",
+    "cityId": "7596",
+    "province": "陕西"
+  },
+  {
+    "name": "宁强",
+    "cityId": "20823",
+    "province": "陕西"
+  },
+  {
+    "name": "长武",
+    "cityId": "20881",
+    "province": "陕西"
+  },
+  {
+    "name": "富平",
+    "cityId": "20930",
+    "province": "陕西"
+  },
+  {
+    "name": "洛南",
+    "cityId": "20942",
+    "province": "陕西"
+  },
+  {
+    "name": "蓝田",
+    "cityId": "20970",
+    "province": "陕西"
+  },
+  {
+    "name": "岚皋",
+    "cityId": "20983",
+    "province": "陕西"
+  },
+  {
+    "name": "泾阳",
+    "cityId": "20985",
+    "province": "陕西"
+  },
+  {
+    "name": "吴堡",
+    "cityId": "21007",
+    "province": "陕西"
+  },
+  {
+    "name": "安塞",
+    "cityId": "21019",
+    "province": "陕西"
+  },
+  {
+    "name": "大荔",
+    "cityId": "21156",
+    "province": "陕西"
+  },
+  {
+    "name": "麟游",
+    "cityId": "21158",
+    "province": "陕西"
+  },
+  {
+    "name": "澄城",
+    "cityId": "21187",
+    "province": "陕西"
+  },
+  {
+    "name": "府谷",
+    "cityId": "21201",
+    "province": "陕西"
+  },
+  {
+    "name": "宜川",
+    "cityId": "21227",
+    "province": "陕西"
+  },
+  {
+    "name": "合阳",
+    "cityId": "21273",
+    "province": "陕西"
+  },
+  {
+    "name": "平利",
+    "cityId": "21328",
+    "province": "陕西"
+  },
+  {
+    "name": "留坝",
+    "cityId": "21367",
+    "province": "陕西"
+  },
+  {
+    "name": "志丹",
+    "cityId": "21394",
+    "province": "陕西"
+  },
+  {
+    "name": "周至",
+    "cityId": "21411",
+    "province": "陕西"
+  },
+  {
+    "name": "旬邑",
+    "cityId": "21444",
+    "province": "陕西"
+  },
+  {
+    "name": "吴起",
+    "cityId": "21483",
+    "province": "陕西"
+  },
+  {
+    "name": "定边",
+    "cityId": "21486",
+    "province": "陕西"
+  },
+  {
+    "name": "淳化",
+    "cityId": "21592",
+    "province": "陕西"
+  },
+  {
+    "name": "镇巴",
+    "cityId": "21620",
+    "province": "陕西"
+  },
+  {
+    "name": "商南",
+    "cityId": "21637",
+    "province": "陕西"
+  },
+  {
+    "name": "凤",
+    "cityId": "21674",
+    "province": "陕西"
+  },
+  {
+    "name": "延川",
+    "cityId": "21697",
+    "province": "陕西"
+  },
+  {
+    "name": "乾",
+    "cityId": "21703",
+    "province": "陕西"
+  },
+  {
+    "name": "眉",
+    "cityId": "21710",
+    "province": "陕西"
+  },
+  {
+    "name": "礼泉",
+    "cityId": "21725",
+    "province": "陕西"
+  },
+  {
+    "name": "宁陕",
+    "cityId": "21729",
+    "province": "陕西"
+  },
+  {
+    "name": "白水",
+    "cityId": "21788",
+    "province": "陕西"
+  },
+  {
+    "name": "太白",
+    "cityId": "21821",
+    "province": "陕西"
+  },
+  {
+    "name": "延长",
+    "cityId": "21828",
+    "province": "陕西"
+  },
+  {
+    "name": "永寿",
+    "cityId": "21945",
+    "province": "陕西"
+  },
+  {
+    "name": "镇坪",
+    "cityId": "21950",
+    "province": "陕西"
+  },
+  {
+    "name": "宜君",
+    "cityId": "21978",
+    "province": "陕西"
+  },
+  {
+    "name": "子洲",
+    "cityId": "22021",
+    "province": "陕西"
+  },
+  {
+    "name": "兰州",
+    "cityId": "100",
+    "province": "甘肃"
+  },
+  {
+    "name": "嘉峪关",
+    "cityId": "326",
+    "province": "甘肃"
+  },
+  {
+    "name": "金昌",
+    "cityId": "1158",
+    "province": "甘肃"
+  },
+  {
+    "name": "白银",
+    "cityId": "1541",
+    "province": "甘肃"
+  },
+  {
+    "name": "天水",
+    "cityId": "464",
+    "province": "甘肃"
+  },
+  {
+    "name": "武威",
+    "cityId": "664",
+    "province": "甘肃"
+  },
+  {
+    "name": "张掖",
+    "cityId": "663",
+    "province": "甘肃"
+  },
+  {
+    "name": "平凉",
+    "cityId": "388",
+    "province": "甘肃"
+  },
+  {
+    "name": "酒泉",
+    "cityId": "662",
+    "province": "甘肃"
+  },
+  {
+    "name": "庆阳",
+    "cityId": "404",
+    "province": "甘肃"
+  },
+  {
+    "name": "定西",
+    "cityId": "1021",
+    "province": "甘肃"
+  },
+  {
+    "name": "陇南",
+    "cityId": "7707",
+    "province": "甘肃"
+  },
+  {
+    "name": "临夏",
+    "cityId": "21892",
+    "province": "甘肃"
+  },
+  {
+    "name": "甘南",
+    "cityId": "21314",
+    "province": "甘肃"
+  },
+  {
+    "name": "敦煌",
+    "cityId": "11",
+    "province": "甘肃"
+  },
+  {
+    "name": "夏河",
+    "cityId": "497",
+    "province": "甘肃"
+  },
+  {
+    "name": "甘谷",
+    "cityId": "904",
+    "province": "甘肃"
+  },
+  {
+    "name": "陇西",
+    "cityId": "968",
+    "province": "甘肃"
+  },
+  {
+    "name": "武山",
+    "cityId": "1202",
+    "province": "甘肃"
+  },
+  {
+    "name": "玉门",
+    "cityId": "1326",
+    "province": "甘肃"
+  },
+  {
+    "name": "崇信",
+    "cityId": "1540",
+    "province": "甘肃"
+  },
+  {
+    "name": "靖远",
+    "cityId": "1675",
+    "province": "甘肃"
+  },
+  {
+    "name": "景泰",
+    "cityId": "1928",
+    "province": "甘肃"
+  },
+  {
+    "name": "皋兰",
+    "cityId": "1929",
+    "province": "甘肃"
+  },
+  {
+    "name": "永登",
+    "cityId": "2525",
+    "province": "甘肃"
+  },
+  {
+    "name": "古浪",
+    "cityId": "2531",
+    "province": "甘肃"
+  },
+  {
+    "name": "山丹",
+    "cityId": "2532",
+    "province": "甘肃"
+  },
+  {
+    "name": "临泽",
+    "cityId": "2533",
+    "province": "甘肃"
+  },
+  {
+    "name": "高台",
+    "cityId": "2534",
+    "province": "甘肃"
+  },
+  {
+    "name": "清水",
+    "cityId": "2535",
+    "province": "甘肃"
+  },
+  {
+    "name": "两当",
+    "cityId": "2617",
+    "province": "甘肃"
+  },
+  {
+    "name": "庆城",
+    "cityId": "3988",
+    "province": "甘肃"
+  },
+  {
+    "name": "成",
+    "cityId": "7829",
+    "province": "甘肃"
+  },
+  {
+    "name": "宕昌",
+    "cityId": "20871",
+    "province": "甘肃"
+  },
+  {
+    "name": "华池",
+    "cityId": "20873",
+    "province": "甘肃"
+  },
+  {
+    "name": "华亭",
+    "cityId": "20886",
+    "province": "甘肃"
+  },
+  {
+    "name": "合水",
+    "cityId": "20905",
+    "province": "甘肃"
+  },
+  {
+    "name": "通渭",
+    "cityId": "20933",
+    "province": "甘肃"
+  },
+  {
+    "name": "康乐",
+    "cityId": "20955",
+    "province": "甘肃"
+  },
+  {
+    "name": "舟曲",
+    "cityId": "20964",
+    "province": "甘肃"
+  },
+  {
+    "name": "康",
+    "cityId": "20969",
+    "province": "甘肃"
+  },
+  {
+    "name": "广河",
+    "cityId": "21014",
+    "province": "甘肃"
+  },
+  {
+    "name": "临潭",
+    "cityId": "21030",
+    "province": "甘肃"
+  },
+  {
+    "name": "正宁",
+    "cityId": "21054",
+    "province": "甘肃"
+  },
+  {
+    "name": "卓尼",
+    "cityId": "21129",
+    "province": "甘肃"
+  },
+  {
+    "name": "碌曲",
+    "cityId": "21151",
+    "province": "甘肃"
+  },
+  {
+    "name": "永昌",
+    "cityId": "21196",
+    "province": "甘肃"
+  },
+  {
+    "name": "岷",
+    "cityId": "21257",
+    "province": "甘肃"
+  },
+  {
+    "name": "灵台",
+    "cityId": "21271",
+    "province": "甘肃"
+  },
+  {
+    "name": "环",
+    "cityId": "21281",
+    "province": "甘肃"
+  },
+  {
+    "name": "会宁",
+    "cityId": "21317",
+    "province": "甘肃"
+  },
+  {
+    "name": "宁",
+    "cityId": "21318",
+    "province": "甘肃"
+  },
+  {
+    "name": "庄浪",
+    "cityId": "21324",
+    "province": "甘肃"
+  },
+  {
+    "name": "渭源",
+    "cityId": "21378",
+    "province": "甘肃"
+  },
+  {
+    "name": "静宁",
+    "cityId": "21423",
+    "province": "甘肃"
+  },
+  {
+    "name": "秦安",
+    "cityId": "21435",
+    "province": "甘肃"
+  },
+  {
+    "name": "文",
+    "cityId": "21447",
+    "province": "甘肃"
+  },
+  {
+    "name": "徽",
+    "cityId": "21535",
+    "province": "甘肃"
+  },
+  {
+    "name": "榆中",
+    "cityId": "21543",
+    "province": "甘肃"
+  },
+  {
+    "name": "民勤",
+    "cityId": "21562",
+    "province": "甘肃"
+  },
+  {
+    "name": "玛曲",
+    "cityId": "21626",
+    "province": "甘肃"
+  },
+  {
+    "name": "漳",
+    "cityId": "21635",
+    "province": "甘肃"
+  },
+  {
+    "name": "合作",
+    "cityId": "21654",
+    "province": "甘肃"
+  },
+  {
+    "name": "迭部",
+    "cityId": "21668",
+    "province": "甘肃"
+  },
+  {
+    "name": "礼",
+    "cityId": "21695",
+    "province": "甘肃"
+  },
+  {
+    "name": "瓜州",
+    "cityId": "21721",
+    "province": "甘肃"
+  },
+  {
+    "name": "金塔",
+    "cityId": "21723",
+    "province": "甘肃"
+  },
+  {
+    "name": "镇原",
+    "cityId": "21752",
+    "province": "甘肃"
+  },
+  {
+    "name": "西和",
+    "cityId": "21761",
+    "province": "甘肃"
+  },
+  {
+    "name": "泾川",
+    "cityId": "21847",
+    "province": "甘肃"
+  },
+  {
+    "name": "民乐",
+    "cityId": "21927",
+    "province": "甘肃"
+  },
+  {
+    "name": "临洮",
+    "cityId": "21938",
+    "province": "甘肃"
+  },
+  {
+    "name": "和政",
+    "cityId": "21941",
+    "province": "甘肃"
+  },
+  {
+    "name": "永靖",
+    "cityId": "22018",
+    "province": "甘肃"
+  },
+  {
+    "name": "西宁",
+    "cityId": "124",
+    "province": "青海"
+  },
+  {
+    "name": "海东",
+    "cityId": "7752",
+    "province": "青海"
+  },
+  {
+    "name": "海北",
+    "cityId": "7807",
+    "province": "青海"
+  },
+  {
+    "name": "黄南",
+    "cityId": "7802",
+    "province": "青海"
+  },
+  {
+    "name": "海南",
+    "cityId": "7794",
+    "province": "青海"
+  },
+  {
+    "name": "果洛",
+    "cityId": "21862",
+    "province": "青海"
+  },
+  {
+    "name": "玉树",
+    "cityId": "21114",
+    "province": "青海"
+  },
+  {
+    "name": "海西",
+    "cityId": "7589",
+    "province": "青海"
+  },
+  {
+    "name": "都兰",
+    "cityId": "125",
+    "province": "青海"
+  },
+  {
+    "name": "格尔木",
+    "cityId": "132",
+    "province": "青海"
+  },
+  {
+    "name": "海晏",
+    "cityId": "371",
+    "province": "青海"
+  },
+  {
+    "name": "湟源",
+    "cityId": "2536",
+    "province": "青海"
+  },
+  {
+    "name": "刚察",
+    "cityId": "2538",
+    "province": "青海"
+  },
+  {
+    "name": "天峻",
+    "cityId": "2539",
+    "province": "青海"
+  },
+  {
+    "name": "乌兰",
+    "cityId": "2541",
+    "province": "青海"
+  },
+  {
+    "name": "德令哈",
+    "cityId": "2542",
+    "province": "青海"
+  },
+  {
+    "name": "贵德",
+    "cityId": "19958",
+    "province": "青海"
+  },
+  {
+    "name": "祁连",
+    "cityId": "20892",
+    "province": "青海"
+  },
+  {
+    "name": "同德",
+    "cityId": "20897",
+    "province": "青海"
+  },
+  {
+    "name": "杂多",
+    "cityId": "20988",
+    "province": "青海"
+  },
+  {
+    "name": "玛多",
+    "cityId": "21136",
+    "province": "青海"
+  },
+  {
+    "name": "久治",
+    "cityId": "21225",
+    "province": "青海"
+  },
+  {
+    "name": "达日",
+    "cityId": "21396",
+    "province": "青海"
+  },
+  {
+    "name": "兴海",
+    "cityId": "21419",
+    "province": "青海"
+  },
+  {
+    "name": "贵南",
+    "cityId": "21477",
+    "province": "青海"
+  },
+  {
+    "name": "称多",
+    "cityId": "21495",
+    "province": "青海"
+  },
+  {
+    "name": "囊谦",
+    "cityId": "21570",
+    "province": "青海"
+  },
+  {
+    "name": "班玛",
+    "cityId": "21642",
+    "province": "青海"
+  },
+  {
+    "name": "甘德",
+    "cityId": "21714",
+    "province": "青海"
+  },
+  {
+    "name": "尖扎",
+    "cityId": "21801",
+    "province": "青海"
+  },
+  {
+    "name": "玛沁",
+    "cityId": "21814",
+    "province": "青海"
+  },
+  {
+    "name": "治多",
+    "cityId": "21850",
+    "province": "青海"
+  },
+  {
+    "name": "曲麻莱",
+    "cityId": "21882",
+    "province": "青海"
+  },
+  {
+    "name": "泽库",
+    "cityId": "21965",
+    "province": "青海"
+  },
+  {
+    "name": "同仁",
+    "cityId": "22014",
+    "province": "青海"
+  },
+  {
+    "name": "共和",
+    "cityId": "62442",
+    "province": "青海"
+  },
+  {
+    "name": "茫崖",
+    "cityId": "696158",
+    "province": "青海"
+  },
+  {
+    "name": "银川",
+    "cityId": "99",
+    "province": "宁夏"
+  },
+  {
+    "name": "石嘴山",
+    "cityId": "4216",
+    "province": "宁夏"
+  },
+  {
+    "name": "吴忠",
+    "cityId": "7587",
+    "province": "宁夏"
+  },
+  {
+    "name": "固原",
+    "cityId": "321",
+    "province": "宁夏"
+  },
+  {
+    "name": "中卫",
+    "cityId": "556",
+    "province": "宁夏"
+  },
+  {
+    "name": "同心",
+    "cityId": "1033",
+    "province": "宁夏"
+  },
+  {
+    "name": "青铜峡",
+    "cityId": "1034",
+    "province": "宁夏"
+  },
+  {
+    "name": "中宁",
+    "cityId": "1035",
+    "province": "宁夏"
+  },
+  {
+    "name": "永宁",
+    "cityId": "2867",
+    "province": "宁夏"
+  },
+  {
+    "name": "平罗",
+    "cityId": "7712",
+    "province": "宁夏"
+  },
+  {
+    "name": "贺兰",
+    "cityId": "7727",
+    "province": "宁夏"
+  },
+  {
+    "name": "灵武",
+    "cityId": "20794",
+    "province": "宁夏"
+  },
+  {
+    "name": "西吉",
+    "cityId": "21118",
+    "province": "宁夏"
+  },
+  {
+    "name": "彭阳",
+    "cityId": "21122",
+    "province": "宁夏"
+  },
+  {
+    "name": "隆德",
+    "cityId": "21309",
+    "province": "宁夏"
+  },
+  {
+    "name": "海原",
+    "cityId": "21376",
+    "province": "宁夏"
+  },
+  {
+    "name": "泾源",
+    "cityId": "21478",
+    "province": "宁夏"
+  },
+  {
+    "name": "盐池",
+    "cityId": "21671",
+    "province": "宁夏"
+  },
+  {
+    "name": "乌鲁木齐",
+    "cityId": "21967",
+    "province": "新疆"
+  },
+  {
+    "name": "克拉玛依",
+    "cityId": "166",
+    "province": "新疆"
+  },
+  {
+    "name": "吐鲁番",
+    "cityId": "40",
+    "province": "新疆"
+  },
+  {
+    "name": "哈密",
+    "cityId": "285",
+    "province": "新疆"
+  },
+  {
+    "name": "昌吉",
+    "cityId": "22032",
+    "province": "新疆"
+  },
+  {
+    "name": "阿克苏",
+    "cityId": "21379",
+    "province": "新疆"
+  },
+  {
+    "name": "喀什",
+    "cityId": "21358",
+    "province": "新疆"
+  },
+  {
+    "name": "和田",
+    "cityId": "22028",
+    "province": "新疆"
+  },
+  {
+    "name": "塔城",
+    "cityId": "22029",
+    "province": "新疆"
+  },
+  {
+    "name": "阿勒泰",
+    "cityId": "21951",
+    "province": "新疆"
+  },
+  {
+    "name": "富蕴",
+    "cityId": "255",
+    "province": "新疆"
+  },
+  {
+    "name": "库车",
+    "cityId": "329",
+    "province": "新疆"
+  },
+  {
+    "name": "库尔勒",
+    "cityId": "330",
+    "province": "新疆"
+  },
+  {
+    "name": "且末",
+    "cityId": "399",
+    "province": "新疆"
+  },
+  {
+    "name": "石河子",
+    "cityId": "426",
+    "province": "新疆"
+  },
+  {
+    "name": "伊宁",
+    "cityId": "529",
+    "province": "新疆"
+  },
+  {
+    "name": "鄯善",
+    "cityId": "901",
+    "province": "新疆"
+  },
+  {
+    "name": "奎屯",
+    "cityId": "1325",
+    "province": "新疆"
+  },
+  {
+    "name": "阿拉山口",
+    "cityId": "1327",
+    "province": "新疆"
+  },
+  {
+    "name": "和静",
+    "cityId": "2211",
+    "province": "新疆"
+  },
+  {
+    "name": "新和",
+    "cityId": "2226",
+    "province": "新疆"
+  },
+  {
+    "name": "巴楚",
+    "cityId": "2227",
+    "province": "新疆"
+  },
+  {
+    "name": "阿图什",
+    "cityId": "2229",
+    "province": "新疆"
+  },
+  {
+    "name": "玛纳斯",
+    "cityId": "2544",
+    "province": "新疆"
+  },
+  {
+    "name": "乌苏",
+    "cityId": "2546",
+    "province": "新疆"
+  },
+  {
+    "name": "精河",
+    "cityId": "2547",
+    "province": "新疆"
+  },
+  {
+    "name": "博乐",
+    "cityId": "2548",
+    "province": "新疆"
+  },
+  {
+    "name": "轮台",
+    "cityId": "2549",
+    "province": "新疆"
+  },
+  {
+    "name": "裕民",
+    "cityId": "2682",
+    "province": "新疆"
+  },
+  {
+    "name": "布尔津",
+    "cityId": "3327",
+    "province": "新疆"
+  },
+  {
+    "name": "吉木乃",
+    "cityId": "7782",
+    "province": "新疆"
+  },
+  {
+    "name": "五家渠",
+    "cityId": "7792",
+    "province": "新疆"
+  },
+  {
+    "name": "伊吾",
+    "cityId": "20832",
+    "province": "新疆"
+  },
+  {
+    "name": "巩留",
+    "cityId": "20911",
+    "province": "新疆"
+  },
+  {
+    "name": "阿拉尔",
+    "cityId": "20943",
+    "province": "新疆"
+  },
+  {
+    "name": "吉木萨尔",
+    "cityId": "20998",
+    "province": "新疆"
+  },
+  {
+    "name": "泽普",
+    "cityId": "21011",
+    "province": "新疆"
+  },
+  {
+    "name": "疏附",
+    "cityId": "21017",
+    "province": "新疆"
+  },
+  {
+    "name": "青河",
+    "cityId": "21023",
+    "province": "新疆"
+  },
+  {
+    "name": "洛浦",
+    "cityId": "21069",
+    "province": "新疆"
+  },
+  {
+    "name": "额敏",
+    "cityId": "21165",
+    "province": "新疆"
+  },
+  {
+    "name": "民丰",
+    "cityId": "21174",
+    "province": "新疆"
+  },
+  {
+    "name": "阜康",
+    "cityId": "21249",
+    "province": "新疆"
+  },
+  {
+    "name": "阿克陶",
+    "cityId": "21288",
+    "province": "新疆"
+  },
+  {
+    "name": "策勒",
+    "cityId": "21321",
+    "province": "新疆"
+  },
+  {
+    "name": "温宿",
+    "cityId": "21335",
+    "province": "新疆"
+  },
+  {
+    "name": "和硕",
+    "cityId": "21336",
+    "province": "新疆"
+  },
+  {
+    "name": "托克逊",
+    "cityId": "21342",
+    "province": "新疆"
+  },
+  {
+    "name": "霍城",
+    "cityId": "21354",
+    "province": "新疆"
+  },
+  {
+    "name": "乌什",
+    "cityId": "21361",
+    "province": "新疆"
+  },
+  {
+    "name": "柯坪",
+    "cityId": "21362",
+    "province": "新疆"
+  },
+  {
+    "name": "麦盖提",
+    "cityId": "21439",
+    "province": "新疆"
+  },
+  {
+    "name": "昭苏",
+    "cityId": "21461",
+    "province": "新疆"
+  },
+  {
+    "name": "奇台",
+    "cityId": "21527",
+    "province": "新疆"
+  },
+  {
+    "name": "英吉沙",
+    "cityId": "21540",
+    "province": "新疆"
+  },
+  {
+    "name": "新源",
+    "cityId": "21551",
+    "province": "新疆"
+  },
+  {
+    "name": "拜城",
+    "cityId": "21600",
+    "province": "新疆"
+  },
+  {
+    "name": "皮山",
+    "cityId": "21628",
+    "province": "新疆"
+  },
+  {
+    "name": "温泉",
+    "cityId": "21630",
+    "province": "新疆"
+  },
+  {
+    "name": "托里",
+    "cityId": "21682",
+    "province": "新疆"
+  },
+  {
+    "name": "尉犁",
+    "cityId": "21690",
+    "province": "新疆"
+  },
+  {
+    "name": "特克斯",
+    "cityId": "21712",
+    "province": "新疆"
+  },
+  {
+    "name": "伽师",
+    "cityId": "21720",
+    "province": "新疆"
+  },
+  {
+    "name": "于田",
+    "cityId": "21736",
+    "province": "新疆"
+  },
+  {
+    "name": "若羌",
+    "cityId": "21737",
+    "province": "新疆"
+  },
+  {
+    "name": "岳普湖",
+    "cityId": "21744",
+    "province": "新疆"
+  },
+  {
+    "name": "阿瓦提",
+    "cityId": "21747",
+    "province": "新疆"
+  },
+  {
+    "name": "墨玉",
+    "cityId": "21763",
+    "province": "新疆"
+  },
+  {
+    "name": "博湖",
+    "cityId": "21780",
+    "province": "新疆"
+  },
+  {
+    "name": "阿合奇",
+    "cityId": "21804",
+    "province": "新疆"
+  },
+  {
+    "name": "叶城",
+    "cityId": "21809",
+    "province": "新疆"
+  },
+  {
+    "name": "莎车",
+    "cityId": "21827",
+    "province": "新疆"
+  },
+  {
+    "name": "疏勒",
+    "cityId": "21834",
+    "province": "新疆"
+  },
+  {
+    "name": "乌恰",
+    "cityId": "21841",
+    "province": "新疆"
+  },
+  {
+    "name": "福海",
+    "cityId": "21846",
+    "province": "新疆"
+  },
+  {
+    "name": "呼图壁",
+    "cityId": "21852",
+    "province": "新疆"
+  },
+  {
+    "name": "沙雅",
+    "cityId": "21854",
+    "province": "新疆"
+  },
+  {
+    "name": "图木舒克",
+    "cityId": "21888",
+    "province": "新疆"
+  },
+  {
+    "name": "哈巴河",
+    "cityId": "21925",
+    "province": "新疆"
+  },
+  {
+    "name": "尼勒克",
+    "cityId": "21971",
+    "province": "新疆"
+  },
+  {
+    "name": "北屯",
+    "cityId": "77537",
+    "province": "新疆"
+  },
+  {
+    "name": "霍尔果斯",
+    "cityId": "78702",
+    "province": "新疆"
+  },
+  {
+    "name": "铁门关",
+    "cityId": "78900",
+    "province": "新疆"
+  },
+  {
+    "name": "双河",
+    "cityId": "78901",
+    "province": "新疆"
+  },
+  {
+    "name": "昆玉",
+    "cityId": "679693",
+    "province": "新疆"
+  },
+  {
+    "name": "可克达拉",
+    "cityId": "680003",
+    "province": "新疆"
+  },
+  {
+    "name": "大理",
+    "cityId": "36",
+    "province": ""
+  },
+  {
+    "name": "乌鲁木齐",
+    "cityId": "39",
+    "province": ""
+  },
+  {
+    "name": "乐东",
+    "cityId": "49",
+    "province": ""
+  },
+  {
+    "name": "琼中",
+    "cityId": "53",
+    "province": ""
+  },
+  {
+    "name": "保亭",
+    "cityId": "54",
+    "province": ""
+  },
+  {
+    "name": "陵水",
+    "cityId": "55",
+    "province": ""
+  },
+  {
+    "name": "香港",
+    "cityId": "58",
+    "province": ""
+  },
+  {
+    "name": "澳门",
+    "cityId": "59",
+    "province": ""
+  },
+  {
+    "name": "伊犁",
+    "cityId": "98",
+    "province": ""
+  },
+  {
+    "name": "喀什",
+    "cityId": "109",
+    "province": ""
+  },
+  {
+    "name": "阿克苏",
+    "cityId": "173",
+    "province": ""
+  },
+  {
+    "name": "阿勒泰",
+    "cityId": "175",
+    "province": ""
+  },
+  {
+    "name": "安阳",
+    "cityId": "181",
+    "province": ""
+  },
+  {
+    "name": "长白",
+    "cityId": "198",
+    "province": ""
+  },
+  {
+    "name": "长沙",
+    "cityId": "206",
+    "province": ""
+  },
+  {
+    "name": "朝阳",
+    "cityId": "211",
+    "province": ""
+  },
+  {
+    "name": "恩施",
+    "cityId": "245",
+    "province": ""
+  },
+  {
+    "name": "抚顺",
+    "cityId": "252",
+    "province": ""
+  },
+  {
+    "name": "阜新",
+    "cityId": "254",
+    "province": ""
+  },
+  {
+    "name": "鹤山",
+    "cityId": "291",
+    "province": ""
+  },
+  {
+    "name": "和田",
+    "cityId": "294",
+    "province": ""
+  },
+  {
+    "name": "衡阳",
+    "cityId": "297",
+    "province": ""
+  },
+  {
+    "name": "开平",
+    "cityId": "335",
+    "province": ""
+  },
+  {
+    "name": "辽阳",
+    "cityId": "351",
+    "province": ""
+  },
+  {
+    "name": "南昌",
+    "cityId": "376",
+    "province": ""
+  },
+  {
+    "name": "石林",
+    "cityId": "431",
+    "province": ""
+  },
+  {
+    "name": "沙",
+    "cityId": "449",
+    "province": ""
+  },
+  {
+    "name": "塔城",
+    "cityId": "455",
+    "province": ""
+  },
+  {
+    "name": "通化",
+    "cityId": "456",
+    "province": ""
+  },
+  {
+    "name": "五华",
+    "cityId": "480",
+    "province": ""
+  },
+  {
+    "name": "新乡",
+    "cityId": "507",
+    "province": ""
+  },
+  {
+    "name": "岳阳",
+    "cityId": "539",
+    "province": ""
+  },
+  {
+    "name": "承德",
+    "cityId": "562",
+    "province": ""
+  },
+  {
+    "name": "湘潭",
+    "cityId": "598",
+    "province": ""
+  },
+  {
+    "name": "台北",
+    "cityId": "617",
+    "province": ""
+  },
+  {
+    "name": "神农架",
+    "cityId": "657",
+    "province": ""
+  },
+  {
+    "name": "高雄",
+    "cityId": "720",
+    "province": ""
+  },
+  {
+    "name": "和平",
+    "cityId": "927",
+    "province": ""
+  },
+  {
+    "name": "吉安",
+    "cityId": "933",
+    "province": ""
+  },
+  {
+    "name": "邢台",
+    "cityId": "947",
+    "province": ""
+  },
+  {
+    "name": "兴宁",
+    "cityId": "954",
+    "province": ""
+  },
+  {
+    "name": "海城",
+    "cityId": "963",
+    "province": ""
+  },
+  {
+    "name": "玉屏",
+    "cityId": "982",
+    "province": ""
+  },
+  {
+    "name": "东安",
+    "cityId": "990",
+    "province": ""
+  },
+  {
+    "name": "铁岭",
+    "cityId": "1048",
+    "province": ""
+  },
+  {
+    "name": "滦",
+    "cityId": "1053",
+    "province": ""
+  },
+  {
+    "name": "邵阳",
+    "cityId": "1111",
+    "province": ""
+  },
+  {
+    "name": "清原",
+    "cityId": "1150",
+    "province": ""
+  },
+  {
+    "name": "本溪",
+    "cityId": "1155",
+    "province": ""
+  },
+  {
+    "name": "宁蒗",
+    "cityId": "1161",
+    "province": ""
+  },
+  {
+    "name": "濮阳",
+    "cityId": "1232",
+    "province": ""
+  },
+  {
+    "name": "红河",
+    "cityId": "1341",
+    "province": ""
+  },
+  {
+    "name": "文山",
+    "cityId": "1342",
+    "province": ""
+  },
+  {
+    "name": "丰宁",
+    "cityId": "1474",
+    "province": ""
+  },
+  {
+    "name": "大安",
+    "cityId": "1572",
+    "province": ""
+  },
+  {
+    "name": "兴安",
+    "cityId": "1822",
+    "province": ""
+  },
+  {
+    "name": "象山",
+    "cityId": "1823",
+    "province": ""
+  },
+  {
+    "name": "阿坝",
+    "cityId": "1838",
+    "province": ""
+  },
+  {
+    "name": "大厂",
+    "cityId": "2096",
+    "province": ""
+  },
+  {
+    "name": "焉耆",
+    "cityId": "2212",
+    "province": ""
+  },
+  {
+    "name": "麻阳",
+    "cityId": "2346",
+    "province": ""
+  },
+  {
+    "name": "靖州",
+    "cityId": "2355",
+    "province": ""
+  },
+  {
+    "name": "通道",
+    "cityId": "2357",
+    "province": ""
+  },
+  {
+    "name": "新兴",
+    "cityId": "2403",
+    "province": ""
+  },
+  {
+    "name": "民和",
+    "cityId": "2522",
+    "province": ""
+  },
+  {
+    "name": "天祝",
+    "cityId": "2528",
+    "province": ""
+  },
+  {
+    "name": "沙湾",
+    "cityId": "2545",
+    "province": ""
+  },
+  {
+    "name": "东山",
+    "cityId": "2594",
+    "province": ""
+  },
+  {
+    "name": "五峰",
+    "cityId": "2607",
+    "province": ""
+  },
+  {
+    "name": "龙山",
+    "cityId": "2850",
+    "province": ""
+  },
+  {
+    "name": "互助",
+    "cityId": "2953",
+    "province": ""
+  },
+  {
+    "name": "芷江",
+    "cityId": "3229",
+    "province": ""
+  },
+  {
+    "name": "新竹",
+    "cityId": "3845",
+    "province": ""
+  },
+  {
+    "name": "台南",
+    "cityId": "3847",
+    "province": ""
+  },
+  {
+    "name": "台东",
+    "cityId": "3848",
+    "province": ""
+  },
+  {
+    "name": "台中",
+    "cityId": "3849",
+    "province": ""
+  },
+  {
+    "name": "楚雄",
+    "cityId": "3921",
+    "province": ""
+  },
+  {
+    "name": "平山",
+    "cityId": "3924",
+    "province": ""
+  },
+  {
+    "name": "东兴",
+    "cityId": "3967",
+    "province": ""
+  },
+  {
+    "name": "临夏",
+    "cityId": "3978",
+    "province": ""
+  },
+  {
+    "name": "甘孜",
+    "cityId": "4124",
+    "province": ""
+  },
+  {
+    "name": "嘉义",
+    "cityId": "5152",
+    "province": ""
+  },
+  {
+    "name": "屏东",
+    "cityId": "5589",
+    "province": ""
+  },
+  {
+    "name": "花莲",
+    "cityId": "6954",
+    "province": ""
+  },
+  {
+    "name": "龙胜",
+    "cityId": "7521",
+    "province": ""
+  },
+  {
+    "name": "云林",
+    "cityId": "7523",
+    "province": ""
+  },
+  {
+    "name": "南投",
+    "cityId": "7524",
+    "province": ""
+  },
+  {
+    "name": "北川",
+    "cityId": "7525",
+    "province": ""
+  },
+  {
+    "name": "昌吉",
+    "cityId": "7534",
+    "province": ""
+  },
+  {
+    "name": "紫云",
+    "cityId": "7542",
+    "province": ""
+  },
+  {
+    "name": "桃园",
+    "cityId": "7570",
+    "province": ""
+  },
+  {
+    "name": "东港",
+    "cityId": "7579",
+    "province": ""
+  },
+  {
+    "name": "玉树",
+    "cityId": "7582",
+    "province": ""
+  },
+  {
+    "name": "宜兰",
+    "cityId": "7614",
+    "province": ""
+  },
+  {
+    "name": "栖霞",
+    "cityId": "7669",
+    "province": ""
+  },
+  {
+    "name": "景宁",
+    "cityId": "7679",
+    "province": ""
+  },
+  {
+    "name": "维西",
+    "cityId": "7746",
+    "province": ""
+  },
+  {
+    "name": "三江",
+    "cityId": "7773",
+    "province": ""
+  },
+  {
+    "name": "澎湖",
+    "cityId": "7805",
+    "province": ""
+  },
+  {
+    "name": "马祖",
+    "cityId": "7808",
+    "province": ""
+  },
+  {
+    "name": "苗栗",
+    "cityId": "7809",
+    "province": ""
+  },
+  {
+    "name": "基隆",
+    "cityId": "7810",
+    "province": ""
+  },
+  {
+    "name": "彰化",
+    "cityId": "7811",
+    "province": ""
+  },
+  {
+    "name": "甘南",
+    "cityId": "7844",
+    "province": ""
+  },
+  {
+    "name": "安宁",
+    "cityId": "10254",
+    "province": ""
+  },
+  {
+    "name": "岫岩",
+    "cityId": "20813",
+    "province": ""
+  },
+  {
+    "name": "新晃",
+    "cityId": "20824",
+    "province": ""
+  },
+  {
+    "name": "景东",
+    "cityId": "20829",
+    "province": ""
+  },
+  {
+    "name": "肃北",
+    "cityId": "20830",
+    "province": ""
+  },
+  {
+    "name": "巴马",
+    "cityId": "20837",
+    "province": ""
+  },
+  {
+    "name": "大化",
+    "cityId": "20840",
+    "province": ""
+  },
+  {
+    "name": "积石山",
+    "cityId": "20847",
+    "province": ""
+  },
+  {
+    "name": "宽甸",
+    "cityId": "20853",
+    "province": ""
+  },
+  {
+    "name": "太和",
+    "cityId": "20874",
+    "province": ""
+  },
+  {
+    "name": "南涧",
+    "cityId": "20887",
+    "province": ""
+  },
+  {
+    "name": "围场",
+    "cityId": "20914",
+    "province": ""
+  },
+  {
+    "name": "社",
+    "cityId": "20926",
+    "province": ""
+  },
+  {
+    "name": "和田",
+    "cityId": "20931",
+    "province": ""
+  },
+  {
+    "name": "临夏",
+    "cityId": "20971",
+    "province": ""
+  },
+  {
+    "name": "达茂",
+    "cityId": "20993",
+    "province": ""
+  },
+  {
+    "name": "城步",
+    "cityId": "21003",
+    "province": ""
+  },
+  {
+    "name": "金秀",
+    "cityId": "21018",
+    "province": ""
+  },
+  {
+    "name": "白沙",
+    "cityId": "21025",
+    "province": ""
+  },
+  {
+    "name": "金川",
+    "cityId": "21029",
+    "province": ""
+  },
+  {
+    "name": "察布查尔",
+    "cityId": "21034",
+    "province": ""
+  },
+  {
+    "name": "科左后",
+    "cityId": "21044",
+    "province": ""
+  },
+  {
+    "name": "阿克塞",
+    "cityId": "21051",
+    "province": ""
+  },
+  {
+    "name": "长阳",
+    "cityId": "21052",
+    "province": ""
+  },
+  {
+    "name": "沿河",
+    "cityId": "21053",
+    "province": ""
+  },
+  {
+    "name": "融水",
+    "cityId": "21059",
+    "province": ""
+  },
+  {
+    "name": "塔什库尔干",
+    "cityId": "21067",
+    "province": ""
+  },
+  {
+    "name": "印江",
+    "cityId": "21081",
+    "province": ""
+  },
+  {
+    "name": "循化",
+    "cityId": "21101",
+    "province": ""
+  },
+  {
+    "name": "马边",
+    "cityId": "21104",
+    "province": ""
+  },
+  {
+    "name": "木垒",
+    "cityId": "21109",
+    "province": ""
+  },
+  {
+    "name": "巴音郭楞",
+    "cityId": "21130",
+    "province": ""
+  },
+  {
+    "name": "松桃",
+    "cityId": "21132",
+    "province": ""
+  },
+  {
+    "name": "科右中",
+    "cityId": "21139",
+    "province": ""
+  },
+  {
+    "name": "巍山",
+    "cityId": "21141",
+    "province": ""
+  },
+  {
+    "name": "察右中",
+    "cityId": "21160",
+    "province": ""
+  },
+  {
+    "name": "三都",
+    "cityId": "21171",
+    "province": ""
+  },
+  {
+    "name": "孟村",
+    "cityId": "21189",
+    "province": ""
+  },
+  {
+    "name": "横",
+    "cityId": "21256",
+    "province": ""
+  },
+  {
+    "name": "兰坪",
+    "cityId": "21270",
+    "province": ""
+  },
+  {
+    "name": "道真",
+    "cityId": "21280",
+    "province": ""
+  },
+  {
+    "name": "察右后",
+    "cityId": "21300",
+    "province": ""
+  },
+  {
+    "name": "恭城",
+    "cityId": "21304",
+    "province": ""
+  },
+  {
+    "name": "莫力达瓦",
+    "cityId": "21311",
+    "province": ""
+  },
+  {
+    "name": "肃南",
+    "cityId": "21323",
+    "province": ""
+  },
+  {
+    "name": "墨江",
+    "cityId": "21334",
+    "province": ""
+  },
+  {
+    "name": "元江",
+    "cityId": "21357",
+    "province": ""
+  },
+  {
+    "name": "玉龙",
+    "cityId": "21360",
+    "province": ""
+  },
+  {
+    "name": "乳源",
+    "cityId": "21405",
+    "province": ""
+  },
+  {
+    "name": "东乌",
+    "cityId": "21406",
+    "province": ""
+  },
+  {
+    "name": "新平",
+    "cityId": "21407",
+    "province": ""
+  },
+  {
+    "name": "张家川",
+    "cityId": "21454",
+    "province": ""
+  },
+  {
+    "name": "津",
+    "cityId": "21466",
+    "province": ""
+  },
+  {
+    "name": "博尔塔拉",
+    "cityId": "21468",
+    "province": ""
+  },
+  {
+    "name": "华容",
+    "cityId": "21475",
+    "province": ""
+  },
+  {
+    "name": "克孜勒苏",
+    "cityId": "21482",
+    "province": ""
+  },
+  {
+    "name": "环江",
+    "cityId": "21493",
+    "province": ""
+  },
+  {
+    "name": "镇宁",
+    "cityId": "21499",
+    "province": ""
+  },
+  {
+    "name": "襄城",
+    "cityId": "21506",
+    "province": ""
+  },
+  {
+    "name": "科左中",
+    "cityId": "21523",
+    "province": ""
+  },
+  {
+    "name": "镇沅",
+    "cityId": "21534",
+    "province": ""
+  },
+  {
+    "name": "连南",
+    "cityId": "21541",
+    "province": ""
+  },
+  {
+    "name": "贡山",
+    "cityId": "21546",
+    "province": ""
+  },
+  {
+    "name": "木里",
+    "cityId": "21558",
+    "province": ""
+  },
+  {
+    "name": "寻甸",
+    "cityId": "21565",
+    "province": ""
+  },
+  {
+    "name": "钟山",
+    "cityId": "21568",
+    "province": ""
+  },
+  {
+    "name": "江华",
+    "cityId": "21576",
+    "province": ""
+  },
+  {
+    "name": "台江",
+    "cityId": "21589",
+    "province": ""
+  },
+  {
+    "name": "澜沧",
+    "cityId": "21596",
+    "province": ""
+  },
+  {
+    "name": "漾濞",
+    "cityId": "21602",
+    "province": ""
+  },
+  {
+    "name": "孟连",
+    "cityId": "21604",
+    "province": ""
+  },
+  {
+    "name": "宁洱",
+    "cityId": "21608",
+    "province": ""
+  },
+  {
+    "name": "双江",
+    "cityId": "21611",
+    "province": ""
+  },
+  {
+    "name": "罗城",
+    "cityId": "21618",
+    "province": ""
+  },
+  {
+    "name": "务川",
+    "cityId": "21622",
+    "province": ""
+  },
+  {
+    "name": "科右前",
+    "cityId": "21632",
+    "province": ""
+  },
+  {
+    "name": "门源",
+    "cityId": "21641",
+    "province": ""
+  },
+  {
+    "name": "杜尔伯特",
+    "cityId": "21647",
+    "province": ""
+  },
+  {
+    "name": "喀喇沁左翼",
+    "cityId": "21650",
+    "province": ""
+  },
+  {
+    "name": "峨边",
+    "cityId": "21653",
+    "province": ""
+  },
+  {
+    "name": "昌邑",
+    "cityId": "21660",
+    "province": ""
+  },
+  {
+    "name": "威宁",
+    "cityId": "21683",
+    "province": ""
+  },
+  {
+    "name": "桓仁",
+    "cityId": "21706",
+    "province": ""
+  },
+  {
+    "name": "峨山",
+    "cityId": "21708",
+    "province": ""
+  },
+  {
+    "name": "山阳",
+    "cityId": "21730",
+    "province": ""
+  },
+  {
+    "name": "沧源",
+    "cityId": "21741",
+    "province": ""
+  },
+  {
+    "name": "前郭",
+    "cityId": "21749",
+    "province": ""
+  },
+  {
+    "name": "东乡族",
+    "cityId": "21762",
+    "province": ""
+  },
+  {
+    "name": "辉",
+    "cityId": "21773",
+    "province": ""
+  },
+  {
+    "name": "巴里坤",
+    "cityId": "21794",
+    "province": ""
+  },
+  {
+    "name": "鄂伦春",
+    "cityId": "21824",
+    "province": ""
+  },
+  {
+    "name": "云龙",
+    "cityId": "21829",
+    "province": ""
+  },
+  {
+    "name": "禄劝",
+    "cityId": "21837",
+    "province": ""
+  },
+  {
+    "name": "景谷",
+    "cityId": "21840",
+    "province": ""
+  },
+  {
+    "name": "鄂温克族",
+    "cityId": "21864",
+    "province": ""
+  },
+  {
+    "name": "耿马",
+    "cityId": "21866",
+    "province": ""
+  },
+  {
+    "name": "屏边",
+    "cityId": "21876",
+    "province": ""
+  },
+  {
+    "name": "富川",
+    "cityId": "21878",
+    "province": ""
+  },
+  {
+    "name": "青龙",
+    "cityId": "21912",
+    "province": ""
+  },
+  {
+    "name": "关岭",
+    "cityId": "21920",
+    "province": ""
+  },
+  {
+    "name": "都安",
+    "cityId": "21934",
+    "province": ""
+  },
+  {
+    "name": "兴山",
+    "cityId": "21953",
+    "province": ""
+  },
+  {
+    "name": "梨树",
+    "cityId": "21961",
+    "province": ""
+  },
+  {
+    "name": "新宾",
+    "cityId": "21983",
+    "province": ""
+  },
+  {
+    "name": "隆林",
+    "cityId": "21984",
+    "province": ""
+  },
+  {
+    "name": "清河",
+    "cityId": "21985",
+    "province": ""
+  },
+  {
+    "name": "察右前",
+    "cityId": "21986",
+    "province": ""
+  },
+  {
+    "name": "化隆",
+    "cityId": "22011",
+    "province": ""
+  },
+  {
+    "name": "伊通",
+    "cityId": "22020",
+    "province": ""
+  },
+  {
+    "name": "伊宁",
+    "cityId": "22025",
+    "province": ""
+  },
+  {
+    "name": "西乌",
+    "cityId": "22026",
+    "province": ""
+  },
+  {
+    "name": "携程",
+    "cityId": "22249",
+    "province": ""
+  },
+  {
+    "name": "嘉义",
+    "cityId": "650358",
+    "province": ""
+  },
+  {
+    "name": "和布克赛尔",
+    "cityId": "669327",
+    "province": ""
+  },
+  {
+    "name": "新竹",
+    "cityId": "669328",
+    "province": ""
+  },
+  {
+    "name": "城口",
+    "cityId": "684989",
+    "province": ""
+  },
+  {
+    "name": "垫江",
+    "cityId": "684990",
+    "province": ""
+  },
+  {
+    "name": "丰都",
+    "cityId": "684991",
+    "province": ""
+  },
+  {
+    "name": "奉节",
+    "cityId": "684992",
+    "province": ""
+  },
+  {
+    "name": "彭水",
+    "cityId": "684993",
+    "province": ""
+  },
+  {
+    "name": "石柱",
+    "cityId": "684994",
+    "province": ""
+  },
+  {
+    "name": "巫山",
+    "cityId": "684995",
+    "province": ""
+  },
+  {
+    "name": "巫溪",
+    "cityId": "684996",
+    "province": ""
+  },
+  {
+    "name": "秀山",
+    "cityId": "684997",
+    "province": ""
+  },
+  {
+    "name": "酉阳",
+    "cityId": "684998",
+    "province": ""
+  },
+  {
+    "name": "云阳",
+    "cityId": "684999",
+    "province": ""
+  },
+  {
+    "name": "忠",
+    "cityId": "685000",
+    "province": ""
+  },
+  {
+    "name": "龙港",
+    "cityId": "695955",
+    "province": ""
+  }
+]

@@ -1,0 +1,8237 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-16T12:39:09.397Z",
+    "sources": [
+      "https://hotels.ctrip.com/domestic-city-hotel.html",
+      "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/pca-code.json"
+    ],
+    "ctripCityCount": 2240,
+    "provinceCount": 31,
+    "cityCount": 2241,
+    "note": "province/city 切换用；cityId 来自携程全国城市索引页，仅作为筛选 ID，采集请遵守公开数据与站点规则。"
+  },
+  "provinces": [
+    {
+      "name": "北京",
+      "fullName": "北京市",
+      "cities": [
+        {
+          "name": "北京",
+          "cityId": 1
+        }
+      ]
+    },
+    {
+      "name": "天津",
+      "fullName": "天津市",
+      "cities": [
+        {
+          "name": "天津",
+          "cityId": 3
+        }
+      ]
+    },
+    {
+      "name": "河北",
+      "fullName": "河北省",
+      "cities": [
+        {
+          "name": "石家庄",
+          "cityId": 428
+        },
+        {
+          "name": "唐山",
+          "cityId": 468
+        },
+        {
+          "name": "秦皇岛",
+          "cityId": 147
+        },
+        {
+          "name": "邯郸",
+          "cityId": 275
+        },
+        {
+          "name": "邢台",
+          "cityId": 21842
+        },
+        {
+          "name": "保定",
+          "cityId": 185
+        },
+        {
+          "name": "张家口",
+          "cityId": 550
+        },
+        {
+          "name": "承德",
+          "cityId": 21919
+        },
+        {
+          "name": "沧州",
+          "cityId": 216
+        },
+        {
+          "name": "廊坊",
+          "cityId": 340
+        },
+        {
+          "name": "衡水",
+          "cityId": 290
+        },
+        {
+          "name": "隆化",
+          "cityId": 373
+        },
+        {
+          "name": "兴隆",
+          "cityId": 499
+        },
+        {
+          "name": "青",
+          "cityId": 502
+        },
+        {
+          "name": "遵化",
+          "cityId": 545
+        },
+        {
+          "name": "吴桥",
+          "cityId": 887
+        },
+        {
+          "name": "辛集",
+          "cityId": 905
+        },
+        {
+          "name": "沙河",
+          "cityId": 949
+        },
+        {
+          "name": "昌黎",
+          "cityId": 1052
+        },
+        {
+          "name": "霸州",
+          "cityId": 1068
+        },
+        {
+          "name": "任丘",
+          "cityId": 1069
+        },
+        {
+          "name": "肃宁",
+          "cityId": 1070
+        },
+        {
+          "name": "定州",
+          "cityId": 1090
+        },
+        {
+          "name": "平泉",
+          "cityId": 1118
+        },
+        {
+          "name": "涉",
+          "cityId": 1221
+        },
+        {
+          "name": "临西",
+          "cityId": 1306
+        },
+        {
+          "name": "滦平",
+          "cityId": 1485
+        },
+        {
+          "name": "高碑店",
+          "cityId": 1501
+        },
+        {
+          "name": "涞源",
+          "cityId": 1522
+        },
+        {
+          "name": "安平",
+          "cityId": 1575
+        },
+        {
+          "name": "三河",
+          "cityId": 1632
+        },
+        {
+          "name": "玉田",
+          "cityId": 1633
+        },
+        {
+          "name": "定兴",
+          "cityId": 1980
+        },
+        {
+          "name": "望都",
+          "cityId": 1987
+        },
+        {
+          "name": "新乐",
+          "cityId": 1991
+        },
+        {
+          "name": "正定",
+          "cityId": 1993
+        },
+        {
+          "name": "元氏",
+          "cityId": 1996
+        },
+        {
+          "name": "高邑",
+          "cityId": 1997
+        },
+        {
+          "name": "临城",
+          "cityId": 1999
+        },
+        {
+          "name": "隆尧",
+          "cityId": 2000
+        },
+        {
+          "name": "武安",
+          "cityId": 2033
+        },
+        {
+          "name": "迁安",
+          "cityId": 2230
+        },
+        {
+          "name": "卢龙",
+          "cityId": 2232
+        },
+        {
+          "name": "香河",
+          "cityId": 4132
+        },
+        {
+          "name": "涿州",
+          "cityId": 7605
+        },
+        {
+          "name": "泊头",
+          "cityId": 7629
+        },
+        {
+          "name": "黄骅",
+          "cityId": 7644
+        },
+        {
+          "name": "乐亭",
+          "cityId": 7688
+        },
+        {
+          "name": "盐山",
+          "cityId": 7733
+        },
+        {
+          "name": "河间",
+          "cityId": 7759
+        },
+        {
+          "name": "沽源",
+          "cityId": 7840
+        },
+        {
+          "name": "怀安",
+          "cityId": 20841
+        },
+        {
+          "name": "鸡泽",
+          "cityId": 20842
+        },
+        {
+          "name": "康保",
+          "cityId": 20850
+        },
+        {
+          "name": "博野",
+          "cityId": 20875
+        },
+        {
+          "name": "柏乡",
+          "cityId": 20904
+        },
+        {
+          "name": "曲周",
+          "cityId": 20908
+        },
+        {
+          "name": "宁晋",
+          "cityId": 20918
+        },
+        {
+          "name": "灵寿",
+          "cityId": 20954
+        },
+        {
+          "name": "饶阳",
+          "cityId": 20959
+        },
+        {
+          "name": "魏",
+          "cityId": 20962
+        },
+        {
+          "name": "晋州",
+          "cityId": 20990
+        },
+        {
+          "name": "大名",
+          "cityId": 20997
+        },
+        {
+          "name": "景",
+          "cityId": 21004
+        },
+        {
+          "name": "巨鹿",
+          "cityId": 21013
+        },
+        {
+          "name": "沧",
+          "cityId": 21042
+        },
+        {
+          "name": "雄",
+          "cityId": 21060
+        },
+        {
+          "name": "涞水",
+          "cityId": 21089
+        },
+        {
+          "name": "肥乡",
+          "cityId": 21144
+        },
+        {
+          "name": "蔚",
+          "cityId": 21152
+        },
+        {
+          "name": "阳原",
+          "cityId": 21153
+        },
+        {
+          "name": "南皮",
+          "cityId": 21161
+        },
+        {
+          "name": "枣强",
+          "cityId": 21253
+        },
+        {
+          "name": "唐",
+          "cityId": 21258
+        },
+        {
+          "name": "永清",
+          "cityId": 21275
+        },
+        {
+          "name": "广平",
+          "cityId": 21307
+        },
+        {
+          "name": "易",
+          "cityId": 21312
+        },
+        {
+          "name": "武强",
+          "cityId": 21322
+        },
+        {
+          "name": "迁西",
+          "cityId": 21330
+        },
+        {
+          "name": "顺平",
+          "cityId": 21333
+        },
+        {
+          "name": "广宗",
+          "cityId": 21359
+        },
+        {
+          "name": "万全",
+          "cityId": 21425
+        },
+        {
+          "name": "馆陶",
+          "cityId": 21448
+        },
+        {
+          "name": "赞皇",
+          "cityId": 21485
+        },
+        {
+          "name": "文安",
+          "cityId": 21490
+        },
+        {
+          "name": "阜城",
+          "cityId": 21497
+        },
+        {
+          "name": "蠡",
+          "cityId": 21553
+        },
+        {
+          "name": "平乡",
+          "cityId": 21559
+        },
+        {
+          "name": "深泽",
+          "cityId": 21587
+        },
+        {
+          "name": "固安",
+          "cityId": 21601
+        },
+        {
+          "name": "武邑",
+          "cityId": 21617
+        },
+        {
+          "name": "献",
+          "cityId": 21624
+        },
+        {
+          "name": "高阳",
+          "cityId": 21627
+        },
+        {
+          "name": "成安",
+          "cityId": 21640
+        },
+        {
+          "name": "东光",
+          "cityId": 21646
+        },
+        {
+          "name": "磁",
+          "cityId": 21707
+        },
+        {
+          "name": "威",
+          "cityId": 21738
+        },
+        {
+          "name": "赵",
+          "cityId": 21750
+        },
+        {
+          "name": "涿鹿",
+          "cityId": 21757
+        },
+        {
+          "name": "赤城",
+          "cityId": 21758
+        },
+        {
+          "name": "邱",
+          "cityId": 21767
+        },
+        {
+          "name": "井陉",
+          "cityId": 21769
+        },
+        {
+          "name": "滦南",
+          "cityId": 21784
+        },
+        {
+          "name": "张北",
+          "cityId": 21790
+        },
+        {
+          "name": "无极",
+          "cityId": 21799
+        },
+        {
+          "name": "内丘",
+          "cityId": 21819
+        },
+        {
+          "name": "怀来",
+          "cityId": 21858
+        },
+        {
+          "name": "临漳",
+          "cityId": 21867
+        },
+        {
+          "name": "故城",
+          "cityId": 21870
+        },
+        {
+          "name": "容城",
+          "cityId": 21872
+        },
+        {
+          "name": "阜平",
+          "cityId": 21881
+        },
+        {
+          "name": "尚义",
+          "cityId": 21887
+        },
+        {
+          "name": "海兴",
+          "cityId": 21893
+        },
+        {
+          "name": "深州",
+          "cityId": 21897
+        },
+        {
+          "name": "安新",
+          "cityId": 21900
+        },
+        {
+          "name": "新河",
+          "cityId": 21906
+        },
+        {
+          "name": "安国",
+          "cityId": 21908
+        },
+        {
+          "name": "行唐",
+          "cityId": 21917
+        },
+        {
+          "name": "曲阳",
+          "cityId": 21964
+        },
+        {
+          "name": "南宫",
+          "cityId": 21969
+        },
+        {
+          "name": "大城",
+          "cityId": 22005
+        }
+      ]
+    },
+    {
+      "name": "山西",
+      "fullName": "山西省",
+      "cities": [
+        {
+          "name": "太原",
+          "cityId": 105
+        },
+        {
+          "name": "大同",
+          "cityId": 136
+        },
+        {
+          "name": "阳泉",
+          "cityId": 907
+        },
+        {
+          "name": "长治",
+          "cityId": 137
+        },
+        {
+          "name": "晋城",
+          "cityId": 1092
+        },
+        {
+          "name": "朔州",
+          "cityId": 1317
+        },
+        {
+          "name": "晋中",
+          "cityId": 1453
+        },
+        {
+          "name": "运城",
+          "cityId": 140
+        },
+        {
+          "name": "忻州",
+          "cityId": 513
+        },
+        {
+          "name": "临汾",
+          "cityId": 139
+        },
+        {
+          "name": "吕梁",
+          "cityId": 7631
+        },
+        {
+          "name": "平遥",
+          "cityId": 104
+        },
+        {
+          "name": "灵石",
+          "cityId": 134
+        },
+        {
+          "name": "介休",
+          "cityId": 135
+        },
+        {
+          "name": "浑源",
+          "cityId": 557
+        },
+        {
+          "name": "寿阳",
+          "cityId": 908
+        },
+        {
+          "name": "侯马",
+          "cityId": 1095
+        },
+        {
+          "name": "永济",
+          "cityId": 1315
+        },
+        {
+          "name": "岢岚",
+          "cityId": 1316
+        },
+        {
+          "name": "怀仁",
+          "cityId": 1509
+        },
+        {
+          "name": "宁武",
+          "cityId": 1510
+        },
+        {
+          "name": "原平",
+          "cityId": 1511
+        },
+        {
+          "name": "灵丘",
+          "cityId": 1523
+        },
+        {
+          "name": "代",
+          "cityId": 1524
+        },
+        {
+          "name": "古交",
+          "cityId": 1550
+        },
+        {
+          "name": "榆社",
+          "cityId": 1964
+        },
+        {
+          "name": "武乡",
+          "cityId": 1968
+        },
+        {
+          "name": "沁",
+          "cityId": 1971
+        },
+        {
+          "name": "襄垣",
+          "cityId": 1976
+        },
+        {
+          "name": "黎城",
+          "cityId": 2036
+        },
+        {
+          "name": "高平",
+          "cityId": 2057
+        },
+        {
+          "name": "永和",
+          "cityId": 2351
+        },
+        {
+          "name": "襄汾",
+          "cityId": 2882
+        },
+        {
+          "name": "闻喜",
+          "cityId": 2886
+        },
+        {
+          "name": "孝义",
+          "cityId": 3934
+        },
+        {
+          "name": "蒲",
+          "cityId": 3936
+        },
+        {
+          "name": "阳城",
+          "cityId": 4131
+        },
+        {
+          "name": "平定",
+          "cityId": 7552
+        },
+        {
+          "name": "汾阳",
+          "cityId": 7604
+        },
+        {
+          "name": "右玉",
+          "cityId": 7702
+        },
+        {
+          "name": "河津",
+          "cityId": 7772
+        },
+        {
+          "name": "吉",
+          "cityId": 20808
+        },
+        {
+          "name": "柳林",
+          "cityId": 20826
+        },
+        {
+          "name": "安泽",
+          "cityId": 20844
+        },
+        {
+          "name": "夏",
+          "cityId": 20902
+        },
+        {
+          "name": "石楼",
+          "cityId": 20945
+        },
+        {
+          "name": "盂",
+          "cityId": 20950
+        },
+        {
+          "name": "古",
+          "cityId": 20984
+        },
+        {
+          "name": "岚",
+          "cityId": 20994
+        },
+        {
+          "name": "新绛",
+          "cityId": 21032
+        },
+        {
+          "name": "应",
+          "cityId": 21041
+        },
+        {
+          "name": "绛",
+          "cityId": 21047
+        },
+        {
+          "name": "洪洞",
+          "cityId": 21066
+        },
+        {
+          "name": "临猗",
+          "cityId": 21078
+        },
+        {
+          "name": "长子",
+          "cityId": 21083
+        },
+        {
+          "name": "阳曲",
+          "cityId": 21097
+        },
+        {
+          "name": "定襄",
+          "cityId": 21113
+        },
+        {
+          "name": "中阳",
+          "cityId": 21119
+        },
+        {
+          "name": "交城",
+          "cityId": 21170
+        },
+        {
+          "name": "沁源",
+          "cityId": 21175
+        },
+        {
+          "name": "陵川",
+          "cityId": 21188
+        },
+        {
+          "name": "天镇",
+          "cityId": 21209
+        },
+        {
+          "name": "五台",
+          "cityId": 21210
+        },
+        {
+          "name": "霍州",
+          "cityId": 21212
+        },
+        {
+          "name": "昔阳",
+          "cityId": 21260
+        },
+        {
+          "name": "左权",
+          "cityId": 21279
+        },
+        {
+          "name": "芮城",
+          "cityId": 21298
+        },
+        {
+          "name": "浮山",
+          "cityId": 21326
+        },
+        {
+          "name": "大宁",
+          "cityId": 21352
+        },
+        {
+          "name": "山阴",
+          "cityId": 21371
+        },
+        {
+          "name": "娄烦",
+          "cityId": 21377
+        },
+        {
+          "name": "壶关",
+          "cityId": 21397
+        },
+        {
+          "name": "乡宁",
+          "cityId": 21413
+        },
+        {
+          "name": "五寨",
+          "cityId": 21426
+        },
+        {
+          "name": "文水",
+          "cityId": 21449
+        },
+        {
+          "name": "汾西",
+          "cityId": 21457
+        },
+        {
+          "name": "临",
+          "cityId": 21467
+        },
+        {
+          "name": "神池",
+          "cityId": 21503
+        },
+        {
+          "name": "祁",
+          "cityId": 21511
+        },
+        {
+          "name": "翼城",
+          "cityId": 21513
+        },
+        {
+          "name": "垣曲",
+          "cityId": 21522
+        },
+        {
+          "name": "曲沃",
+          "cityId": 21563
+        },
+        {
+          "name": "泽州",
+          "cityId": 21579
+        },
+        {
+          "name": "保德",
+          "cityId": 21615
+        },
+        {
+          "name": "左云",
+          "cityId": 21673
+        },
+        {
+          "name": "河曲",
+          "cityId": 21692
+        },
+        {
+          "name": "静乐",
+          "cityId": 21724
+        },
+        {
+          "name": "沁水",
+          "cityId": 21754
+        },
+        {
+          "name": "清徐",
+          "cityId": 21786
+        },
+        {
+          "name": "偏关",
+          "cityId": 21833
+        },
+        {
+          "name": "太谷",
+          "cityId": 21860
+        },
+        {
+          "name": "交口",
+          "cityId": 21874
+        },
+        {
+          "name": "阳高",
+          "cityId": 21879
+        },
+        {
+          "name": "平陆",
+          "cityId": 21891
+        },
+        {
+          "name": "隰",
+          "cityId": 21905
+        },
+        {
+          "name": "广灵",
+          "cityId": 21924
+        },
+        {
+          "name": "方山",
+          "cityId": 21935
+        },
+        {
+          "name": "万荣",
+          "cityId": 21944
+        },
+        {
+          "name": "兴",
+          "cityId": 21957
+        },
+        {
+          "name": "稷山",
+          "cityId": 21995
+        },
+        {
+          "name": "平顺",
+          "cityId": 21997
+        },
+        {
+          "name": "繁峙",
+          "cityId": 22027
+        },
+        {
+          "name": "和顺",
+          "cityId": 22034
+        }
+      ]
+    },
+    {
+      "name": "内蒙古",
+      "fullName": "内蒙古自治区",
+      "cities": [
+        {
+          "name": "呼和浩特",
+          "cityId": 103
+        },
+        {
+          "name": "包头",
+          "cityId": 141
+        },
+        {
+          "name": "乌海",
+          "cityId": 1133
+        },
+        {
+          "name": "赤峰",
+          "cityId": 202
+        },
+        {
+          "name": "通辽",
+          "cityId": 458
+        },
+        {
+          "name": "鄂尔多斯",
+          "cityId": 3976
+        },
+        {
+          "name": "呼伦贝尔",
+          "cityId": 4255
+        },
+        {
+          "name": "巴彦淖尔",
+          "cityId": 3887
+        },
+        {
+          "name": "乌兰察布",
+          "cityId": 7518
+        },
+        {
+          "name": "兴安",
+          "cityId": 21021
+        },
+        {
+          "name": "锡林郭勒",
+          "cityId": 7576
+        },
+        {
+          "name": "阿拉善",
+          "cityId": 7548
+        },
+        {
+          "name": "乌兰浩特",
+          "cityId": 484
+        },
+        {
+          "name": "锡林浩特",
+          "cityId": 500
+        },
+        {
+          "name": "满洲里",
+          "cityId": 1083
+        },
+        {
+          "name": "扎兰屯",
+          "cityId": 1135
+        },
+        {
+          "name": "牙克石",
+          "cityId": 1136
+        },
+        {
+          "name": "阿尔山",
+          "cityId": 1658
+        },
+        {
+          "name": "根河",
+          "cityId": 2651
+        },
+        {
+          "name": "五原",
+          "cityId": 2809
+        },
+        {
+          "name": "乌拉特后",
+          "cityId": 4254
+        },
+        {
+          "name": "二连浩特",
+          "cityId": 7626
+        },
+        {
+          "name": "额尔古纳",
+          "cityId": 7638
+        },
+        {
+          "name": "宁城",
+          "cityId": 7651
+        },
+        {
+          "name": "伊金霍洛",
+          "cityId": 7748
+        },
+        {
+          "name": "达拉特",
+          "cityId": 7749
+        },
+        {
+          "name": "鄂托克",
+          "cityId": 7793
+        },
+        {
+          "name": "林西",
+          "cityId": 20851
+        },
+        {
+          "name": "四子王",
+          "cityId": 20852
+        },
+        {
+          "name": "正镶白",
+          "cityId": 20858
+        },
+        {
+          "name": "突泉",
+          "cityId": 20867
+        },
+        {
+          "name": "阿巴嘎",
+          "cityId": 20883
+        },
+        {
+          "name": "武川",
+          "cityId": 20888
+        },
+        {
+          "name": "杭锦后",
+          "cityId": 20921
+        },
+        {
+          "name": "商都",
+          "cityId": 20925
+        },
+        {
+          "name": "多伦",
+          "cityId": 20976
+        },
+        {
+          "name": "克什克腾",
+          "cityId": 21001
+        },
+        {
+          "name": "阿鲁科尔沁",
+          "cityId": 21084
+        },
+        {
+          "name": "霍林郭勒",
+          "cityId": 21091
+        },
+        {
+          "name": "土默特右",
+          "cityId": 21099
+        },
+        {
+          "name": "和林格尔",
+          "cityId": 21108
+        },
+        {
+          "name": "乌审",
+          "cityId": 21148
+        },
+        {
+          "name": "乌拉特中",
+          "cityId": 21184
+        },
+        {
+          "name": "卓资",
+          "cityId": 21197
+        },
+        {
+          "name": "磴口",
+          "cityId": 21198
+        },
+        {
+          "name": "新巴尔虎左",
+          "cityId": 21200
+        },
+        {
+          "name": "奈曼",
+          "cityId": 21235
+        },
+        {
+          "name": "凉城",
+          "cityId": 21265
+        },
+        {
+          "name": "阿拉善左",
+          "cityId": 21269
+        },
+        {
+          "name": "扎赉特",
+          "cityId": 21284
+        },
+        {
+          "name": "额济纳",
+          "cityId": 21339
+        },
+        {
+          "name": "苏尼特左",
+          "cityId": 21341
+        },
+        {
+          "name": "正蓝",
+          "cityId": 21373
+        },
+        {
+          "name": "杭锦",
+          "cityId": 21391
+        },
+        {
+          "name": "敖汉",
+          "cityId": 21402
+        },
+        {
+          "name": "乌拉特前",
+          "cityId": 21415
+        },
+        {
+          "name": "鄂托克前",
+          "cityId": 21432
+        },
+        {
+          "name": "库伦",
+          "cityId": 21537
+        },
+        {
+          "name": "巴林左",
+          "cityId": 21584
+        },
+        {
+          "name": "扎鲁特",
+          "cityId": 21612
+        },
+        {
+          "name": "开鲁",
+          "cityId": 21639
+        },
+        {
+          "name": "准格尔",
+          "cityId": 21662
+        },
+        {
+          "name": "巴林右",
+          "cityId": 21667
+        },
+        {
+          "name": "丰镇",
+          "cityId": 21705
+        },
+        {
+          "name": "陈巴尔虎",
+          "cityId": 21753
+        },
+        {
+          "name": "太仆寺",
+          "cityId": 21765
+        },
+        {
+          "name": "镶黄",
+          "cityId": 21775
+        },
+        {
+          "name": "阿荣",
+          "cityId": 21800
+        },
+        {
+          "name": "阿拉善右",
+          "cityId": 21863
+        },
+        {
+          "name": "喀喇沁",
+          "cityId": 21886
+        },
+        {
+          "name": "翁牛特",
+          "cityId": 21898
+        },
+        {
+          "name": "新巴尔虎右",
+          "cityId": 21923
+        },
+        {
+          "name": "兴和",
+          "cityId": 21929
+        },
+        {
+          "name": "化德",
+          "cityId": 21949
+        },
+        {
+          "name": "固阳",
+          "cityId": 21975
+        },
+        {
+          "name": "土默特左",
+          "cityId": 21987
+        },
+        {
+          "name": "苏尼特右",
+          "cityId": 21998
+        },
+        {
+          "name": "托克托",
+          "cityId": 22010
+        },
+        {
+          "name": "清水河",
+          "cityId": 63090
+        }
+      ]
+    },
+    {
+      "name": "辽宁",
+      "fullName": "辽宁省",
+      "cities": [
+        {
+          "name": "沈阳",
+          "cityId": 451
+        },
+        {
+          "name": "大连",
+          "cityId": 6
+        },
+        {
+          "name": "鞍山",
+          "cityId": 178
+        },
+        {
+          "name": "抚顺",
+          "cityId": 21134
+        },
+        {
+          "name": "本溪",
+          "cityId": 21302
+        },
+        {
+          "name": "丹东",
+          "cityId": 221
+        },
+        {
+          "name": "锦州",
+          "cityId": 327
+        },
+        {
+          "name": "营口",
+          "cityId": 1300
+        },
+        {
+          "name": "阜新",
+          "cityId": 21665
+        },
+        {
+          "name": "辽阳",
+          "cityId": 21237
+        },
+        {
+          "name": "盘锦",
+          "cityId": 387
+        },
+        {
+          "name": "铁岭",
+          "cityId": 21890
+        },
+        {
+          "name": "朝阳",
+          "cityId": 21384
+        },
+        {
+          "name": "葫芦岛",
+          "cityId": 1050
+        },
+        {
+          "name": "瓦房店",
+          "cityId": 966
+        },
+        {
+          "name": "大石桥",
+          "cityId": 967
+        },
+        {
+          "name": "昌图",
+          "cityId": 1047
+        },
+        {
+          "name": "兴城",
+          "cityId": 1051
+        },
+        {
+          "name": "凌源",
+          "cityId": 1119
+        },
+        {
+          "name": "义",
+          "cityId": 1157
+        },
+        {
+          "name": "彰武",
+          "cityId": 1544
+        },
+        {
+          "name": "绥中",
+          "cityId": 1564
+        },
+        {
+          "name": "开原",
+          "cityId": 1565
+        },
+        {
+          "name": "新民",
+          "cityId": 1638
+        },
+        {
+          "name": "灯塔",
+          "cityId": 1641
+        },
+        {
+          "name": "庄河",
+          "cityId": 1646
+        },
+        {
+          "name": "建昌",
+          "cityId": 2288
+        },
+        {
+          "name": "北票",
+          "cityId": 2415
+        },
+        {
+          "name": "黑山",
+          "cityId": 2599
+        },
+        {
+          "name": "盖州",
+          "cityId": 7569
+        },
+        {
+          "name": "凤城",
+          "cityId": 7671
+        },
+        {
+          "name": "北镇",
+          "cityId": 7698
+        },
+        {
+          "name": "法库",
+          "cityId": 7823
+        },
+        {
+          "name": "调兵山",
+          "cityId": 20917
+        },
+        {
+          "name": "康平",
+          "cityId": 20979
+        },
+        {
+          "name": "台安",
+          "cityId": 21062
+        },
+        {
+          "name": "长海",
+          "cityId": 21121
+        },
+        {
+          "name": "凌海",
+          "cityId": 21234
+        },
+        {
+          "name": "盘山",
+          "cityId": 21456
+        },
+        {
+          "name": "建平",
+          "cityId": 21494
+        },
+        {
+          "name": "连山",
+          "cityId": 21569
+        },
+        {
+          "name": "西丰",
+          "cityId": 21572
+        }
+      ]
+    },
+    {
+      "name": "吉林",
+      "fullName": "吉林省",
+      "cities": [
+        {
+          "name": "长春",
+          "cityId": 158
+        },
+        {
+          "name": "吉林",
+          "cityId": 159
+        },
+        {
+          "name": "四平",
+          "cityId": 440
+        },
+        {
+          "name": "辽源",
+          "cityId": 352
+        },
+        {
+          "name": "通化",
+          "cityId": 21709
+        },
+        {
+          "name": "白山",
+          "cityId": 3886
+        },
+        {
+          "name": "松原",
+          "cityId": 1303
+        },
+        {
+          "name": "白城",
+          "cityId": 1116
+        },
+        {
+          "name": "延边",
+          "cityId": 867
+        },
+        {
+          "name": "集安",
+          "cityId": 161
+        },
+        {
+          "name": "农安",
+          "cityId": 162
+        },
+        {
+          "name": "敦化",
+          "cityId": 165
+        },
+        {
+          "name": "图们",
+          "cityId": 463
+        },
+        {
+          "name": "延吉",
+          "cityId": 523
+        },
+        {
+          "name": "扶余",
+          "cityId": 962
+        },
+        {
+          "name": "公主岭",
+          "cityId": 1046
+        },
+        {
+          "name": "梅河口",
+          "cityId": 1115
+        },
+        {
+          "name": "临江",
+          "cityId": 1302
+        },
+        {
+          "name": "安图",
+          "cityId": 1466
+        },
+        {
+          "name": "洮南",
+          "cityId": 1507
+        },
+        {
+          "name": "镇赉",
+          "cityId": 1545
+        },
+        {
+          "name": "舒兰",
+          "cityId": 1584
+        },
+        {
+          "name": "蛟河",
+          "cityId": 1585
+        },
+        {
+          "name": "汪清",
+          "cityId": 1588
+        },
+        {
+          "name": "榆树",
+          "cityId": 1610
+        },
+        {
+          "name": "磐石",
+          "cityId": 1654
+        },
+        {
+          "name": "德惠",
+          "cityId": 1661
+        },
+        {
+          "name": "柳河",
+          "cityId": 2853
+        },
+        {
+          "name": "珲春",
+          "cityId": 4137
+        },
+        {
+          "name": "和龙",
+          "cityId": 7572
+        },
+        {
+          "name": "桦甸",
+          "cityId": 7814
+        },
+        {
+          "name": "靖宇",
+          "cityId": 20869
+        },
+        {
+          "name": "双辽",
+          "cityId": 20882
+        },
+        {
+          "name": "宽城",
+          "cityId": 21022
+        },
+        {
+          "name": "东辽",
+          "cityId": 21043
+        },
+        {
+          "name": "通榆",
+          "cityId": 21128
+        },
+        {
+          "name": "东丰",
+          "cityId": 21233
+        },
+        {
+          "name": "抚松",
+          "cityId": 21464
+        },
+        {
+          "name": "龙井",
+          "cityId": 21521
+        },
+        {
+          "name": "乾安",
+          "cityId": 21718
+        },
+        {
+          "name": "永吉",
+          "cityId": 21740
+        },
+        {
+          "name": "长岭",
+          "cityId": 21911
+        },
+        {
+          "name": "辉南",
+          "cityId": 21937
+        }
+      ]
+    },
+    {
+      "name": "黑龙江",
+      "fullName": "黑龙江省",
+      "cities": [
+        {
+          "name": "哈尔滨",
+          "cityId": 5
+        },
+        {
+          "name": "齐齐哈尔",
+          "cityId": 149
+        },
+        {
+          "name": "鸡西",
+          "cityId": 157
+        },
+        {
+          "name": "鹤岗",
+          "cityId": 1611
+        },
+        {
+          "name": "双鸭山",
+          "cityId": 1617
+        },
+        {
+          "name": "大庆",
+          "cityId": 231
+        },
+        {
+          "name": "伊春",
+          "cityId": 517
+        },
+        {
+          "name": "佳木斯",
+          "cityId": 317
+        },
+        {
+          "name": "七台河",
+          "cityId": 1599
+        },
+        {
+          "name": "牡丹江",
+          "cityId": 150
+        },
+        {
+          "name": "黑河",
+          "cityId": 281
+        },
+        {
+          "name": "绥化",
+          "cityId": 1128
+        },
+        {
+          "name": "大兴安岭",
+          "cityId": 7663
+        },
+        {
+          "name": "北安",
+          "cityId": 153
+        },
+        {
+          "name": "漠河",
+          "cityId": 155
+        },
+        {
+          "name": "虎林",
+          "cityId": 156
+        },
+        {
+          "name": "绥芬河",
+          "cityId": 421
+        },
+        {
+          "name": "五大连池",
+          "cityId": 473
+        },
+        {
+          "name": "依兰",
+          "cityId": 528
+        },
+        {
+          "name": "明水",
+          "cityId": 1045
+        },
+        {
+          "name": "泰来",
+          "cityId": 1127
+        },
+        {
+          "name": "安达",
+          "cityId": 1130
+        },
+        {
+          "name": "嫩江",
+          "cityId": 1142
+        },
+        {
+          "name": "富裕",
+          "cityId": 1546
+        },
+        {
+          "name": "五常",
+          "cityId": 1582
+        },
+        {
+          "name": "讷河",
+          "cityId": 1589
+        },
+        {
+          "name": "绥棱",
+          "cityId": 1596
+        },
+        {
+          "name": "勃利",
+          "cityId": 1600
+        },
+        {
+          "name": "穆棱",
+          "cityId": 1601
+        },
+        {
+          "name": "密山",
+          "cityId": 1609
+        },
+        {
+          "name": "铁力",
+          "cityId": 1618
+        },
+        {
+          "name": "富锦",
+          "cityId": 1622
+        },
+        {
+          "name": "肇东",
+          "cityId": 1624
+        },
+        {
+          "name": "依安",
+          "cityId": 1625
+        },
+        {
+          "name": "塔河",
+          "cityId": 1628
+        },
+        {
+          "name": "海林",
+          "cityId": 1666
+        },
+        {
+          "name": "孙吴",
+          "cityId": 1668
+        },
+        {
+          "name": "海伦",
+          "cityId": 1682
+        },
+        {
+          "name": "林口",
+          "cityId": 2950
+        },
+        {
+          "name": "桦南",
+          "cityId": 2957
+        },
+        {
+          "name": "尚志",
+          "cityId": 2966
+        },
+        {
+          "name": "宁安",
+          "cityId": 3017
+        },
+        {
+          "name": "延寿",
+          "cityId": 7828
+        },
+        {
+          "name": "木兰",
+          "cityId": 20865
+        },
+        {
+          "name": "萝北",
+          "cityId": 20889
+        },
+        {
+          "name": "龙江",
+          "cityId": 21005
+        },
+        {
+          "name": "克东",
+          "cityId": 21016
+        },
+        {
+          "name": "呼玛",
+          "cityId": 21055
+        },
+        {
+          "name": "望奎",
+          "cityId": 21065
+        },
+        {
+          "name": "友谊",
+          "cityId": 21070
+        },
+        {
+          "name": "克山",
+          "cityId": 21085
+        },
+        {
+          "name": "方正",
+          "cityId": 21102
+        },
+        {
+          "name": "宝清",
+          "cityId": 21131
+        },
+        {
+          "name": "集贤",
+          "cityId": 21195
+        },
+        {
+          "name": "肇源",
+          "cityId": 21242
+        },
+        {
+          "name": "肇州",
+          "cityId": 21263
+        },
+        {
+          "name": "巴彦",
+          "cityId": 21374
+        },
+        {
+          "name": "嘉荫",
+          "cityId": 21420
+        },
+        {
+          "name": "兰西",
+          "cityId": 21487
+        },
+        {
+          "name": "桦川",
+          "cityId": 21520
+        },
+        {
+          "name": "饶河",
+          "cityId": 21571
+        },
+        {
+          "name": "林甸",
+          "cityId": 21577
+        },
+        {
+          "name": "逊克",
+          "cityId": 21713
+        },
+        {
+          "name": "青冈",
+          "cityId": 21792
+        },
+        {
+          "name": "庆安",
+          "cityId": 21796
+        },
+        {
+          "name": "汤原",
+          "cityId": 21798
+        },
+        {
+          "name": "鸡东",
+          "cityId": 21831
+        },
+        {
+          "name": "通河",
+          "cityId": 21853
+        },
+        {
+          "name": "拜泉",
+          "cityId": 21855
+        },
+        {
+          "name": "东宁",
+          "cityId": 21873
+        },
+        {
+          "name": "宾",
+          "cityId": 21916
+        },
+        {
+          "name": "抚远",
+          "cityId": 21943
+        },
+        {
+          "name": "同江",
+          "cityId": 22013
+        },
+        {
+          "name": "绥滨",
+          "cityId": 22024
+        },
+        {
+          "name": "汤旺",
+          "cityId": 696970
+        },
+        {
+          "name": "丰林",
+          "cityId": 696971
+        },
+        {
+          "name": "南岔",
+          "cityId": 696972
+        },
+        {
+          "name": "大箐山",
+          "cityId": 696973
+        }
+      ]
+    },
+    {
+      "name": "上海",
+      "fullName": "上海市",
+      "cities": [
+        {
+          "name": "上海",
+          "cityId": 2
+        }
+      ]
+    },
+    {
+      "name": "江苏",
+      "fullName": "江苏省",
+      "cities": [
+        {
+          "name": "南京",
+          "cityId": 12
+        },
+        {
+          "name": "无锡",
+          "cityId": 13
+        },
+        {
+          "name": "徐州",
+          "cityId": 512
+        },
+        {
+          "name": "常州",
+          "cityId": 213
+        },
+        {
+          "name": "苏州",
+          "cityId": 14
+        },
+        {
+          "name": "南通",
+          "cityId": 82
+        },
+        {
+          "name": "连云港",
+          "cityId": 353
+        },
+        {
+          "name": "淮安",
+          "cityId": 577
+        },
+        {
+          "name": "盐城",
+          "cityId": 1200
+        },
+        {
+          "name": "扬州",
+          "cityId": 15
+        },
+        {
+          "name": "镇江",
+          "cityId": 16
+        },
+        {
+          "name": "泰州",
+          "cityId": 579
+        },
+        {
+          "name": "宿迁",
+          "cityId": 1472
+        },
+        {
+          "name": "昆山",
+          "cityId": 83
+        },
+        {
+          "name": "常熟",
+          "cityId": 96
+        },
+        {
+          "name": "丹阳",
+          "cityId": 238
+        },
+        {
+          "name": "江阴",
+          "cityId": 325
+        },
+        {
+          "name": "宜兴",
+          "cityId": 537
+        },
+        {
+          "name": "张家港",
+          "cityId": 621
+        },
+        {
+          "name": "太仓",
+          "cityId": 654
+        },
+        {
+          "name": "盱眙",
+          "cityId": 696
+        },
+        {
+          "name": "启东",
+          "cityId": 697
+        },
+        {
+          "name": "东海",
+          "cityId": 894
+        },
+        {
+          "name": "新沂",
+          "cityId": 895
+        },
+        {
+          "name": "仪征",
+          "cityId": 1224
+        },
+        {
+          "name": "溧阳",
+          "cityId": 1358
+        },
+        {
+          "name": "句容",
+          "cityId": 3230
+        },
+        {
+          "name": "东台",
+          "cityId": 3233
+        },
+        {
+          "name": "泗阳",
+          "cityId": 3881
+        },
+        {
+          "name": "海安",
+          "cityId": 3923
+        },
+        {
+          "name": "靖江",
+          "cityId": 3926
+        },
+        {
+          "name": "邳州",
+          "cityId": 3929
+        },
+        {
+          "name": "扬中",
+          "cityId": 3937
+        },
+        {
+          "name": "泰兴",
+          "cityId": 3980
+        },
+        {
+          "name": "高邮",
+          "cityId": 4125
+        },
+        {
+          "name": "如皋",
+          "cityId": 4139
+        },
+        {
+          "name": "宝应",
+          "cityId": 4182
+        },
+        {
+          "name": "如东",
+          "cityId": 7557
+        },
+        {
+          "name": "兴化",
+          "cityId": 7578
+        },
+        {
+          "name": "新北",
+          "cityId": 7662
+        },
+        {
+          "name": "金湖",
+          "cityId": 7692
+        },
+        {
+          "name": "涟水",
+          "cityId": 7693
+        },
+        {
+          "name": "睢宁",
+          "cityId": 7694
+        },
+        {
+          "name": "响水",
+          "cityId": 7695
+        },
+        {
+          "name": "泗洪",
+          "cityId": 7767
+        },
+        {
+          "name": "灌南",
+          "cityId": 20825
+        },
+        {
+          "name": "滨海",
+          "cityId": 20916
+        },
+        {
+          "name": "丰",
+          "cityId": 20924
+        },
+        {
+          "name": "沭阳",
+          "cityId": 21111
+        },
+        {
+          "name": "阜宁",
+          "cityId": 21230
+        },
+        {
+          "name": "灌云",
+          "cityId": 21437
+        },
+        {
+          "name": "建湖",
+          "cityId": 21590
+        },
+        {
+          "name": "射阳",
+          "cityId": 21603
+        },
+        {
+          "name": "沛",
+          "cityId": 21677
+        }
+      ]
+    },
+    {
+      "name": "浙江",
+      "fullName": "浙江省",
+      "cities": [
+        {
+          "name": "杭州",
+          "cityId": 17
+        },
+        {
+          "name": "宁波",
+          "cityId": 375
+        },
+        {
+          "name": "温州",
+          "cityId": 491
+        },
+        {
+          "name": "嘉兴",
+          "cityId": 571
+        },
+        {
+          "name": "湖州",
+          "cityId": 86
+        },
+        {
+          "name": "绍兴",
+          "cityId": 22
+        },
+        {
+          "name": "金华",
+          "cityId": 308
+        },
+        {
+          "name": "衢州",
+          "cityId": 407
+        },
+        {
+          "name": "舟山",
+          "cityId": 19
+        },
+        {
+          "name": "台州",
+          "cityId": 578
+        },
+        {
+          "name": "丽水",
+          "cityId": 346
+        },
+        {
+          "name": "淳安",
+          "cityId": 20
+        },
+        {
+          "name": "海宁",
+          "cityId": 84
+        },
+        {
+          "name": "永嘉",
+          "cityId": 85
+        },
+        {
+          "name": "嵊泗",
+          "cityId": 208
+        },
+        {
+          "name": "瑞安",
+          "cityId": 408
+        },
+        {
+          "name": "桐庐",
+          "cityId": 460
+        },
+        {
+          "name": "天台",
+          "cityId": 470
+        },
+        {
+          "name": "义乌",
+          "cityId": 536
+        },
+        {
+          "name": "余姚",
+          "cityId": 540
+        },
+        {
+          "name": "诸暨",
+          "cityId": 548
+        },
+        {
+          "name": "桐乡",
+          "cityId": 580
+        },
+        {
+          "name": "海盐",
+          "cityId": 582
+        },
+        {
+          "name": "嘉善",
+          "cityId": 596
+        },
+        {
+          "name": "兰溪",
+          "cityId": 597
+        },
+        {
+          "name": "温岭",
+          "cityId": 619
+        },
+        {
+          "name": "缙云",
+          "cityId": 652
+        },
+        {
+          "name": "建德",
+          "cityId": 658
+        },
+        {
+          "name": "安吉",
+          "cityId": 659
+        },
+        {
+          "name": "乐清",
+          "cityId": 732
+        },
+        {
+          "name": "东阳",
+          "cityId": 755
+        },
+        {
+          "name": "仙居",
+          "cityId": 868
+        },
+        {
+          "name": "新昌",
+          "cityId": 872
+        },
+        {
+          "name": "浦江",
+          "cityId": 929
+        },
+        {
+          "name": "武义",
+          "cityId": 959
+        },
+        {
+          "name": "永康",
+          "cityId": 960
+        },
+        {
+          "name": "青田",
+          "cityId": 961
+        },
+        {
+          "name": "龙游",
+          "cityId": 973
+        },
+        {
+          "name": "江山",
+          "cityId": 1000
+        },
+        {
+          "name": "长兴",
+          "cityId": 1107
+        },
+        {
+          "name": "宁海",
+          "cityId": 1201
+        },
+        {
+          "name": "平湖",
+          "cityId": 1206
+        },
+        {
+          "name": "慈溪",
+          "cityId": 1208
+        },
+        {
+          "name": "临海",
+          "cityId": 1209
+        },
+        {
+          "name": "嵊州",
+          "cityId": 1212
+        },
+        {
+          "name": "德清",
+          "cityId": 1367
+        },
+        {
+          "name": "泰顺",
+          "cityId": 1443
+        },
+        {
+          "name": "龙泉",
+          "cityId": 3055
+        },
+        {
+          "name": "玉环",
+          "cityId": 3925
+        },
+        {
+          "name": "平阳",
+          "cityId": 7533
+        },
+        {
+          "name": "三门",
+          "cityId": 7558
+        },
+        {
+          "name": "磐安",
+          "cityId": 7571
+        },
+        {
+          "name": "开化",
+          "cityId": 7586
+        },
+        {
+          "name": "常山",
+          "cityId": 7590
+        },
+        {
+          "name": "遂昌",
+          "cityId": 7665
+        },
+        {
+          "name": "苍南",
+          "cityId": 7666
+        },
+        {
+          "name": "云和",
+          "cityId": 7789
+        },
+        {
+          "name": "文成",
+          "cityId": 7836
+        },
+        {
+          "name": "庆元",
+          "cityId": 19955
+        },
+        {
+          "name": "岱山",
+          "cityId": 21785
+        },
+        {
+          "name": "松阳",
+          "cityId": 21851
+        }
+      ]
+    },
+    {
+      "name": "安徽",
+      "fullName": "安徽省",
+      "cities": [
+        {
+          "name": "合肥",
+          "cityId": 278
+        },
+        {
+          "name": "芜湖",
+          "cityId": 478
+        },
+        {
+          "name": "蚌埠",
+          "cityId": 182
+        },
+        {
+          "name": "淮南",
+          "cityId": 287
+        },
+        {
+          "name": "马鞍山",
+          "cityId": 1024
+        },
+        {
+          "name": "淮北",
+          "cityId": 272
+        },
+        {
+          "name": "铜陵",
+          "cityId": 459
+        },
+        {
+          "name": "安庆",
+          "cityId": 177
+        },
+        {
+          "name": "黄山",
+          "cityId": 23
+        },
+        {
+          "name": "滁州",
+          "cityId": 214
+        },
+        {
+          "name": "阜阳",
+          "cityId": 257
+        },
+        {
+          "name": "宿州",
+          "cityId": 521
+        },
+        {
+          "name": "六安",
+          "cityId": 1705
+        },
+        {
+          "name": "亳州",
+          "cityId": 1078
+        },
+        {
+          "name": "池州",
+          "cityId": 218
+        },
+        {
+          "name": "宣城",
+          "cityId": 1006
+        },
+        {
+          "name": "广德",
+          "cityId": 209
+        },
+        {
+          "name": "黟",
+          "cityId": 403
+        },
+        {
+          "name": "歙",
+          "cityId": 508
+        },
+        {
+          "name": "巢湖",
+          "cityId": 589
+        },
+        {
+          "name": "固镇",
+          "cityId": 891
+        },
+        {
+          "name": "明光",
+          "cityId": 892
+        },
+        {
+          "name": "庐江",
+          "cityId": 893
+        },
+        {
+          "name": "砀山",
+          "cityId": 900
+        },
+        {
+          "name": "桐城",
+          "cityId": 944
+        },
+        {
+          "name": "太湖",
+          "cityId": 946
+        },
+        {
+          "name": "宿松",
+          "cityId": 948
+        },
+        {
+          "name": "宁国",
+          "cityId": 1005
+        },
+        {
+          "name": "当涂",
+          "cityId": 1007
+        },
+        {
+          "name": "绩溪",
+          "cityId": 1008
+        },
+        {
+          "name": "凤阳",
+          "cityId": 1010
+        },
+        {
+          "name": "祁门",
+          "cityId": 1026
+        },
+        {
+          "name": "舒城",
+          "cityId": 1082
+        },
+        {
+          "name": "濉溪",
+          "cityId": 1087
+        },
+        {
+          "name": "大通",
+          "cityId": 2266
+        },
+        {
+          "name": "怀远",
+          "cityId": 2394
+        },
+        {
+          "name": "枞阳",
+          "cityId": 4143
+        },
+        {
+          "name": "天长",
+          "cityId": 7577
+        },
+        {
+          "name": "蒙城",
+          "cityId": 7639
+        },
+        {
+          "name": "肥东",
+          "cityId": 20827
+        },
+        {
+          "name": "东至",
+          "cityId": 20834
+        },
+        {
+          "name": "泗",
+          "cityId": 20866
+        },
+        {
+          "name": "旌德",
+          "cityId": 20872
+        },
+        {
+          "name": "青阳",
+          "cityId": 20932
+        },
+        {
+          "name": "定远",
+          "cityId": 20978
+        },
+        {
+          "name": "休宁",
+          "cityId": 21008
+        },
+        {
+          "name": "金寨",
+          "cityId": 21115
+        },
+        {
+          "name": "潜山",
+          "cityId": 21140
+        },
+        {
+          "name": "利辛",
+          "cityId": 21157
+        },
+        {
+          "name": "霍邱",
+          "cityId": 21308
+        },
+        {
+          "name": "寿",
+          "cityId": 21380
+        },
+        {
+          "name": "石台",
+          "cityId": 21409
+        },
+        {
+          "name": "涡阳",
+          "cityId": 21410
+        },
+        {
+          "name": "萧",
+          "cityId": 21428
+        },
+        {
+          "name": "灵璧",
+          "cityId": 21434
+        },
+        {
+          "name": "岳西",
+          "cityId": 21473
+        },
+        {
+          "name": "肥西",
+          "cityId": 21488
+        },
+        {
+          "name": "凤台",
+          "cityId": 21501
+        },
+        {
+          "name": "界首",
+          "cityId": 21507
+        },
+        {
+          "name": "临泉",
+          "cityId": 21524
+        },
+        {
+          "name": "五河",
+          "cityId": 21529
+        },
+        {
+          "name": "霍山",
+          "cityId": 21531
+        },
+        {
+          "name": "阜南",
+          "cityId": 21580
+        },
+        {
+          "name": "无为",
+          "cityId": 21648
+        },
+        {
+          "name": "怀宁",
+          "cityId": 21669
+        },
+        {
+          "name": "含山",
+          "cityId": 21722
+        },
+        {
+          "name": "望江",
+          "cityId": 21731
+        },
+        {
+          "name": "来安",
+          "cityId": 21748
+        },
+        {
+          "name": "长丰",
+          "cityId": 21830
+        },
+        {
+          "name": "全椒",
+          "cityId": 21868
+        },
+        {
+          "name": "泾",
+          "cityId": 21871
+        },
+        {
+          "name": "南陵",
+          "cityId": 21914
+        },
+        {
+          "name": "郎溪",
+          "cityId": 21921
+        },
+        {
+          "name": "和",
+          "cityId": 21994
+        },
+        {
+          "name": "颍上",
+          "cityId": 22007
+        }
+      ]
+    },
+    {
+      "name": "福建",
+      "fullName": "福建省",
+      "cities": [
+        {
+          "name": "福州",
+          "cityId": 258
+        },
+        {
+          "name": "厦门",
+          "cityId": 25
+        },
+        {
+          "name": "莆田",
+          "cityId": 667
+        },
+        {
+          "name": "三明",
+          "cityId": 437
+        },
+        {
+          "name": "泉州",
+          "cityId": 406
+        },
+        {
+          "name": "漳州",
+          "cityId": 560
+        },
+        {
+          "name": "南平",
+          "cityId": 606
+        },
+        {
+          "name": "龙岩",
+          "cityId": 348
+        },
+        {
+          "name": "宁德",
+          "cityId": 378
+        },
+        {
+          "name": "武夷山",
+          "cityId": 26
+        },
+        {
+          "name": "安溪",
+          "cityId": 180
+        },
+        {
+          "name": "福鼎",
+          "cityId": 246
+        },
+        {
+          "name": "惠安",
+          "cityId": 270
+        },
+        {
+          "name": "龙海",
+          "cityId": 341
+        },
+        {
+          "name": "南安",
+          "cityId": 374
+        },
+        {
+          "name": "平潭",
+          "cityId": 392
+        },
+        {
+          "name": "石狮",
+          "cityId": 444
+        },
+        {
+          "name": "邵武",
+          "cityId": 448
+        },
+        {
+          "name": "永安",
+          "cityId": 485
+        },
+        {
+          "name": "漳平",
+          "cityId": 600
+        },
+        {
+          "name": "顺昌",
+          "cityId": 995
+        },
+        {
+          "name": "古田",
+          "cityId": 996
+        },
+        {
+          "name": "连城",
+          "cityId": 1373
+        },
+        {
+          "name": "晋江",
+          "cityId": 1803
+        },
+        {
+          "name": "福清",
+          "cityId": 3917
+        },
+        {
+          "name": "建瓯",
+          "cityId": 3961
+        },
+        {
+          "name": "上杭",
+          "cityId": 3962
+        },
+        {
+          "name": "福安",
+          "cityId": 3963
+        },
+        {
+          "name": "长汀",
+          "cityId": 3964
+        },
+        {
+          "name": "金门",
+          "cityId": 7203
+        },
+        {
+          "name": "长泰",
+          "cityId": 7595
+        },
+        {
+          "name": "武平",
+          "cityId": 20801
+        },
+        {
+          "name": "永泰",
+          "cityId": 20849
+        },
+        {
+          "name": "平和",
+          "cityId": 20946
+        },
+        {
+          "name": "将乐",
+          "cityId": 20968
+        },
+        {
+          "name": "霞浦",
+          "cityId": 20980
+        },
+        {
+          "name": "光泽",
+          "cityId": 21045
+        },
+        {
+          "name": "柘荣",
+          "cityId": 21046
+        },
+        {
+          "name": "寿宁",
+          "cityId": 21064
+        },
+        {
+          "name": "华安",
+          "cityId": 21090
+        },
+        {
+          "name": "屏南",
+          "cityId": 21127
+        },
+        {
+          "name": "浦城",
+          "cityId": 21223
+        },
+        {
+          "name": "云霄",
+          "cityId": 21319
+        },
+        {
+          "name": "松溪",
+          "cityId": 21365
+        },
+        {
+          "name": "南靖",
+          "cityId": 21416
+        },
+        {
+          "name": "永春",
+          "cityId": 21452
+        },
+        {
+          "name": "明溪",
+          "cityId": 21460
+        },
+        {
+          "name": "连江",
+          "cityId": 21509
+        },
+        {
+          "name": "诏安",
+          "cityId": 21516
+        },
+        {
+          "name": "仙游",
+          "cityId": 21560
+        },
+        {
+          "name": "泰宁",
+          "cityId": 21574
+        },
+        {
+          "name": "闽清",
+          "cityId": 21616
+        },
+        {
+          "name": "大田",
+          "cityId": 21652
+        },
+        {
+          "name": "建宁",
+          "cityId": 21661
+        },
+        {
+          "name": "宁化",
+          "cityId": 21726
+        },
+        {
+          "name": "政和",
+          "cityId": 21746
+        },
+        {
+          "name": "周宁",
+          "cityId": 21803
+        },
+        {
+          "name": "闽侯",
+          "cityId": 21902
+        },
+        {
+          "name": "清流",
+          "cityId": 21904
+        },
+        {
+          "name": "尤溪",
+          "cityId": 21907
+        },
+        {
+          "name": "德化",
+          "cityId": 21936
+        },
+        {
+          "name": "漳浦",
+          "cityId": 21954
+        },
+        {
+          "name": "罗源",
+          "cityId": 22012
+        }
+      ]
+    },
+    {
+      "name": "江西",
+      "fullName": "江西省",
+      "cities": [
+        {
+          "name": "南昌",
+          "cityId": 21959
+        },
+        {
+          "name": "景德镇",
+          "cityId": 305
+        },
+        {
+          "name": "萍乡",
+          "cityId": 1840
+        },
+        {
+          "name": "九江",
+          "cityId": 24
+        },
+        {
+          "name": "新余",
+          "cityId": 603
+        },
+        {
+          "name": "鹰潭",
+          "cityId": 534
+        },
+        {
+          "name": "赣州",
+          "cityId": 268
+        },
+        {
+          "name": "吉安",
+          "cityId": 21666
+        },
+        {
+          "name": "宜春",
+          "cityId": 518
+        },
+        {
+          "name": "抚州",
+          "cityId": 3884
+        },
+        {
+          "name": "上饶",
+          "cityId": 411
+        },
+        {
+          "name": "昌江",
+          "cityId": 56
+        },
+        {
+          "name": "井冈山",
+          "cityId": 307
+        },
+        {
+          "name": "庐山",
+          "cityId": 344
+        },
+        {
+          "name": "婺源",
+          "cityId": 489
+        },
+        {
+          "name": "新干",
+          "cityId": 932
+        },
+        {
+          "name": "兴国",
+          "cityId": 934
+        },
+        {
+          "name": "信丰",
+          "cityId": 935
+        },
+        {
+          "name": "定南",
+          "cityId": 936
+        },
+        {
+          "name": "德安",
+          "cityId": 942
+        },
+        {
+          "name": "永修",
+          "cityId": 943
+        },
+        {
+          "name": "樟树",
+          "cityId": 979
+        },
+        {
+          "name": "进贤",
+          "cityId": 991
+        },
+        {
+          "name": "玉山",
+          "cityId": 1001
+        },
+        {
+          "name": "弋阳",
+          "cityId": 1002
+        },
+        {
+          "name": "丰城",
+          "cityId": 1003
+        },
+        {
+          "name": "分宜",
+          "cityId": 1004
+        },
+        {
+          "name": "万年",
+          "cityId": 1028
+        },
+        {
+          "name": "乐平",
+          "cityId": 1089
+        },
+        {
+          "name": "龙南",
+          "cityId": 1108
+        },
+        {
+          "name": "瑞昌",
+          "cityId": 1700
+        },
+        {
+          "name": "贵溪",
+          "cityId": 3919
+        },
+        {
+          "name": "德兴",
+          "cityId": 3927
+        },
+        {
+          "name": "高安",
+          "cityId": 3970
+        },
+        {
+          "name": "瑞金",
+          "cityId": 3971
+        },
+        {
+          "name": "大余",
+          "cityId": 20838
+        },
+        {
+          "name": "广昌",
+          "cityId": 20857
+        },
+        {
+          "name": "黎川",
+          "cityId": 20878
+        },
+        {
+          "name": "浮梁",
+          "cityId": 20885
+        },
+        {
+          "name": "寻乌",
+          "cityId": 20910
+        },
+        {
+          "name": "安福",
+          "cityId": 20915
+        },
+        {
+          "name": "横峰",
+          "cityId": 20935
+        },
+        {
+          "name": "上犹",
+          "cityId": 20944
+        },
+        {
+          "name": "余干",
+          "cityId": 20989
+        },
+        {
+          "name": "泰和",
+          "cityId": 21002
+        },
+        {
+          "name": "吉水",
+          "cityId": 21012
+        },
+        {
+          "name": "崇仁",
+          "cityId": 21015
+        },
+        {
+          "name": "铜鼓",
+          "cityId": 21024
+        },
+        {
+          "name": "安义",
+          "cityId": 21033
+        },
+        {
+          "name": "会昌",
+          "cityId": 21035
+        },
+        {
+          "name": "芦溪",
+          "cityId": 21056
+        },
+        {
+          "name": "资溪",
+          "cityId": 21088
+        },
+        {
+          "name": "万载",
+          "cityId": 21123
+        },
+        {
+          "name": "永新",
+          "cityId": 21124
+        },
+        {
+          "name": "修水",
+          "cityId": 21206
+        },
+        {
+          "name": "奉新",
+          "cityId": 21211
+        },
+        {
+          "name": "永丰",
+          "cityId": 21221
+        },
+        {
+          "name": "金溪",
+          "cityId": 21229
+        },
+        {
+          "name": "崇义",
+          "cityId": 21238
+        },
+        {
+          "name": "武宁",
+          "cityId": 21239
+        },
+        {
+          "name": "铅山",
+          "cityId": 21243
+        },
+        {
+          "name": "乐安",
+          "cityId": 21276
+        },
+        {
+          "name": "石城",
+          "cityId": 21277
+        },
+        {
+          "name": "宁都",
+          "cityId": 21332
+        },
+        {
+          "name": "峡江",
+          "cityId": 21393
+        },
+        {
+          "name": "上栗",
+          "cityId": 21398
+        },
+        {
+          "name": "都昌",
+          "cityId": 21463
+        },
+        {
+          "name": "共青城",
+          "cityId": 21465
+        },
+        {
+          "name": "宜丰",
+          "cityId": 21500
+        },
+        {
+          "name": "湖口",
+          "cityId": 21502
+        },
+        {
+          "name": "于都",
+          "cityId": 21542
+        },
+        {
+          "name": "莲花",
+          "cityId": 21573
+        },
+        {
+          "name": "宜黄",
+          "cityId": 21578
+        },
+        {
+          "name": "靖安",
+          "cityId": 21582
+        },
+        {
+          "name": "南丰",
+          "cityId": 21586
+        },
+        {
+          "name": "遂川",
+          "cityId": 21685
+        },
+        {
+          "name": "全南",
+          "cityId": 21711
+        },
+        {
+          "name": "万安",
+          "cityId": 21745
+        },
+        {
+          "name": "彭泽",
+          "cityId": 21838
+        },
+        {
+          "name": "上高",
+          "cityId": 21839
+        },
+        {
+          "name": "南城",
+          "cityId": 21844
+        },
+        {
+          "name": "安远",
+          "cityId": 21974
+        },
+        {
+          "name": "鄱阳",
+          "cityId": 22016
+        }
+      ]
+    },
+    {
+      "name": "山东",
+      "fullName": "山东省",
+      "cities": [
+        {
+          "name": "济南",
+          "cityId": 144
+        },
+        {
+          "name": "青岛",
+          "cityId": 7
+        },
+        {
+          "name": "淄博",
+          "cityId": 542
+        },
+        {
+          "name": "枣庄",
+          "cityId": 614
+        },
+        {
+          "name": "东营",
+          "cityId": 236
+        },
+        {
+          "name": "烟台",
+          "cityId": 533
+        },
+        {
+          "name": "潍坊",
+          "cityId": 475
+        },
+        {
+          "name": "济宁",
+          "cityId": 318
+        },
+        {
+          "name": "泰安",
+          "cityId": 454
+        },
+        {
+          "name": "威海",
+          "cityId": 479
+        },
+        {
+          "name": "日照",
+          "cityId": 1106
+        },
+        {
+          "name": "临沂",
+          "cityId": 569
+        },
+        {
+          "name": "德州",
+          "cityId": 1370
+        },
+        {
+          "name": "聊城",
+          "cityId": 1071
+        },
+        {
+          "name": "滨州",
+          "cityId": 1820
+        },
+        {
+          "name": "菏泽",
+          "cityId": 1074
+        },
+        {
+          "name": "曲阜",
+          "cityId": 143
+        },
+        {
+          "name": "泗水",
+          "cityId": 443
+        },
+        {
+          "name": "荣成",
+          "cityId": 833
+        },
+        {
+          "name": "禹城",
+          "cityId": 888
+        },
+        {
+          "name": "滕州",
+          "cityId": 909
+        },
+        {
+          "name": "海阳",
+          "cityId": 1037
+        },
+        {
+          "name": "莱阳",
+          "cityId": 1038
+        },
+        {
+          "name": "高密",
+          "cityId": 1040
+        },
+        {
+          "name": "胶州",
+          "cityId": 1043
+        },
+        {
+          "name": "青州",
+          "cityId": 1044
+        },
+        {
+          "name": "梁山",
+          "cityId": 1073
+        },
+        {
+          "name": "东明",
+          "cityId": 1322
+        },
+        {
+          "name": "河口",
+          "cityId": 1495
+        },
+        {
+          "name": "曹",
+          "cityId": 1696
+        },
+        {
+          "name": "莱西",
+          "cityId": 1804
+        },
+        {
+          "name": "肥城",
+          "cityId": 1884
+        },
+        {
+          "name": "寿光",
+          "cityId": 3863
+        },
+        {
+          "name": "沂源",
+          "cityId": 3913
+        },
+        {
+          "name": "莱州",
+          "cityId": 3915
+        },
+        {
+          "name": "无棣",
+          "cityId": 3940
+        },
+        {
+          "name": "平度",
+          "cityId": 3943
+        },
+        {
+          "name": "龙口",
+          "cityId": 3946
+        },
+        {
+          "name": "东阿",
+          "cityId": 3990
+        },
+        {
+          "name": "夏津",
+          "cityId": 4013
+        },
+        {
+          "name": "博兴",
+          "cityId": 4141
+        },
+        {
+          "name": "诸城",
+          "cityId": 4144
+        },
+        {
+          "name": "招远",
+          "cityId": 4251
+        },
+        {
+          "name": "邹城",
+          "cityId": 7519
+        },
+        {
+          "name": "平邑",
+          "cityId": 7536
+        },
+        {
+          "name": "乳山",
+          "cityId": 7554
+        },
+        {
+          "name": "广饶",
+          "cityId": 7625
+        },
+        {
+          "name": "沂水",
+          "cityId": 7630
+        },
+        {
+          "name": "郓城",
+          "cityId": 7673
+        },
+        {
+          "name": "沂南",
+          "cityId": 7675
+        },
+        {
+          "name": "五莲",
+          "cityId": 7700
+        },
+        {
+          "name": "莒南",
+          "cityId": 7714
+        },
+        {
+          "name": "东平",
+          "cityId": 7728
+        },
+        {
+          "name": "安丘",
+          "cityId": 7736
+        },
+        {
+          "name": "金乡",
+          "cityId": 7745
+        },
+        {
+          "name": "邹平",
+          "cityId": 7758
+        },
+        {
+          "name": "新泰",
+          "cityId": 7771
+        },
+        {
+          "name": "乐陵",
+          "cityId": 7783
+        },
+        {
+          "name": "宁阳",
+          "cityId": 7806
+        },
+        {
+          "name": "齐河",
+          "cityId": 7839
+        },
+        {
+          "name": "茌平",
+          "cityId": 7842
+        },
+        {
+          "name": "莒",
+          "cityId": 10273
+        },
+        {
+          "name": "昌乐",
+          "cityId": 10297
+        },
+        {
+          "name": "平原",
+          "cityId": 19953
+        },
+        {
+          "name": "庆云",
+          "cityId": 19954
+        },
+        {
+          "name": "高唐",
+          "cityId": 19956
+        },
+        {
+          "name": "蒙阴",
+          "cityId": 19959
+        },
+        {
+          "name": "微山",
+          "cityId": 20743
+        },
+        {
+          "name": "平阴",
+          "cityId": 20756
+        },
+        {
+          "name": "桓台",
+          "cityId": 20805
+        },
+        {
+          "name": "临朐",
+          "cityId": 20806
+        },
+        {
+          "name": "临沭",
+          "cityId": 20809
+        },
+        {
+          "name": "阳谷",
+          "cityId": 20833
+        },
+        {
+          "name": "阳信",
+          "cityId": 20923
+        },
+        {
+          "name": "郯城",
+          "cityId": 20938
+        },
+        {
+          "name": "单",
+          "cityId": 20996
+        },
+        {
+          "name": "武城",
+          "cityId": 21049
+        },
+        {
+          "name": "巨野",
+          "cityId": 21138
+        },
+        {
+          "name": "汶上",
+          "cityId": 21168
+        },
+        {
+          "name": "兰陵",
+          "cityId": 21180
+        },
+        {
+          "name": "高青",
+          "cityId": 21181
+        },
+        {
+          "name": "临邑",
+          "cityId": 21331
+        },
+        {
+          "name": "冠",
+          "cityId": 21343
+        },
+        {
+          "name": "莘",
+          "cityId": 21351
+        },
+        {
+          "name": "费",
+          "cityId": 21385
+        },
+        {
+          "name": "鄄城",
+          "cityId": 21399
+        },
+        {
+          "name": "宁津",
+          "cityId": 21418
+        },
+        {
+          "name": "鱼台",
+          "cityId": 21510
+        },
+        {
+          "name": "商河",
+          "cityId": 21515
+        },
+        {
+          "name": "成武",
+          "cityId": 21680
+        },
+        {
+          "name": "嘉祥",
+          "cityId": 21783
+        },
+        {
+          "name": "惠民",
+          "cityId": 21993
+        },
+        {
+          "name": "利津",
+          "cityId": 21996
+        },
+        {
+          "name": "临清",
+          "cityId": 22004
+        }
+      ]
+    },
+    {
+      "name": "河南",
+      "fullName": "河南省",
+      "cities": [
+        {
+          "name": "郑州",
+          "cityId": 559
+        },
+        {
+          "name": "开封",
+          "cityId": 331
+        },
+        {
+          "name": "洛阳",
+          "cityId": 350
+        },
+        {
+          "name": "平顶山",
+          "cityId": 3222
+        },
+        {
+          "name": "安阳",
+          "cityId": 21877
+        },
+        {
+          "name": "鹤壁",
+          "cityId": 951
+        },
+        {
+          "name": "新乡",
+          "cityId": 21930
+        },
+        {
+          "name": "焦作",
+          "cityId": 1093
+        },
+        {
+          "name": "濮阳",
+          "cityId": 21082
+        },
+        {
+          "name": "许昌",
+          "cityId": 1094
+        },
+        {
+          "name": "漯河",
+          "cityId": 1088
+        },
+        {
+          "name": "三门峡",
+          "cityId": 436
+        },
+        {
+          "name": "南阳",
+          "cityId": 385
+        },
+        {
+          "name": "商丘",
+          "cityId": 441
+        },
+        {
+          "name": "信阳",
+          "cityId": 510
+        },
+        {
+          "name": "周口",
+          "cityId": 3221
+        },
+        {
+          "name": "驻马店",
+          "cityId": 551
+        },
+        {
+          "name": "登封",
+          "cityId": 222
+        },
+        {
+          "name": "兰考",
+          "cityId": 897
+        },
+        {
+          "name": "民权",
+          "cityId": 898
+        },
+        {
+          "name": "虞城",
+          "cityId": 899
+        },
+        {
+          "name": "汤阴",
+          "cityId": 950
+        },
+        {
+          "name": "夏邑",
+          "cityId": 952
+        },
+        {
+          "name": "偃师",
+          "cityId": 957
+        },
+        {
+          "name": "巩义",
+          "cityId": 958
+        },
+        {
+          "name": "荥阳",
+          "cityId": 969
+        },
+        {
+          "name": "灵宝",
+          "cityId": 1023
+        },
+        {
+          "name": "渑池",
+          "cityId": 1025
+        },
+        {
+          "name": "义马",
+          "cityId": 1029
+        },
+        {
+          "name": "邓州",
+          "cityId": 1058
+        },
+        {
+          "name": "汝州",
+          "cityId": 1060
+        },
+        {
+          "name": "台前",
+          "cityId": 1072
+        },
+        {
+          "name": "潢川",
+          "cityId": 1075
+        },
+        {
+          "name": "新",
+          "cityId": 1076
+        },
+        {
+          "name": "沈丘",
+          "cityId": 1320
+        },
+        {
+          "name": "济源",
+          "cityId": 1454
+        },
+        {
+          "name": "淮滨",
+          "cityId": 1685
+        },
+        {
+          "name": "长垣",
+          "cityId": 2042
+        },
+        {
+          "name": "封丘",
+          "cityId": 2044
+        },
+        {
+          "name": "延津",
+          "cityId": 2045
+        },
+        {
+          "name": "获嘉",
+          "cityId": 2047
+        },
+        {
+          "name": "修武",
+          "cityId": 2049
+        },
+        {
+          "name": "沁阳",
+          "cityId": 2063
+        },
+        {
+          "name": "孟津",
+          "cityId": 2071
+        },
+        {
+          "name": "伊川",
+          "cityId": 2109
+        },
+        {
+          "name": "汝阳",
+          "cityId": 2110
+        },
+        {
+          "name": "宝丰",
+          "cityId": 2118
+        },
+        {
+          "name": "鲁山",
+          "cityId": 2122
+        },
+        {
+          "name": "南召",
+          "cityId": 2128
+        },
+        {
+          "name": "新安",
+          "cityId": 2708
+        },
+        {
+          "name": "舞钢",
+          "cityId": 3995
+        },
+        {
+          "name": "永城",
+          "cityId": 4020
+        },
+        {
+          "name": "新密",
+          "cityId": 4136
+        },
+        {
+          "name": "林州",
+          "cityId": 7545
+        },
+        {
+          "name": "栾川",
+          "cityId": 7637
+        },
+        {
+          "name": "长葛",
+          "cityId": 7650
+        },
+        {
+          "name": "舞阳",
+          "cityId": 7703
+        },
+        {
+          "name": "光山",
+          "cityId": 7710
+        },
+        {
+          "name": "禹州",
+          "cityId": 7766
+        },
+        {
+          "name": "太康",
+          "cityId": 7770
+        },
+        {
+          "name": "洛宁",
+          "cityId": 10271
+        },
+        {
+          "name": "武陟",
+          "cityId": 19960
+        },
+        {
+          "name": "嵩",
+          "cityId": 20812
+        },
+        {
+          "name": "新野",
+          "cityId": 20831
+        },
+        {
+          "name": "睢",
+          "cityId": 20890
+        },
+        {
+          "name": "汝南",
+          "cityId": 20901
+        },
+        {
+          "name": "郏",
+          "cityId": 20952
+        },
+        {
+          "name": "范",
+          "cityId": 20957
+        },
+        {
+          "name": "扶沟",
+          "cityId": 20982
+        },
+        {
+          "name": "宁陵",
+          "cityId": 20987
+        },
+        {
+          "name": "鄢陵",
+          "cityId": 21000
+        },
+        {
+          "name": "新郑",
+          "cityId": 21009
+        },
+        {
+          "name": "泌阳",
+          "cityId": 21020
+        },
+        {
+          "name": "淇",
+          "cityId": 21072
+        },
+        {
+          "name": "固始",
+          "cityId": 21094
+        },
+        {
+          "name": "杞",
+          "cityId": 21110
+        },
+        {
+          "name": "平舆",
+          "cityId": 21126
+        },
+        {
+          "name": "新蔡",
+          "cityId": 21133
+        },
+        {
+          "name": "卫辉",
+          "cityId": 21143
+        },
+        {
+          "name": "西平",
+          "cityId": 21159
+        },
+        {
+          "name": "上蔡",
+          "cityId": 21164
+        },
+        {
+          "name": "项城",
+          "cityId": 21185
+        },
+        {
+          "name": "中牟",
+          "cityId": 21194
+        },
+        {
+          "name": "浚",
+          "cityId": 21207
+        },
+        {
+          "name": "内黄",
+          "cityId": 21226
+        },
+        {
+          "name": "镇平",
+          "cityId": 21236
+        },
+        {
+          "name": "原阳",
+          "cityId": 21240
+        },
+        {
+          "name": "南乐",
+          "cityId": 21282
+        },
+        {
+          "name": "西峡",
+          "cityId": 21283
+        },
+        {
+          "name": "鹿邑",
+          "cityId": 21297
+        },
+        {
+          "name": "清丰",
+          "cityId": 21320
+        },
+        {
+          "name": "正阳",
+          "cityId": 21388
+        },
+        {
+          "name": "河南",
+          "cityId": 21389
+        },
+        {
+          "name": "宜阳",
+          "cityId": 21427
+        },
+        {
+          "name": "博爱",
+          "cityId": 21469
+        },
+        {
+          "name": "郸城",
+          "cityId": 21491
+        },
+        {
+          "name": "通许",
+          "cityId": 21504
+        },
+        {
+          "name": "罗山",
+          "cityId": 21526
+        },
+        {
+          "name": "叶",
+          "cityId": 21545
+        },
+        {
+          "name": "临颍",
+          "cityId": 21548
+        },
+        {
+          "name": "卢氏",
+          "cityId": 21583
+        },
+        {
+          "name": "温",
+          "cityId": 21598
+        },
+        {
+          "name": "遂平",
+          "cityId": 21619
+        },
+        {
+          "name": "桐柏",
+          "cityId": 21651
+        },
+        {
+          "name": "商水",
+          "cityId": 21681
+        },
+        {
+          "name": "唐河",
+          "cityId": 21688
+        },
+        {
+          "name": "孟州",
+          "cityId": 21699
+        },
+        {
+          "name": "息",
+          "cityId": 21732
+        },
+        {
+          "name": "滑",
+          "cityId": 21795
+        },
+        {
+          "name": "内乡",
+          "cityId": 21812
+        },
+        {
+          "name": "商城",
+          "cityId": 21813
+        },
+        {
+          "name": "确山",
+          "cityId": 21926
+        },
+        {
+          "name": "淅川",
+          "cityId": 21933
+        },
+        {
+          "name": "方城",
+          "cityId": 21960
+        },
+        {
+          "name": "柘城",
+          "cityId": 21973
+        },
+        {
+          "name": "尉氏",
+          "cityId": 21991
+        },
+        {
+          "name": "西华",
+          "cityId": 22022
+        }
+      ]
+    },
+    {
+      "name": "湖北",
+      "fullName": "湖北省",
+      "cities": [
+        {
+          "name": "武汉",
+          "cityId": 477
+        },
+        {
+          "name": "黄石",
+          "cityId": 292
+        },
+        {
+          "name": "十堰",
+          "cityId": 452
+        },
+        {
+          "name": "宜昌",
+          "cityId": 515
+        },
+        {
+          "name": "襄阳",
+          "cityId": 496
+        },
+        {
+          "name": "鄂州",
+          "cityId": 992
+        },
+        {
+          "name": "荆门",
+          "cityId": 1121
+        },
+        {
+          "name": "孝感",
+          "cityId": 1490
+        },
+        {
+          "name": "荆州",
+          "cityId": 328
+        },
+        {
+          "name": "黄冈",
+          "cityId": 3885
+        },
+        {
+          "name": "咸宁",
+          "cityId": 937
+        },
+        {
+          "name": "随州",
+          "cityId": 1117
+        },
+        {
+          "name": "恩施",
+          "cityId": 20893
+        },
+        {
+          "name": "黄梅",
+          "cityId": 941
+        },
+        {
+          "name": "麻城",
+          "cityId": 1079
+        },
+        {
+          "name": "蕲春",
+          "cityId": 1081
+        },
+        {
+          "name": "当阳",
+          "cityId": 1122
+        },
+        {
+          "name": "武穴",
+          "cityId": 1219
+        },
+        {
+          "name": "赤壁",
+          "cityId": 1521
+        },
+        {
+          "name": "枣阳",
+          "cityId": 1555
+        },
+        {
+          "name": "安陆",
+          "cityId": 1556
+        },
+        {
+          "name": "枝江",
+          "cityId": 1557
+        },
+        {
+          "name": "松滋",
+          "cityId": 1558
+        },
+        {
+          "name": "浠水",
+          "cityId": 1697
+        },
+        {
+          "name": "仙桃",
+          "cityId": 1882
+        },
+        {
+          "name": "老河口",
+          "cityId": 2155
+        },
+        {
+          "name": "谷城",
+          "cityId": 2157
+        },
+        {
+          "name": "大冶",
+          "cityId": 3914
+        },
+        {
+          "name": "天门",
+          "cityId": 3920
+        },
+        {
+          "name": "应城",
+          "cityId": 3935
+        },
+        {
+          "name": "钟祥",
+          "cityId": 3938
+        },
+        {
+          "name": "宜都",
+          "cityId": 3972
+        },
+        {
+          "name": "潜江",
+          "cityId": 4154
+        },
+        {
+          "name": "洪湖",
+          "cityId": 7618
+        },
+        {
+          "name": "罗田",
+          "cityId": 7667
+        },
+        {
+          "name": "丹江口",
+          "cityId": 7685
+        },
+        {
+          "name": "利川",
+          "cityId": 7779
+        },
+        {
+          "name": "公安",
+          "cityId": 20876
+        },
+        {
+          "name": "郧西",
+          "cityId": 20880
+        },
+        {
+          "name": "建始",
+          "cityId": 20922
+        },
+        {
+          "name": "江陵",
+          "cityId": 20937
+        },
+        {
+          "name": "汉川",
+          "cityId": 21061
+        },
+        {
+          "name": "竹山",
+          "cityId": 21155
+        },
+        {
+          "name": "大悟",
+          "cityId": 21215
+        },
+        {
+          "name": "宜城",
+          "cityId": 21245
+        },
+        {
+          "name": "沙洋",
+          "cityId": 21261
+        },
+        {
+          "name": "房",
+          "cityId": 21349
+        },
+        {
+          "name": "红安",
+          "cityId": 21369
+        },
+        {
+          "name": "秭归",
+          "cityId": 21431
+        },
+        {
+          "name": "石首",
+          "cityId": 21442
+        },
+        {
+          "name": "保康",
+          "cityId": 21445
+        },
+        {
+          "name": "孝昌",
+          "cityId": 21505
+        },
+        {
+          "name": "崇阳",
+          "cityId": 21512
+        },
+        {
+          "name": "嘉鱼",
+          "cityId": 21532
+        },
+        {
+          "name": "京山",
+          "cityId": 21581
+        },
+        {
+          "name": "来凤",
+          "cityId": 21621
+        },
+        {
+          "name": "竹溪",
+          "cityId": 21649
+        },
+        {
+          "name": "鹤峰",
+          "cityId": 21663
+        },
+        {
+          "name": "咸丰",
+          "cityId": 21684
+        },
+        {
+          "name": "团风",
+          "cityId": 21693
+        },
+        {
+          "name": "南漳",
+          "cityId": 21701
+        },
+        {
+          "name": "通城",
+          "cityId": 21768
+        },
+        {
+          "name": "云梦",
+          "cityId": 21777
+        },
+        {
+          "name": "远安",
+          "cityId": 21810
+        },
+        {
+          "name": "阳新",
+          "cityId": 21815
+        },
+        {
+          "name": "广水",
+          "cityId": 21818
+        },
+        {
+          "name": "监利",
+          "cityId": 21843
+        },
+        {
+          "name": "巴东",
+          "cityId": 21880
+        },
+        {
+          "name": "宣恩",
+          "cityId": 21940
+        },
+        {
+          "name": "通山",
+          "cityId": 21966
+        },
+        {
+          "name": "英山",
+          "cityId": 21992
+        },
+        {
+          "name": "随",
+          "cityId": 62229
+        }
+      ]
+    },
+    {
+      "name": "湖南",
+      "fullName": "湖南省",
+      "cities": [
+        {
+          "name": "长沙",
+          "cityId": 21421
+        },
+        {
+          "name": "株洲",
+          "cityId": 601
+        },
+        {
+          "name": "湘潭",
+          "cityId": 21638
+        },
+        {
+          "name": "衡阳",
+          "cityId": 20898
+        },
+        {
+          "name": "邵阳",
+          "cityId": 21664
+        },
+        {
+          "name": "岳阳",
+          "cityId": 20822
+        },
+        {
+          "name": "常德",
+          "cityId": 201
+        },
+        {
+          "name": "张家界",
+          "cityId": 27
+        },
+        {
+          "name": "益阳",
+          "cityId": 1125
+        },
+        {
+          "name": "郴州",
+          "cityId": 612
+        },
+        {
+          "name": "永州",
+          "cityId": 970
+        },
+        {
+          "name": "怀化",
+          "cityId": 282
+        },
+        {
+          "name": "娄底",
+          "cityId": 918
+        },
+        {
+          "name": "湘西",
+          "cityId": 3910
+        },
+        {
+          "name": "汉寿",
+          "cityId": 433
+        },
+        {
+          "name": "韶山",
+          "cityId": 446
+        },
+        {
+          "name": "衡山",
+          "cityId": 677
+        },
+        {
+          "name": "凤凰",
+          "cityId": 866
+        },
+        {
+          "name": "湘乡",
+          "cityId": 917
+        },
+        {
+          "name": "冷水江",
+          "cityId": 920
+        },
+        {
+          "name": "新化",
+          "cityId": 921
+        },
+        {
+          "name": "溆浦",
+          "cityId": 925
+        },
+        {
+          "name": "辰溪",
+          "cityId": 926
+        },
+        {
+          "name": "耒阳",
+          "cityId": 940
+        },
+        {
+          "name": "醴陵",
+          "cityId": 981
+        },
+        {
+          "name": "祁东",
+          "cityId": 989
+        },
+        {
+          "name": "宁乡",
+          "cityId": 1011
+        },
+        {
+          "name": "吉首",
+          "cityId": 1110
+        },
+        {
+          "name": "石门",
+          "cityId": 1123
+        },
+        {
+          "name": "临澧",
+          "cityId": 1124
+        },
+        {
+          "name": "茶陵",
+          "cityId": 1321
+        },
+        {
+          "name": "澧",
+          "cityId": 1323
+        },
+        {
+          "name": "慈利",
+          "cityId": 1559
+        },
+        {
+          "name": "安化",
+          "cityId": 2242
+        },
+        {
+          "name": "涟源",
+          "cityId": 2248
+        },
+        {
+          "name": "邵东",
+          "cityId": 2339
+        },
+        {
+          "name": "中方",
+          "cityId": 2348
+        },
+        {
+          "name": "会同",
+          "cityId": 2352
+        },
+        {
+          "name": "资兴",
+          "cityId": 3977
+        },
+        {
+          "name": "浏阳",
+          "cityId": 4185
+        },
+        {
+          "name": "汨罗",
+          "cityId": 7560
+        },
+        {
+          "name": "武冈",
+          "cityId": 7632
+        },
+        {
+          "name": "洪江",
+          "cityId": 7803
+        },
+        {
+          "name": "汝城",
+          "cityId": 20860
+        },
+        {
+          "name": "衡南",
+          "cityId": 20863
+        },
+        {
+          "name": "宁远",
+          "cityId": 20936
+        },
+        {
+          "name": "双牌",
+          "cityId": 20948
+        },
+        {
+          "name": "桂东",
+          "cityId": 20951
+        },
+        {
+          "name": "花垣",
+          "cityId": 20958
+        },
+        {
+          "name": "隆回",
+          "cityId": 21006
+        },
+        {
+          "name": "炎陵",
+          "cityId": 21010
+        },
+        {
+          "name": "双峰",
+          "cityId": 21048
+        },
+        {
+          "name": "南",
+          "cityId": 21086
+        },
+        {
+          "name": "新邵",
+          "cityId": 21204
+        },
+        {
+          "name": "衡东",
+          "cityId": 21217
+        },
+        {
+          "name": "临湘",
+          "cityId": 21219
+        },
+        {
+          "name": "攸",
+          "cityId": 21274
+        },
+        {
+          "name": "常宁",
+          "cityId": 21291
+        },
+        {
+          "name": "嘉禾",
+          "cityId": 21327
+        },
+        {
+          "name": "祁阳",
+          "cityId": 21382
+        },
+        {
+          "name": "沅江",
+          "cityId": 21383
+        },
+        {
+          "name": "保靖",
+          "cityId": 21390
+        },
+        {
+          "name": "沅陵",
+          "cityId": 21400
+        },
+        {
+          "name": "永兴",
+          "cityId": 21429
+        },
+        {
+          "name": "宜章",
+          "cityId": 21433
+        },
+        {
+          "name": "临武",
+          "cityId": 21450
+        },
+        {
+          "name": "桃源",
+          "cityId": 21451
+        },
+        {
+          "name": "泸溪",
+          "cityId": 21459
+        },
+        {
+          "name": "安仁",
+          "cityId": 21462
+        },
+        {
+          "name": "永顺",
+          "cityId": 21508
+        },
+        {
+          "name": "蓝山",
+          "cityId": 21561
+        },
+        {
+          "name": "湘阴",
+          "cityId": 21633
+        },
+        {
+          "name": "新宁",
+          "cityId": 21656
+        },
+        {
+          "name": "桂阳",
+          "cityId": 21675
+        },
+        {
+          "name": "桃江",
+          "cityId": 21715
+        },
+        {
+          "name": "洞口",
+          "cityId": 21734
+        },
+        {
+          "name": "安乡",
+          "cityId": 21787
+        },
+        {
+          "name": "江永",
+          "cityId": 21806
+        },
+        {
+          "name": "新田",
+          "cityId": 21817
+        },
+        {
+          "name": "古丈",
+          "cityId": 21825
+        },
+        {
+          "name": "桑植",
+          "cityId": 21869
+        },
+        {
+          "name": "平江",
+          "cityId": 21903
+        },
+        {
+          "name": "绥宁",
+          "cityId": 21990
+        },
+        {
+          "name": "道",
+          "cityId": 22000
+        }
+      ]
+    },
+    {
+      "name": "广东",
+      "fullName": "广东省",
+      "cities": [
+        {
+          "name": "广州",
+          "cityId": 32
+        },
+        {
+          "name": "韶关",
+          "cityId": 422
+        },
+        {
+          "name": "深圳",
+          "cityId": 30
+        },
+        {
+          "name": "珠海",
+          "cityId": 31
+        },
+        {
+          "name": "汕头",
+          "cityId": 447
+        },
+        {
+          "name": "佛山",
+          "cityId": 251
+        },
+        {
+          "name": "江门",
+          "cityId": 316
+        },
+        {
+          "name": "湛江",
+          "cityId": 547
+        },
+        {
+          "name": "茂名",
+          "cityId": 1105
+        },
+        {
+          "name": "肇庆",
+          "cityId": 552
+        },
+        {
+          "name": "惠州",
+          "cityId": 299
+        },
+        {
+          "name": "梅州",
+          "cityId": 3053
+        },
+        {
+          "name": "汕尾",
+          "cityId": 1436
+        },
+        {
+          "name": "河源",
+          "cityId": 693
+        },
+        {
+          "name": "阳江",
+          "cityId": 692
+        },
+        {
+          "name": "清远",
+          "cityId": 1422
+        },
+        {
+          "name": "东莞",
+          "cityId": 223
+        },
+        {
+          "name": "中山",
+          "cityId": 553
+        },
+        {
+          "name": "潮州",
+          "cityId": 215
+        },
+        {
+          "name": "揭阳",
+          "cityId": 956
+        },
+        {
+          "name": "云浮",
+          "cityId": 3933
+        },
+        {
+          "name": "罗定",
+          "cityId": 339
+        },
+        {
+          "name": "普宁",
+          "cityId": 389
+        },
+        {
+          "name": "高州",
+          "cityId": 686
+        },
+        {
+          "name": "台山",
+          "cityId": 729
+        },
+        {
+          "name": "英德",
+          "cityId": 884
+        },
+        {
+          "name": "龙川",
+          "cityId": 928
+        },
+        {
+          "name": "乐昌",
+          "cityId": 938
+        },
+        {
+          "name": "丰顺",
+          "cityId": 955
+        },
+        {
+          "name": "阳春",
+          "cityId": 1103
+        },
+        {
+          "name": "恩平",
+          "cityId": 1428
+        },
+        {
+          "name": "遂溪",
+          "cityId": 2267
+        },
+        {
+          "name": "连州",
+          "cityId": 3931
+        },
+        {
+          "name": "阳山",
+          "cityId": 3932
+        },
+        {
+          "name": "陆丰",
+          "cityId": 4145
+        },
+        {
+          "name": "吴川",
+          "cityId": 7606
+        },
+        {
+          "name": "四会",
+          "cityId": 7624
+        },
+        {
+          "name": "怀集",
+          "cityId": 20828
+        },
+        {
+          "name": "蕉岭",
+          "cityId": 20895
+        },
+        {
+          "name": "陆河",
+          "cityId": 20928
+        },
+        {
+          "name": "仁化",
+          "cityId": 20939
+        },
+        {
+          "name": "信宜",
+          "cityId": 20956
+        },
+        {
+          "name": "平远",
+          "cityId": 21058
+        },
+        {
+          "name": "龙门",
+          "cityId": 21075
+        },
+        {
+          "name": "徐闻",
+          "cityId": 21100
+        },
+        {
+          "name": "金平",
+          "cityId": 21142
+        },
+        {
+          "name": "阳西",
+          "cityId": 21162
+        },
+        {
+          "name": "新丰",
+          "cityId": 21205
+        },
+        {
+          "name": "始兴",
+          "cityId": 21216
+        },
+        {
+          "name": "海丰",
+          "cityId": 21255
+        },
+        {
+          "name": "江城",
+          "cityId": 21266
+        },
+        {
+          "name": "翁源",
+          "cityId": 21347
+        },
+        {
+          "name": "佛冈",
+          "cityId": 21375
+        },
+        {
+          "name": "廉江",
+          "cityId": 21547
+        },
+        {
+          "name": "连平",
+          "cityId": 21550
+        },
+        {
+          "name": "广宁",
+          "cityId": 21585
+        },
+        {
+          "name": "封开",
+          "cityId": 21595
+        },
+        {
+          "name": "郁南",
+          "cityId": 21634
+        },
+        {
+          "name": "大埔",
+          "cityId": 21645
+        },
+        {
+          "name": "南雄",
+          "cityId": 21670
+        },
+        {
+          "name": "饶平",
+          "cityId": 21696
+        },
+        {
+          "name": "紫金",
+          "cityId": 21716
+        },
+        {
+          "name": "博罗",
+          "cityId": 21728
+        },
+        {
+          "name": "惠来",
+          "cityId": 21816
+        },
+        {
+          "name": "德庆",
+          "cityId": 21918
+        },
+        {
+          "name": "南澳",
+          "cityId": 21939
+        },
+        {
+          "name": "雷州",
+          "cityId": 21970
+        },
+        {
+          "name": "惠东",
+          "cityId": 21976
+        },
+        {
+          "name": "东源",
+          "cityId": 21989
+        },
+        {
+          "name": "揭西",
+          "cityId": 22003
+        },
+        {
+          "name": "化州",
+          "cityId": 22017
+        }
+      ]
+    },
+    {
+      "name": "广西",
+      "fullName": "广西壮族自治区",
+      "cities": [
+        {
+          "name": "南宁",
+          "cityId": 380
+        },
+        {
+          "name": "柳州",
+          "cityId": 354
+        },
+        {
+          "name": "桂林",
+          "cityId": 33
+        },
+        {
+          "name": "梧州",
+          "cityId": 492
+        },
+        {
+          "name": "北海",
+          "cityId": 189
+        },
+        {
+          "name": "防城港",
+          "cityId": 1677
+        },
+        {
+          "name": "钦州",
+          "cityId": 1899
+        },
+        {
+          "name": "贵港",
+          "cityId": 1518
+        },
+        {
+          "name": "玉林",
+          "cityId": 1113
+        },
+        {
+          "name": "百色",
+          "cityId": 1140
+        },
+        {
+          "name": "贺州",
+          "cityId": 4146
+        },
+        {
+          "name": "河池",
+          "cityId": 3969
+        },
+        {
+          "name": "来宾",
+          "cityId": 1892
+        },
+        {
+          "name": "崇左",
+          "cityId": 1896
+        },
+        {
+          "name": "凭祥",
+          "cityId": 396
+        },
+        {
+          "name": "阳朔",
+          "cityId": 871
+        },
+        {
+          "name": "全州",
+          "cityId": 971
+        },
+        {
+          "name": "平果",
+          "cityId": 1141
+        },
+        {
+          "name": "陆川",
+          "cityId": 1494
+        },
+        {
+          "name": "永福",
+          "cityId": 1890
+        },
+        {
+          "name": "鹿寨",
+          "cityId": 1891
+        },
+        {
+          "name": "南丹",
+          "cityId": 1893
+        },
+        {
+          "name": "扶绥",
+          "cityId": 1895
+        },
+        {
+          "name": "宁明",
+          "cityId": 1897
+        },
+        {
+          "name": "隆安",
+          "cityId": 1900
+        },
+        {
+          "name": "田东",
+          "cityId": 1901
+        },
+        {
+          "name": "田林",
+          "cityId": 1903
+        },
+        {
+          "name": "灵川",
+          "cityId": 2376
+        },
+        {
+          "name": "合山",
+          "cityId": 3941
+        },
+        {
+          "name": "桂平",
+          "cityId": 3968
+        },
+        {
+          "name": "大新",
+          "cityId": 7531
+        },
+        {
+          "name": "平南",
+          "cityId": 7538
+        },
+        {
+          "name": "资源",
+          "cityId": 7541
+        },
+        {
+          "name": "荔浦",
+          "cityId": 7607
+        },
+        {
+          "name": "凤山",
+          "cityId": 7652
+        },
+        {
+          "name": "象州",
+          "cityId": 20855
+        },
+        {
+          "name": "灌阳",
+          "cityId": 20894
+        },
+        {
+          "name": "苍梧",
+          "cityId": 20934
+        },
+        {
+          "name": "灵山",
+          "cityId": 20953
+        },
+        {
+          "name": "天等",
+          "cityId": 20992
+        },
+        {
+          "name": "德保",
+          "cityId": 21037
+        },
+        {
+          "name": "龙州",
+          "cityId": 21039
+        },
+        {
+          "name": "宾阳",
+          "cityId": 21071
+        },
+        {
+          "name": "上林",
+          "cityId": 21073
+        },
+        {
+          "name": "藤",
+          "cityId": 21095
+        },
+        {
+          "name": "昭平",
+          "cityId": 21172
+        },
+        {
+          "name": "平乐",
+          "cityId": 21294
+        },
+        {
+          "name": "岑溪",
+          "cityId": 21296
+        },
+        {
+          "name": "上思",
+          "cityId": 21356
+        },
+        {
+          "name": "靖西",
+          "cityId": 21417
+        },
+        {
+          "name": "凌云",
+          "cityId": 21471
+        },
+        {
+          "name": "柳城",
+          "cityId": 21479
+        },
+        {
+          "name": "那坡",
+          "cityId": 21519
+        },
+        {
+          "name": "东兰",
+          "cityId": 21566
+        },
+        {
+          "name": "蒙山",
+          "cityId": 21591
+        },
+        {
+          "name": "博白",
+          "cityId": 21659
+        },
+        {
+          "name": "马山",
+          "cityId": 21676
+        },
+        {
+          "name": "天峨",
+          "cityId": 21686
+        },
+        {
+          "name": "北流",
+          "cityId": 21691
+        },
+        {
+          "name": "融安",
+          "cityId": 21727
+        },
+        {
+          "name": "西林",
+          "cityId": 21789
+        },
+        {
+          "name": "容",
+          "cityId": 21797
+        },
+        {
+          "name": "兴业",
+          "cityId": 21823
+        },
+        {
+          "name": "乐业",
+          "cityId": 21836
+        },
+        {
+          "name": "合浦",
+          "cityId": 21885
+        },
+        {
+          "name": "忻城",
+          "cityId": 21922
+        },
+        {
+          "name": "武宣",
+          "cityId": 21982
+        },
+        {
+          "name": "浦北",
+          "cityId": 22009
+        }
+      ]
+    },
+    {
+      "name": "海南",
+      "fullName": "海南省",
+      "cities": [
+        {
+          "name": "海口",
+          "cityId": 42
+        },
+        {
+          "name": "三亚",
+          "cityId": 43
+        },
+        {
+          "name": "三沙",
+          "cityId": 78689
+        },
+        {
+          "name": "儋州",
+          "cityId": 57
+        },
+        {
+          "name": "文昌",
+          "cityId": 44
+        },
+        {
+          "name": "万宁",
+          "cityId": 45
+        },
+        {
+          "name": "五指山",
+          "cityId": 46
+        },
+        {
+          "name": "屯昌",
+          "cityId": 47
+        },
+        {
+          "name": "东方",
+          "cityId": 48
+        },
+        {
+          "name": "定安",
+          "cityId": 50
+        },
+        {
+          "name": "琼海",
+          "cityId": 52
+        },
+        {
+          "name": "海南",
+          "cityId": 7794
+        },
+        {
+          "name": "澄迈",
+          "cityId": 20836
+        },
+        {
+          "name": "临高",
+          "cityId": 20868
+        }
+      ]
+    },
+    {
+      "name": "重庆",
+      "fullName": "重庆市",
+      "cities": [
+        {
+          "name": "重庆",
+          "cityId": 4
+        }
+      ]
+    },
+    {
+      "name": "四川",
+      "fullName": "四川省",
+      "cities": [
+        {
+          "name": "成都",
+          "cityId": 28
+        },
+        {
+          "name": "自贡",
+          "cityId": 544
+        },
+        {
+          "name": "攀枝花",
+          "cityId": 1097
+        },
+        {
+          "name": "泸州",
+          "cityId": 355
+        },
+        {
+          "name": "德阳",
+          "cityId": 237
+        },
+        {
+          "name": "绵阳",
+          "cityId": 370
+        },
+        {
+          "name": "广元",
+          "cityId": 267
+        },
+        {
+          "name": "遂宁",
+          "cityId": 1371
+        },
+        {
+          "name": "内江",
+          "cityId": 1597
+        },
+        {
+          "name": "乐山",
+          "cityId": 345
+        },
+        {
+          "name": "南充",
+          "cityId": 377
+        },
+        {
+          "name": "眉山",
+          "cityId": 1148
+        },
+        {
+          "name": "宜宾",
+          "cityId": 514
+        },
+        {
+          "name": "广安",
+          "cityId": 1100
+        },
+        {
+          "name": "达州",
+          "cityId": 1233
+        },
+        {
+          "name": "雅安",
+          "cityId": 3277
+        },
+        {
+          "name": "巴中",
+          "cityId": 3966
+        },
+        {
+          "name": "资阳",
+          "cityId": 1560
+        },
+        {
+          "name": "阿坝",
+          "cityId": 21958
+        },
+        {
+          "name": "甘孜",
+          "cityId": 21672
+        },
+        {
+          "name": "凉山",
+          "cityId": 7537
+        },
+        {
+          "name": "九寨沟",
+          "cityId": 91
+        },
+        {
+          "name": "都江堰",
+          "cityId": 94
+        },
+        {
+          "name": "峨眉山",
+          "cityId": 95
+        },
+        {
+          "name": "西昌",
+          "cityId": 494
+        },
+        {
+          "name": "广汉",
+          "cityId": 750
+        },
+        {
+          "name": "江油",
+          "cityId": 1054
+        },
+        {
+          "name": "万源",
+          "cityId": 1099
+        },
+        {
+          "name": "稻城",
+          "cityId": 1222
+        },
+        {
+          "name": "营山",
+          "cityId": 1336
+        },
+        {
+          "name": "松潘",
+          "cityId": 1372
+        },
+        {
+          "name": "资中",
+          "cityId": 1491
+        },
+        {
+          "name": "米易",
+          "cityId": 1515
+        },
+        {
+          "name": "德昌",
+          "cityId": 1516
+        },
+        {
+          "name": "汉源",
+          "cityId": 1517
+        },
+        {
+          "name": "隆昌",
+          "cityId": 1593
+        },
+        {
+          "name": "宣汉",
+          "cityId": 2204
+        },
+        {
+          "name": "渠",
+          "cityId": 2219
+        },
+        {
+          "name": "开江",
+          "cityId": 2249
+        },
+        {
+          "name": "蓬安",
+          "cityId": 2550
+        },
+        {
+          "name": "蓬溪",
+          "cityId": 2551
+        },
+        {
+          "name": "大英",
+          "cityId": 2552
+        },
+        {
+          "name": "金堂",
+          "cityId": 2553
+        },
+        {
+          "name": "梓潼",
+          "cityId": 2555
+        },
+        {
+          "name": "绵竹",
+          "cityId": 2625
+        },
+        {
+          "name": "三台",
+          "cityId": 2735
+        },
+        {
+          "name": "阆中",
+          "cityId": 3275
+        },
+        {
+          "name": "康定",
+          "cityId": 4130
+        },
+        {
+          "name": "马尔康",
+          "cityId": 7540
+        },
+        {
+          "name": "泸定",
+          "cityId": 7549
+        },
+        {
+          "name": "彭州",
+          "cityId": 7550
+        },
+        {
+          "name": "邛崃",
+          "cityId": 7553
+        },
+        {
+          "name": "射洪",
+          "cityId": 7575
+        },
+        {
+          "name": "天全",
+          "cityId": 7599
+        },
+        {
+          "name": "崇州",
+          "cityId": 7678
+        },
+        {
+          "name": "大邑",
+          "cityId": 7716
+        },
+        {
+          "name": "简阳",
+          "cityId": 7744
+        },
+        {
+          "name": "理",
+          "cityId": 7751
+        },
+        {
+          "name": "若尔盖",
+          "cityId": 7834
+        },
+        {
+          "name": "红原",
+          "cityId": 7835
+        },
+        {
+          "name": "布拖",
+          "cityId": 10252
+        },
+        {
+          "name": "丹巴",
+          "cityId": 10272
+        },
+        {
+          "name": "洪雅",
+          "cityId": 10296
+        },
+        {
+          "name": "茂",
+          "cityId": 10298
+        },
+        {
+          "name": "兴文",
+          "cityId": 20856
+        },
+        {
+          "name": "盐边",
+          "cityId": 20903
+        },
+        {
+          "name": "壤塘",
+          "cityId": 20913
+        },
+        {
+          "name": "得荣",
+          "cityId": 20920
+        },
+        {
+          "name": "青神",
+          "cityId": 20940
+        },
+        {
+          "name": "昭觉",
+          "cityId": 20966
+        },
+        {
+          "name": "长宁",
+          "cityId": 20967
+        },
+        {
+          "name": "理塘",
+          "cityId": 20972
+        },
+        {
+          "name": "乐至",
+          "cityId": 20974
+        },
+        {
+          "name": "江安",
+          "cityId": 20977
+        },
+        {
+          "name": "炉霍",
+          "cityId": 20986
+        },
+        {
+          "name": "井研",
+          "cityId": 20999
+        },
+        {
+          "name": "邻水",
+          "cityId": 21036
+        },
+        {
+          "name": "西充",
+          "cityId": 21040
+        },
+        {
+          "name": "雷波",
+          "cityId": 21057
+        },
+        {
+          "name": "威远",
+          "cityId": 21077
+        },
+        {
+          "name": "荣",
+          "cityId": 21092
+        },
+        {
+          "name": "雅江",
+          "cityId": 21096
+        },
+        {
+          "name": "旺苍",
+          "cityId": 21106
+        },
+        {
+          "name": "通江",
+          "cityId": 21112
+        },
+        {
+          "name": "色达",
+          "cityId": 21116
+        },
+        {
+          "name": "芦山",
+          "cityId": 21145
+        },
+        {
+          "name": "盐源",
+          "cityId": 21182
+        },
+        {
+          "name": "丹棱",
+          "cityId": 21191
+        },
+        {
+          "name": "宝兴",
+          "cityId": 21202
+        },
+        {
+          "name": "合江",
+          "cityId": 21213
+        },
+        {
+          "name": "武胜",
+          "cityId": 21232
+        },
+        {
+          "name": "石渠",
+          "cityId": 21247
+        },
+        {
+          "name": "盐亭",
+          "cityId": 21248
+        },
+        {
+          "name": "筠连",
+          "cityId": 21250
+        },
+        {
+          "name": "会理",
+          "cityId": 21272
+        },
+        {
+          "name": "喜德",
+          "cityId": 21292
+        },
+        {
+          "name": "犍为",
+          "cityId": 21293
+        },
+        {
+          "name": "南部",
+          "cityId": 21301
+        },
+        {
+          "name": "高",
+          "cityId": 21306
+        },
+        {
+          "name": "普格",
+          "cityId": 21329
+        },
+        {
+          "name": "西",
+          "cityId": 21344
+        },
+        {
+          "name": "宁南",
+          "cityId": 21346
+        },
+        {
+          "name": "新龙",
+          "cityId": 21348
+        },
+        {
+          "name": "道孚",
+          "cityId": 21366
+        },
+        {
+          "name": "荥经",
+          "cityId": 21372
+        },
+        {
+          "name": "富顺",
+          "cityId": 21386
+        },
+        {
+          "name": "越西",
+          "cityId": 21453
+        },
+        {
+          "name": "夹江",
+          "cityId": 21458
+        },
+        {
+          "name": "金阳",
+          "cityId": 21476
+        },
+        {
+          "name": "屏山",
+          "cityId": 21492
+        },
+        {
+          "name": "珙",
+          "cityId": 21544
+        },
+        {
+          "name": "仪陇",
+          "cityId": 21552
+        },
+        {
+          "name": "青川",
+          "cityId": 21555
+        },
+        {
+          "name": "巴塘",
+          "cityId": 21557
+        },
+        {
+          "name": "什邡",
+          "cityId": 21564
+        },
+        {
+          "name": "华蓥",
+          "cityId": 21588
+        },
+        {
+          "name": "苍溪",
+          "cityId": 21605
+        },
+        {
+          "name": "泸",
+          "cityId": 21607
+        },
+        {
+          "name": "小金",
+          "cityId": 21609
+        },
+        {
+          "name": "安岳",
+          "cityId": 21636
+        },
+        {
+          "name": "古蔺",
+          "cityId": 21655
+        },
+        {
+          "name": "蒲江",
+          "cityId": 21687
+        },
+        {
+          "name": "平昌",
+          "cityId": 21689
+        },
+        {
+          "name": "中江",
+          "cityId": 21704
+        },
+        {
+          "name": "叙永",
+          "cityId": 21719
+        },
+        {
+          "name": "冕宁",
+          "cityId": 21742
+        },
+        {
+          "name": "岳池",
+          "cityId": 21755
+        },
+        {
+          "name": "白玉",
+          "cityId": 21805
+        },
+        {
+          "name": "剑阁",
+          "cityId": 21826
+        },
+        {
+          "name": "沐川",
+          "cityId": 21856
+        },
+        {
+          "name": "石棉",
+          "cityId": 21865
+        },
+        {
+          "name": "美姑",
+          "cityId": 21875
+        },
+        {
+          "name": "汶川",
+          "cityId": 21883
+        },
+        {
+          "name": "会东",
+          "cityId": 21895
+        },
+        {
+          "name": "平武",
+          "cityId": 21909
+        },
+        {
+          "name": "罗江",
+          "cityId": 21910
+        },
+        {
+          "name": "黑水",
+          "cityId": 21928
+        },
+        {
+          "name": "甘洛",
+          "cityId": 21931
+        },
+        {
+          "name": "大竹",
+          "cityId": 21952
+        },
+        {
+          "name": "乡城",
+          "cityId": 21972
+        },
+        {
+          "name": "南江",
+          "cityId": 21980
+        },
+        {
+          "name": "德格",
+          "cityId": 21999
+        },
+        {
+          "name": "仁寿",
+          "cityId": 22001
+        },
+        {
+          "name": "九龙",
+          "cityId": 78690
+        }
+      ]
+    },
+    {
+      "name": "贵州",
+      "fullName": "贵州省",
+      "cities": [
+        {
+          "name": "贵阳",
+          "cityId": 38
+        },
+        {
+          "name": "六盘水",
+          "cityId": 605
+        },
+        {
+          "name": "遵义",
+          "cityId": 558
+        },
+        {
+          "name": "安顺",
+          "cityId": 179
+        },
+        {
+          "name": "毕节",
+          "cityId": 22031
+        },
+        {
+          "name": "铜仁",
+          "cityId": 22033
+        },
+        {
+          "name": "黔西南",
+          "cityId": 21613
+        },
+        {
+          "name": "黔东南",
+          "cityId": 21778
+        },
+        {
+          "name": "黔南",
+          "cityId": 21179
+        },
+        {
+          "name": "施秉",
+          "cityId": 312
+        },
+        {
+          "name": "凯里",
+          "cityId": 333
+        },
+        {
+          "name": "都匀",
+          "cityId": 975
+        },
+        {
+          "name": "贵定",
+          "cityId": 976
+        },
+        {
+          "name": "桐梓",
+          "cityId": 983
+        },
+        {
+          "name": "镇远",
+          "cityId": 986
+        },
+        {
+          "name": "独山",
+          "cityId": 1114
+        },
+        {
+          "name": "兴义",
+          "cityId": 1139
+        },
+        {
+          "name": "绥阳",
+          "cityId": 1603
+        },
+        {
+          "name": "荔波",
+          "cityId": 1708
+        },
+        {
+          "name": "龙里",
+          "cityId": 1888
+        },
+        {
+          "name": "修文",
+          "cityId": 1953
+        },
+        {
+          "name": "册亨",
+          "cityId": 2462
+        },
+        {
+          "name": "安龙",
+          "cityId": 2465
+        },
+        {
+          "name": "麻江",
+          "cityId": 2485
+        },
+        {
+          "name": "福泉",
+          "cityId": 2487
+        },
+        {
+          "name": "黎平",
+          "cityId": 3852
+        },
+        {
+          "name": "赤水",
+          "cityId": 7544
+        },
+        {
+          "name": "仁怀",
+          "cityId": 7619
+        },
+        {
+          "name": "清镇",
+          "cityId": 7642
+        },
+        {
+          "name": "瓮安",
+          "cityId": 7711
+        },
+        {
+          "name": "石阡",
+          "cityId": 7723
+        },
+        {
+          "name": "长顺",
+          "cityId": 20793
+        },
+        {
+          "name": "惠水",
+          "cityId": 20846
+        },
+        {
+          "name": "盘州",
+          "cityId": 20854
+        },
+        {
+          "name": "开阳",
+          "cityId": 20877
+        },
+        {
+          "name": "丹寨",
+          "cityId": 20941
+        },
+        {
+          "name": "普定",
+          "cityId": 20973
+        },
+        {
+          "name": "从江",
+          "cityId": 20995
+        },
+        {
+          "name": "榕江",
+          "cityId": 21080
+        },
+        {
+          "name": "三穗",
+          "cityId": 21087
+        },
+        {
+          "name": "息烽",
+          "cityId": 21093
+        },
+        {
+          "name": "凤冈",
+          "cityId": 21105
+        },
+        {
+          "name": "正安",
+          "cityId": 21173
+        },
+        {
+          "name": "思南",
+          "cityId": 21193
+        },
+        {
+          "name": "黔西",
+          "cityId": 21199
+        },
+        {
+          "name": "习水",
+          "cityId": 21203
+        },
+        {
+          "name": "剑河",
+          "cityId": 21231
+        },
+        {
+          "name": "湄潭",
+          "cityId": 21251
+        },
+        {
+          "name": "雷山",
+          "cityId": 21286
+        },
+        {
+          "name": "兴仁",
+          "cityId": 21287
+        },
+        {
+          "name": "德江",
+          "cityId": 21303
+        },
+        {
+          "name": "江口",
+          "cityId": 21408
+        },
+        {
+          "name": "织金",
+          "cityId": 21436
+        },
+        {
+          "name": "纳雍",
+          "cityId": 21481
+        },
+        {
+          "name": "晴隆",
+          "cityId": 21496
+        },
+        {
+          "name": "望谟",
+          "cityId": 21539
+        },
+        {
+          "name": "赫章",
+          "cityId": 21575
+        },
+        {
+          "name": "金沙",
+          "cityId": 21629
+        },
+        {
+          "name": "岑巩",
+          "cityId": 21679
+        },
+        {
+          "name": "锦屏",
+          "cityId": 21702
+        },
+        {
+          "name": "大方",
+          "cityId": 21759
+        },
+        {
+          "name": "罗甸",
+          "cityId": 21832
+        },
+        {
+          "name": "天柱",
+          "cityId": 21849
+        },
+        {
+          "name": "黄平",
+          "cityId": 21894
+        },
+        {
+          "name": "贞丰",
+          "cityId": 21913
+        },
+        {
+          "name": "余庆",
+          "cityId": 21915
+        },
+        {
+          "name": "普安",
+          "cityId": 21942
+        },
+        {
+          "name": "平塘",
+          "cityId": 21962
+        }
+      ]
+    },
+    {
+      "name": "云南",
+      "fullName": "云南省",
+      "cities": [
+        {
+          "name": "昆明",
+          "cityId": 34
+        },
+        {
+          "name": "曲靖",
+          "cityId": 985
+        },
+        {
+          "name": "玉溪",
+          "cityId": 186
+        },
+        {
+          "name": "保山",
+          "cityId": 197
+        },
+        {
+          "name": "昭通",
+          "cityId": 555
+        },
+        {
+          "name": "丽江",
+          "cityId": 37
+        },
+        {
+          "name": "普洱",
+          "cityId": 3996
+        },
+        {
+          "name": "临沧",
+          "cityId": 1236
+        },
+        {
+          "name": "楚雄",
+          "cityId": 21658
+        },
+        {
+          "name": "红河",
+          "cityId": 21262
+        },
+        {
+          "name": "文山",
+          "cityId": 20963
+        },
+        {
+          "name": "西双版纳",
+          "cityId": 35
+        },
+        {
+          "name": "大理",
+          "cityId": 669326
+        },
+        {
+          "name": "德宏",
+          "cityId": 365
+        },
+        {
+          "name": "怒江",
+          "cityId": 1806
+        },
+        {
+          "name": "迪庆",
+          "cityId": 93
+        },
+        {
+          "name": "景洪",
+          "cityId": 309
+        },
+        {
+          "name": "瑞丽",
+          "cityId": 412
+        },
+        {
+          "name": "香格里拉",
+          "cityId": 660
+        },
+        {
+          "name": "罗平",
+          "cityId": 869
+        },
+        {
+          "name": "宣威",
+          "cityId": 984
+        },
+        {
+          "name": "石屏",
+          "cityId": 1330
+        },
+        {
+          "name": "永平",
+          "cityId": 1331
+        },
+        {
+          "name": "开远",
+          "cityId": 1333
+        },
+        {
+          "name": "腾冲",
+          "cityId": 1819
+        },
+        {
+          "name": "师宗",
+          "cityId": 1904
+        },
+        {
+          "name": "彝良",
+          "cityId": 2308
+        },
+        {
+          "name": "大关",
+          "cityId": 2309
+        },
+        {
+          "name": "盐津",
+          "cityId": 2311
+        },
+        {
+          "name": "水富",
+          "cityId": 2313
+        },
+        {
+          "name": "蒙自",
+          "cityId": 2431
+        },
+        {
+          "name": "建水",
+          "cityId": 2442
+        },
+        {
+          "name": "永胜",
+          "cityId": 2788
+        },
+        {
+          "name": "个旧",
+          "cityId": 3922
+        },
+        {
+          "name": "德钦",
+          "cityId": 3928
+        },
+        {
+          "name": "陆良",
+          "cityId": 3930
+        },
+        {
+          "name": "芒",
+          "cityId": 3997
+        },
+        {
+          "name": "弥勒",
+          "cityId": 4243
+        },
+        {
+          "name": "元阳",
+          "cityId": 7594
+        },
+        {
+          "name": "泸西",
+          "cityId": 7682
+        },
+        {
+          "name": "宜良",
+          "cityId": 7791
+        },
+        {
+          "name": "洱源",
+          "cityId": 7843
+        },
+        {
+          "name": "广南",
+          "cityId": 20862
+        },
+        {
+          "name": "禄丰",
+          "cityId": 20879
+        },
+        {
+          "name": "会泽",
+          "cityId": 20899
+        },
+        {
+          "name": "澄江",
+          "cityId": 20919
+        },
+        {
+          "name": "元谋",
+          "cityId": 20960
+        },
+        {
+          "name": "双柏",
+          "cityId": 20965
+        },
+        {
+          "name": "盈江",
+          "cityId": 20975
+        },
+        {
+          "name": "姚安",
+          "cityId": 21076
+        },
+        {
+          "name": "马龙",
+          "cityId": 21098
+        },
+        {
+          "name": "龙陵",
+          "cityId": 21103
+        },
+        {
+          "name": "西畴",
+          "cityId": 21117
+        },
+        {
+          "name": "马关",
+          "cityId": 21125
+        },
+        {
+          "name": "牟定",
+          "cityId": 21146
+        },
+        {
+          "name": "大姚",
+          "cityId": 21150
+        },
+        {
+          "name": "勐腊",
+          "cityId": 21208
+        },
+        {
+          "name": "鲁甸",
+          "cityId": 21218
+        },
+        {
+          "name": "巧家",
+          "cityId": 21220
+        },
+        {
+          "name": "通海",
+          "cityId": 21244
+        },
+        {
+          "name": "福贡",
+          "cityId": 21246
+        },
+        {
+          "name": "云",
+          "cityId": 21252
+        },
+        {
+          "name": "昌宁",
+          "cityId": 21264
+        },
+        {
+          "name": "弥渡",
+          "cityId": 21267
+        },
+        {
+          "name": "镇雄",
+          "cityId": 21313
+        },
+        {
+          "name": "永善",
+          "cityId": 21345
+        },
+        {
+          "name": "永德",
+          "cityId": 21381
+        },
+        {
+          "name": "南华",
+          "cityId": 21440
+        },
+        {
+          "name": "武定",
+          "cityId": 21443
+        },
+        {
+          "name": "华坪",
+          "cityId": 21446
+        },
+        {
+          "name": "勐海",
+          "cityId": 21474
+        },
+        {
+          "name": "陇川",
+          "cityId": 21525
+        },
+        {
+          "name": "嵩明",
+          "cityId": 21528
+        },
+        {
+          "name": "鹤庆",
+          "cityId": 21530
+        },
+        {
+          "name": "泸水",
+          "cityId": 21567
+        },
+        {
+          "name": "易门",
+          "cityId": 21599
+        },
+        {
+          "name": "绿春",
+          "cityId": 21623
+        },
+        {
+          "name": "麻栗坡",
+          "cityId": 21625
+        },
+        {
+          "name": "富民",
+          "cityId": 21631
+        },
+        {
+          "name": "富宁",
+          "cityId": 21698
+        },
+        {
+          "name": "施甸",
+          "cityId": 21743
+        },
+        {
+          "name": "永仁",
+          "cityId": 21751
+        },
+        {
+          "name": "富源",
+          "cityId": 21772
+        },
+        {
+          "name": "梁河",
+          "cityId": 21802
+        },
+        {
+          "name": "丘北",
+          "cityId": 21807
+        },
+        {
+          "name": "凤庆",
+          "cityId": 21808
+        },
+        {
+          "name": "宾川",
+          "cityId": 21857
+        },
+        {
+          "name": "威信",
+          "cityId": 21889
+        },
+        {
+          "name": "剑川",
+          "cityId": 21899
+        },
+        {
+          "name": "华宁",
+          "cityId": 21901
+        },
+        {
+          "name": "绥江",
+          "cityId": 21947
+        },
+        {
+          "name": "祥云",
+          "cityId": 22002
+        },
+        {
+          "name": "砚山",
+          "cityId": 22006
+        },
+        {
+          "name": "镇康",
+          "cityId": 22015
+        }
+      ]
+    },
+    {
+      "name": "西藏",
+      "fullName": "西藏自治区",
+      "cities": [
+        {
+          "name": "拉萨",
+          "cityId": 41
+        },
+        {
+          "name": "日喀则",
+          "cityId": 92
+        },
+        {
+          "name": "昌都",
+          "cityId": 575
+        },
+        {
+          "name": "林芝",
+          "cityId": 108
+        },
+        {
+          "name": "山南",
+          "cityId": 439
+        },
+        {
+          "name": "那曲",
+          "cityId": 3839
+        },
+        {
+          "name": "阿里",
+          "cityId": 97
+        },
+        {
+          "name": "曲水",
+          "cityId": 3008
+        },
+        {
+          "name": "申扎",
+          "cityId": 20839
+        },
+        {
+          "name": "比如",
+          "cityId": 20845
+        },
+        {
+          "name": "错那",
+          "cityId": 20848
+        },
+        {
+          "name": "江孜",
+          "cityId": 20859
+        },
+        {
+          "name": "察雅",
+          "cityId": 20870
+        },
+        {
+          "name": "尼木",
+          "cityId": 20912
+        },
+        {
+          "name": "萨迦",
+          "cityId": 20961
+        },
+        {
+          "name": "边坝",
+          "cityId": 20981
+        },
+        {
+          "name": "拉孜",
+          "cityId": 20991
+        },
+        {
+          "name": "措勤",
+          "cityId": 21028
+        },
+        {
+          "name": "墨脱",
+          "cityId": 21031
+        },
+        {
+          "name": "亚东",
+          "cityId": 21050
+        },
+        {
+          "name": "噶尔",
+          "cityId": 21068
+        },
+        {
+          "name": "八宿",
+          "cityId": 21120
+        },
+        {
+          "name": "定日",
+          "cityId": 21137
+        },
+        {
+          "name": "仲巴",
+          "cityId": 21149
+        },
+        {
+          "name": "左贡",
+          "cityId": 21163
+        },
+        {
+          "name": "日土",
+          "cityId": 21167
+        },
+        {
+          "name": "江达",
+          "cityId": 21169
+        },
+        {
+          "name": "昂仁",
+          "cityId": 21176
+        },
+        {
+          "name": "墨竹工卡",
+          "cityId": 21178
+        },
+        {
+          "name": "乃东",
+          "cityId": 21222
+        },
+        {
+          "name": "浪卡子",
+          "cityId": 21285
+        },
+        {
+          "name": "改则",
+          "cityId": 21289
+        },
+        {
+          "name": "札达",
+          "cityId": 21290
+        },
+        {
+          "name": "白朗",
+          "cityId": 21310
+        },
+        {
+          "name": "丁青",
+          "cityId": 21315
+        },
+        {
+          "name": "达孜",
+          "cityId": 21325
+        },
+        {
+          "name": "工布江达",
+          "cityId": 21350
+        },
+        {
+          "name": "洛隆",
+          "cityId": 21363
+        },
+        {
+          "name": "米林",
+          "cityId": 21368
+        },
+        {
+          "name": "隆子",
+          "cityId": 21370
+        },
+        {
+          "name": "安多",
+          "cityId": 21401
+        },
+        {
+          "name": "巴青",
+          "cityId": 21403
+        },
+        {
+          "name": "仁布",
+          "cityId": 21441
+        },
+        {
+          "name": "尼玛",
+          "cityId": 21498
+        },
+        {
+          "name": "贡嘎",
+          "cityId": 21518
+        },
+        {
+          "name": "类乌齐",
+          "cityId": 21533
+        },
+        {
+          "name": "康马",
+          "cityId": 21536
+        },
+        {
+          "name": "索",
+          "cityId": 21538
+        },
+        {
+          "name": "萨嘎",
+          "cityId": 21549
+        },
+        {
+          "name": "扎囊",
+          "cityId": 21556
+        },
+        {
+          "name": "谢通门",
+          "cityId": 21593
+        },
+        {
+          "name": "当雄",
+          "cityId": 21594
+        },
+        {
+          "name": "加查",
+          "cityId": 21644
+        },
+        {
+          "name": "班戈",
+          "cityId": 21657
+        },
+        {
+          "name": "措美",
+          "cityId": 21694
+        },
+        {
+          "name": "聂拉木",
+          "cityId": 21717
+        },
+        {
+          "name": "朗",
+          "cityId": 21756
+        },
+        {
+          "name": "聂荣",
+          "cityId": 21770
+        },
+        {
+          "name": "普兰",
+          "cityId": 21774
+        },
+        {
+          "name": "察隅",
+          "cityId": 21781
+        },
+        {
+          "name": "革吉",
+          "cityId": 21782
+        },
+        {
+          "name": "南木林",
+          "cityId": 21820
+        },
+        {
+          "name": "芒康",
+          "cityId": 21835
+        },
+        {
+          "name": "定结",
+          "cityId": 21845
+        },
+        {
+          "name": "曲松",
+          "cityId": 21859
+        },
+        {
+          "name": "洛扎",
+          "cityId": 21861
+        },
+        {
+          "name": "林周",
+          "cityId": 21932
+        },
+        {
+          "name": "嘉黎",
+          "cityId": 21946
+        },
+        {
+          "name": "贡觉",
+          "cityId": 21948
+        },
+        {
+          "name": "桑日",
+          "cityId": 21956
+        },
+        {
+          "name": "岗巴",
+          "cityId": 21963
+        },
+        {
+          "name": "波密",
+          "cityId": 21979
+        },
+        {
+          "name": "琼结",
+          "cityId": 21981
+        },
+        {
+          "name": "吉隆",
+          "cityId": 22023
+        },
+        {
+          "name": "双湖",
+          "cityId": 78691
+        }
+      ]
+    },
+    {
+      "name": "陕西",
+      "fullName": "陕西省",
+      "cities": [
+        {
+          "name": "西安",
+          "cityId": 10
+        },
+        {
+          "name": "铜川",
+          "cityId": 118
+        },
+        {
+          "name": "宝鸡",
+          "cityId": 112
+        },
+        {
+          "name": "咸阳",
+          "cityId": 111
+        },
+        {
+          "name": "渭南",
+          "cityId": 1030
+        },
+        {
+          "name": "延安",
+          "cityId": 110
+        },
+        {
+          "name": "汉中",
+          "cityId": 129
+        },
+        {
+          "name": "榆林",
+          "cityId": 527
+        },
+        {
+          "name": "安康",
+          "cityId": 171
+        },
+        {
+          "name": "商洛",
+          "cityId": 7551
+        },
+        {
+          "name": "潼关",
+          "cityId": 117
+        },
+        {
+          "name": "华阴",
+          "cityId": 119
+        },
+        {
+          "name": "丹凤",
+          "cityId": 123
+        },
+        {
+          "name": "佳",
+          "cityId": 126
+        },
+        {
+          "name": "黄陵",
+          "cityId": 127
+        },
+        {
+          "name": "韩城",
+          "cityId": 128
+        },
+        {
+          "name": "岐山",
+          "cityId": 131
+        },
+        {
+          "name": "白河",
+          "cityId": 190
+        },
+        {
+          "name": "兴平",
+          "cityId": 1022
+        },
+        {
+          "name": "勉",
+          "cityId": 1055
+        },
+        {
+          "name": "西乡",
+          "cityId": 1056
+        },
+        {
+          "name": "略阳",
+          "cityId": 1064
+        },
+        {
+          "name": "武功",
+          "cityId": 1067
+        },
+        {
+          "name": "清涧",
+          "cityId": 1159
+        },
+        {
+          "name": "旬阳",
+          "cityId": 1548
+        },
+        {
+          "name": "石泉",
+          "cityId": 1549
+        },
+        {
+          "name": "神木",
+          "cityId": 1680
+        },
+        {
+          "name": "柞水",
+          "cityId": 1905
+        },
+        {
+          "name": "镇安",
+          "cityId": 1906
+        },
+        {
+          "name": "汉阴",
+          "cityId": 1910
+        },
+        {
+          "name": "洋",
+          "cityId": 1920
+        },
+        {
+          "name": "城固",
+          "cityId": 1921
+        },
+        {
+          "name": "千阳",
+          "cityId": 1923
+        },
+        {
+          "name": "陇",
+          "cityId": 1924
+        },
+        {
+          "name": "米脂",
+          "cityId": 1937
+        },
+        {
+          "name": "绥德",
+          "cityId": 1938
+        },
+        {
+          "name": "子长",
+          "cityId": 1940
+        },
+        {
+          "name": "甘泉",
+          "cityId": 1941
+        },
+        {
+          "name": "富",
+          "cityId": 1942
+        },
+        {
+          "name": "蒲城",
+          "cityId": 1946
+        },
+        {
+          "name": "三原",
+          "cityId": 1950
+        },
+        {
+          "name": "黄龙",
+          "cityId": 2170
+        },
+        {
+          "name": "紫阳",
+          "cityId": 2189
+        },
+        {
+          "name": "凤翔",
+          "cityId": 2569
+        },
+        {
+          "name": "洛川",
+          "cityId": 2580
+        },
+        {
+          "name": "彬州",
+          "cityId": 3944
+        },
+        {
+          "name": "靖边",
+          "cityId": 4004
+        },
+        {
+          "name": "佛坪",
+          "cityId": 7568
+        },
+        {
+          "name": "扶风",
+          "cityId": 7596
+        },
+        {
+          "name": "宁强",
+          "cityId": 20823
+        },
+        {
+          "name": "长武",
+          "cityId": 20881
+        },
+        {
+          "name": "富平",
+          "cityId": 20930
+        },
+        {
+          "name": "洛南",
+          "cityId": 20942
+        },
+        {
+          "name": "蓝田",
+          "cityId": 20970
+        },
+        {
+          "name": "岚皋",
+          "cityId": 20983
+        },
+        {
+          "name": "泾阳",
+          "cityId": 20985
+        },
+        {
+          "name": "吴堡",
+          "cityId": 21007
+        },
+        {
+          "name": "安塞",
+          "cityId": 21019
+        },
+        {
+          "name": "大荔",
+          "cityId": 21156
+        },
+        {
+          "name": "麟游",
+          "cityId": 21158
+        },
+        {
+          "name": "澄城",
+          "cityId": 21187
+        },
+        {
+          "name": "府谷",
+          "cityId": 21201
+        },
+        {
+          "name": "宜川",
+          "cityId": 21227
+        },
+        {
+          "name": "合阳",
+          "cityId": 21273
+        },
+        {
+          "name": "平利",
+          "cityId": 21328
+        },
+        {
+          "name": "留坝",
+          "cityId": 21367
+        },
+        {
+          "name": "志丹",
+          "cityId": 21394
+        },
+        {
+          "name": "周至",
+          "cityId": 21411
+        },
+        {
+          "name": "旬邑",
+          "cityId": 21444
+        },
+        {
+          "name": "吴起",
+          "cityId": 21483
+        },
+        {
+          "name": "定边",
+          "cityId": 21486
+        },
+        {
+          "name": "淳化",
+          "cityId": 21592
+        },
+        {
+          "name": "镇巴",
+          "cityId": 21620
+        },
+        {
+          "name": "商南",
+          "cityId": 21637
+        },
+        {
+          "name": "凤",
+          "cityId": 21674
+        },
+        {
+          "name": "延川",
+          "cityId": 21697
+        },
+        {
+          "name": "乾",
+          "cityId": 21703
+        },
+        {
+          "name": "眉",
+          "cityId": 21710
+        },
+        {
+          "name": "礼泉",
+          "cityId": 21725
+        },
+        {
+          "name": "宁陕",
+          "cityId": 21729
+        },
+        {
+          "name": "白水",
+          "cityId": 21788
+        },
+        {
+          "name": "太白",
+          "cityId": 21821
+        },
+        {
+          "name": "延长",
+          "cityId": 21828
+        },
+        {
+          "name": "永寿",
+          "cityId": 21945
+        },
+        {
+          "name": "镇坪",
+          "cityId": 21950
+        },
+        {
+          "name": "宜君",
+          "cityId": 21978
+        },
+        {
+          "name": "子洲",
+          "cityId": 22021
+        }
+      ]
+    },
+    {
+      "name": "甘肃",
+      "fullName": "甘肃省",
+      "cities": [
+        {
+          "name": "兰州",
+          "cityId": 100
+        },
+        {
+          "name": "嘉峪关",
+          "cityId": 326
+        },
+        {
+          "name": "金昌",
+          "cityId": 1158
+        },
+        {
+          "name": "白银",
+          "cityId": 1541
+        },
+        {
+          "name": "天水",
+          "cityId": 464
+        },
+        {
+          "name": "武威",
+          "cityId": 664
+        },
+        {
+          "name": "张掖",
+          "cityId": 663
+        },
+        {
+          "name": "平凉",
+          "cityId": 388
+        },
+        {
+          "name": "酒泉",
+          "cityId": 662
+        },
+        {
+          "name": "庆阳",
+          "cityId": 404
+        },
+        {
+          "name": "定西",
+          "cityId": 1021
+        },
+        {
+          "name": "陇南",
+          "cityId": 7707
+        },
+        {
+          "name": "临夏",
+          "cityId": 21892
+        },
+        {
+          "name": "甘南",
+          "cityId": 21314
+        },
+        {
+          "name": "敦煌",
+          "cityId": 11
+        },
+        {
+          "name": "夏河",
+          "cityId": 497
+        },
+        {
+          "name": "甘谷",
+          "cityId": 904
+        },
+        {
+          "name": "陇西",
+          "cityId": 968
+        },
+        {
+          "name": "武山",
+          "cityId": 1202
+        },
+        {
+          "name": "玉门",
+          "cityId": 1326
+        },
+        {
+          "name": "崇信",
+          "cityId": 1540
+        },
+        {
+          "name": "靖远",
+          "cityId": 1675
+        },
+        {
+          "name": "景泰",
+          "cityId": 1928
+        },
+        {
+          "name": "皋兰",
+          "cityId": 1929
+        },
+        {
+          "name": "永登",
+          "cityId": 2525
+        },
+        {
+          "name": "古浪",
+          "cityId": 2531
+        },
+        {
+          "name": "山丹",
+          "cityId": 2532
+        },
+        {
+          "name": "临泽",
+          "cityId": 2533
+        },
+        {
+          "name": "高台",
+          "cityId": 2534
+        },
+        {
+          "name": "清水",
+          "cityId": 2535
+        },
+        {
+          "name": "两当",
+          "cityId": 2617
+        },
+        {
+          "name": "庆城",
+          "cityId": 3988
+        },
+        {
+          "name": "成",
+          "cityId": 7829
+        },
+        {
+          "name": "宕昌",
+          "cityId": 20871
+        },
+        {
+          "name": "华池",
+          "cityId": 20873
+        },
+        {
+          "name": "华亭",
+          "cityId": 20886
+        },
+        {
+          "name": "合水",
+          "cityId": 20905
+        },
+        {
+          "name": "通渭",
+          "cityId": 20933
+        },
+        {
+          "name": "康乐",
+          "cityId": 20955
+        },
+        {
+          "name": "舟曲",
+          "cityId": 20964
+        },
+        {
+          "name": "康",
+          "cityId": 20969
+        },
+        {
+          "name": "广河",
+          "cityId": 21014
+        },
+        {
+          "name": "临潭",
+          "cityId": 21030
+        },
+        {
+          "name": "正宁",
+          "cityId": 21054
+        },
+        {
+          "name": "卓尼",
+          "cityId": 21129
+        },
+        {
+          "name": "碌曲",
+          "cityId": 21151
+        },
+        {
+          "name": "永昌",
+          "cityId": 21196
+        },
+        {
+          "name": "岷",
+          "cityId": 21257
+        },
+        {
+          "name": "灵台",
+          "cityId": 21271
+        },
+        {
+          "name": "环",
+          "cityId": 21281
+        },
+        {
+          "name": "会宁",
+          "cityId": 21317
+        },
+        {
+          "name": "宁",
+          "cityId": 21318
+        },
+        {
+          "name": "庄浪",
+          "cityId": 21324
+        },
+        {
+          "name": "渭源",
+          "cityId": 21378
+        },
+        {
+          "name": "静宁",
+          "cityId": 21423
+        },
+        {
+          "name": "秦安",
+          "cityId": 21435
+        },
+        {
+          "name": "文",
+          "cityId": 21447
+        },
+        {
+          "name": "徽",
+          "cityId": 21535
+        },
+        {
+          "name": "榆中",
+          "cityId": 21543
+        },
+        {
+          "name": "民勤",
+          "cityId": 21562
+        },
+        {
+          "name": "玛曲",
+          "cityId": 21626
+        },
+        {
+          "name": "漳",
+          "cityId": 21635
+        },
+        {
+          "name": "合作",
+          "cityId": 21654
+        },
+        {
+          "name": "迭部",
+          "cityId": 21668
+        },
+        {
+          "name": "礼",
+          "cityId": 21695
+        },
+        {
+          "name": "瓜州",
+          "cityId": 21721
+        },
+        {
+          "name": "金塔",
+          "cityId": 21723
+        },
+        {
+          "name": "镇原",
+          "cityId": 21752
+        },
+        {
+          "name": "西和",
+          "cityId": 21761
+        },
+        {
+          "name": "泾川",
+          "cityId": 21847
+        },
+        {
+          "name": "民乐",
+          "cityId": 21927
+        },
+        {
+          "name": "临洮",
+          "cityId": 21938
+        },
+        {
+          "name": "和政",
+          "cityId": 21941
+        },
+        {
+          "name": "永靖",
+          "cityId": 22018
+        }
+      ]
+    },
+    {
+      "name": "青海",
+      "fullName": "青海省",
+      "cities": [
+        {
+          "name": "西宁",
+          "cityId": 124
+        },
+        {
+          "name": "海东",
+          "cityId": 7752
+        },
+        {
+          "name": "海北",
+          "cityId": 7807
+        },
+        {
+          "name": "黄南",
+          "cityId": 7802
+        },
+        {
+          "name": "海南",
+          "cityId": 7794
+        },
+        {
+          "name": "果洛",
+          "cityId": 21862
+        },
+        {
+          "name": "玉树",
+          "cityId": 21114
+        },
+        {
+          "name": "海西",
+          "cityId": 7589
+        },
+        {
+          "name": "都兰",
+          "cityId": 125
+        },
+        {
+          "name": "格尔木",
+          "cityId": 132
+        },
+        {
+          "name": "海晏",
+          "cityId": 371
+        },
+        {
+          "name": "湟源",
+          "cityId": 2536
+        },
+        {
+          "name": "刚察",
+          "cityId": 2538
+        },
+        {
+          "name": "天峻",
+          "cityId": 2539
+        },
+        {
+          "name": "乌兰",
+          "cityId": 2541
+        },
+        {
+          "name": "德令哈",
+          "cityId": 2542
+        },
+        {
+          "name": "贵德",
+          "cityId": 19958
+        },
+        {
+          "name": "祁连",
+          "cityId": 20892
+        },
+        {
+          "name": "同德",
+          "cityId": 20897
+        },
+        {
+          "name": "杂多",
+          "cityId": 20988
+        },
+        {
+          "name": "玛多",
+          "cityId": 21136
+        },
+        {
+          "name": "久治",
+          "cityId": 21225
+        },
+        {
+          "name": "达日",
+          "cityId": 21396
+        },
+        {
+          "name": "兴海",
+          "cityId": 21419
+        },
+        {
+          "name": "贵南",
+          "cityId": 21477
+        },
+        {
+          "name": "称多",
+          "cityId": 21495
+        },
+        {
+          "name": "囊谦",
+          "cityId": 21570
+        },
+        {
+          "name": "班玛",
+          "cityId": 21642
+        },
+        {
+          "name": "甘德",
+          "cityId": 21714
+        },
+        {
+          "name": "尖扎",
+          "cityId": 21801
+        },
+        {
+          "name": "玛沁",
+          "cityId": 21814
+        },
+        {
+          "name": "治多",
+          "cityId": 21850
+        },
+        {
+          "name": "曲麻莱",
+          "cityId": 21882
+        },
+        {
+          "name": "泽库",
+          "cityId": 21965
+        },
+        {
+          "name": "同仁",
+          "cityId": 22014
+        },
+        {
+          "name": "共和",
+          "cityId": 62442
+        },
+        {
+          "name": "茫崖",
+          "cityId": 696158
+        }
+      ]
+    },
+    {
+      "name": "宁夏",
+      "fullName": "宁夏回族自治区",
+      "cities": [
+        {
+          "name": "银川",
+          "cityId": 99
+        },
+        {
+          "name": "石嘴山",
+          "cityId": 4216
+        },
+        {
+          "name": "吴忠",
+          "cityId": 7587
+        },
+        {
+          "name": "固原",
+          "cityId": 321
+        },
+        {
+          "name": "中卫",
+          "cityId": 556
+        },
+        {
+          "name": "同心",
+          "cityId": 1033
+        },
+        {
+          "name": "青铜峡",
+          "cityId": 1034
+        },
+        {
+          "name": "中宁",
+          "cityId": 1035
+        },
+        {
+          "name": "永宁",
+          "cityId": 2867
+        },
+        {
+          "name": "平罗",
+          "cityId": 7712
+        },
+        {
+          "name": "贺兰",
+          "cityId": 7727
+        },
+        {
+          "name": "灵武",
+          "cityId": 20794
+        },
+        {
+          "name": "西吉",
+          "cityId": 21118
+        },
+        {
+          "name": "彭阳",
+          "cityId": 21122
+        },
+        {
+          "name": "隆德",
+          "cityId": 21309
+        },
+        {
+          "name": "海原",
+          "cityId": 21376
+        },
+        {
+          "name": "泾源",
+          "cityId": 21478
+        },
+        {
+          "name": "盐池",
+          "cityId": 21671
+        }
+      ]
+    },
+    {
+      "name": "新疆",
+      "fullName": "新疆维吾尔自治区",
+      "cities": [
+        {
+          "name": "乌鲁木齐",
+          "cityId": 21967
+        },
+        {
+          "name": "克拉玛依",
+          "cityId": 166
+        },
+        {
+          "name": "吐鲁番",
+          "cityId": 40
+        },
+        {
+          "name": "哈密",
+          "cityId": 285
+        },
+        {
+          "name": "昌吉",
+          "cityId": 22032
+        },
+        {
+          "name": "阿克苏",
+          "cityId": 21379
+        },
+        {
+          "name": "喀什",
+          "cityId": 21358
+        },
+        {
+          "name": "和田",
+          "cityId": 22028
+        },
+        {
+          "name": "塔城",
+          "cityId": 22029
+        },
+        {
+          "name": "阿勒泰",
+          "cityId": 21951
+        },
+        {
+          "name": "富蕴",
+          "cityId": 255
+        },
+        {
+          "name": "库车",
+          "cityId": 329
+        },
+        {
+          "name": "库尔勒",
+          "cityId": 330
+        },
+        {
+          "name": "且末",
+          "cityId": 399
+        },
+        {
+          "name": "石河子",
+          "cityId": 426
+        },
+        {
+          "name": "伊宁",
+          "cityId": 529
+        },
+        {
+          "name": "鄯善",
+          "cityId": 901
+        },
+        {
+          "name": "奎屯",
+          "cityId": 1325
+        },
+        {
+          "name": "阿拉山口",
+          "cityId": 1327
+        },
+        {
+          "name": "和静",
+          "cityId": 2211
+        },
+        {
+          "name": "新和",
+          "cityId": 2226
+        },
+        {
+          "name": "巴楚",
+          "cityId": 2227
+        },
+        {
+          "name": "阿图什",
+          "cityId": 2229
+        },
+        {
+          "name": "玛纳斯",
+          "cityId": 2544
+        },
+        {
+          "name": "乌苏",
+          "cityId": 2546
+        },
+        {
+          "name": "精河",
+          "cityId": 2547
+        },
+        {
+          "name": "博乐",
+          "cityId": 2548
+        },
+        {
+          "name": "轮台",
+          "cityId": 2549
+        },
+        {
+          "name": "裕民",
+          "cityId": 2682
+        },
+        {
+          "name": "布尔津",
+          "cityId": 3327
+        },
+        {
+          "name": "吉木乃",
+          "cityId": 7782
+        },
+        {
+          "name": "五家渠",
+          "cityId": 7792
+        },
+        {
+          "name": "伊吾",
+          "cityId": 20832
+        },
+        {
+          "name": "巩留",
+          "cityId": 20911
+        },
+        {
+          "name": "阿拉尔",
+          "cityId": 20943
+        },
+        {
+          "name": "吉木萨尔",
+          "cityId": 20998
+        },
+        {
+          "name": "泽普",
+          "cityId": 21011
+        },
+        {
+          "name": "疏附",
+          "cityId": 21017
+        },
+        {
+          "name": "青河",
+          "cityId": 21023
+        },
+        {
+          "name": "洛浦",
+          "cityId": 21069
+        },
+        {
+          "name": "额敏",
+          "cityId": 21165
+        },
+        {
+          "name": "民丰",
+          "cityId": 21174
+        },
+        {
+          "name": "阜康",
+          "cityId": 21249
+        },
+        {
+          "name": "阿克陶",
+          "cityId": 21288
+        },
+        {
+          "name": "策勒",
+          "cityId": 21321
+        },
+        {
+          "name": "温宿",
+          "cityId": 21335
+        },
+        {
+          "name": "和硕",
+          "cityId": 21336
+        },
+        {
+          "name": "托克逊",
+          "cityId": 21342
+        },
+        {
+          "name": "霍城",
+          "cityId": 21354
+        },
+        {
+          "name": "乌什",
+          "cityId": 21361
+        },
+        {
+          "name": "柯坪",
+          "cityId": 21362
+        },
+        {
+          "name": "麦盖提",
+          "cityId": 21439
+        },
+        {
+          "name": "昭苏",
+          "cityId": 21461
+        },
+        {
+          "name": "奇台",
+          "cityId": 21527
+        },
+        {
+          "name": "英吉沙",
+          "cityId": 21540
+        },
+        {
+          "name": "新源",
+          "cityId": 21551
+        },
+        {
+          "name": "拜城",
+          "cityId": 21600
+        },
+        {
+          "name": "皮山",
+          "cityId": 21628
+        },
+        {
+          "name": "温泉",
+          "cityId": 21630
+        },
+        {
+          "name": "托里",
+          "cityId": 21682
+        },
+        {
+          "name": "尉犁",
+          "cityId": 21690
+        },
+        {
+          "name": "特克斯",
+          "cityId": 21712
+        },
+        {
+          "name": "伽师",
+          "cityId": 21720
+        },
+        {
+          "name": "于田",
+          "cityId": 21736
+        },
+        {
+          "name": "若羌",
+          "cityId": 21737
+        },
+        {
+          "name": "岳普湖",
+          "cityId": 21744
+        },
+        {
+          "name": "阿瓦提",
+          "cityId": 21747
+        },
+        {
+          "name": "墨玉",
+          "cityId": 21763
+        },
+        {
+          "name": "博湖",
+          "cityId": 21780
+        },
+        {
+          "name": "阿合奇",
+          "cityId": 21804
+        },
+        {
+          "name": "叶城",
+          "cityId": 21809
+        },
+        {
+          "name": "莎车",
+          "cityId": 21827
+        },
+        {
+          "name": "疏勒",
+          "cityId": 21834
+        },
+        {
+          "name": "乌恰",
+          "cityId": 21841
+        },
+        {
+          "name": "福海",
+          "cityId": 21846
+        },
+        {
+          "name": "呼图壁",
+          "cityId": 21852
+        },
+        {
+          "name": "沙雅",
+          "cityId": 21854
+        },
+        {
+          "name": "图木舒克",
+          "cityId": 21888
+        },
+        {
+          "name": "哈巴河",
+          "cityId": 21925
+        },
+        {
+          "name": "尼勒克",
+          "cityId": 21971
+        },
+        {
+          "name": "北屯",
+          "cityId": 77537
+        },
+        {
+          "name": "霍尔果斯",
+          "cityId": 78702
+        },
+        {
+          "name": "铁门关",
+          "cityId": 78900
+        },
+        {
+          "name": "双河",
+          "cityId": 78901
+        },
+        {
+          "name": "昆玉",
+          "cityId": 679693
+        },
+        {
+          "name": "可克达拉",
+          "cityId": 680003
+        }
+      ]
+    }
+  ]
+}

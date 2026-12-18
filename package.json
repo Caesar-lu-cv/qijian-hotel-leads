@@ -1,0 +1,70 @@
+{
+  "name": "qijian-hotel-leads",
+  "version": "1.7.5",
+  "private": true,
+  "type": "module",
+  "description": "栖见Hotel Leads —— 酒店线索发现与跟进管理桌面工具（Electron + Fastify + SQLite + Vue 3）：本地名单导入、OpenStreetMap / 新闻公开来源采集、增量去重、开业阶段判断、城市轮换、电话补全、跟进记录与 Excel/CSV 导出。",
+  "license": "MIT",
+  "main": "desktop/main.mjs",
+  "bin": {
+    "hotel-leads": "src/leads-cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.23.1",
+    "vue": "3.5.47",
+    "element-plus": "2.14.9",
+    "fastify": "5.12.10"
+  },
+  "productName": "栖见Hotel Leads",
+  "scripts": {
+    "start": "electron .",
+    "test": "node desktop/test.mjs",
+    "dist": "electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "com.qijian.hotelleads",
+    "asar": true,
+    "npmRebuild": false,
+    "electronDist": "node_modules/electron/dist",
+    "files": [
+      "src/**/*",
+      "desktop/**/*",
+      "config/*.json",
+      "!config/leads.json",
+      "示例数据/**/*",
+      "db/**/*",
+      "!desktop/test.mjs",
+      "!desktop/soak.mjs",
+      "!desktop/live-test.mjs",
+      "!desktop/phone-test.mjs",
+      "!node_modules/element-plus/es/**/*",
+      "!node_modules/element-plus/lib/**/*",
+      "!node_modules/element-plus/theme-chalk/**/*"
+    ],
+    "win": {
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "栖见Hotel Leads-Setup.exe"
+    },
+    "directories": {
+      "output": "release"
+    },
+    "compression": "store",
+    "asarUnpack": [
+      "src/**/*",
+      "config/**/*",
+      "示例数据/**/*",
+      "db/**/*"
+    ]
+  },
+  "devDependencies": {
+    "electron": "41.10.7",
+    "electron-builder": "26.18.0"
+  }
+}

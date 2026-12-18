@@ -1,0 +1,72 @@
+[
+  {
+    "osm": "https://www.openstreetmap.org/node/6829071455",
+    "name": "郑州绿地JW万豪酒店",
+    "phone": "0371-88828888",
+    "url": "https://www.marriott.com/en-us/hotels/cgojw-jw-marriott-hotel-zhengzhou/overview/",
+    "date": "2026-12-17"
+  },
+  {
+    "osm": "https://www.openstreetmap.org/node/4133362590",
+    "name": "郑州美盛喜来登大酒店",
+    "phone": "0371-60636666",
+    "url": "https://www.marriott.com/en-us/hotels/cgogs-sheraton-grand-zhengzhou-hotel/overview/",
+    "date": "2026-12-17"
+  },
+  {
+    "osm": "https://www.openstreetmap.org/node/7683173555",
+    "name": "郑州建业艾美酒店",
+    "phone": "0371-68558888",
+    "url": "https://www.marriott.com/en-us/hotels/cgomd-le-meridien-zhengzhou/overview/",
+    "date": "2026-12-17"
+  },
+  {
+    "osm": "https://www.openstreetmap.org/node/11957709488",
+    "name": "郑州上街雅乐轩酒店",
+    "phone": "0371-68136666",
+    "url": "https://www.marriott.com/en-us/hotels/cgosl-aloft-zhengzhou-shangjie/overview/",
+    "date": "2026-12-17"
+  },
+  {
+    "osm": "https://www.openstreetmap.org/node/12715370120",
+    "name": "郑州园博园Voco酒店",
+    "phone": "0371-63525555",
+    "url": "https://www.ihg.com/voco/hotels/us/en/zhengzhou/cgoge/hoteldetail/amenities",
+    "date": "2026-12-17"
+  },
+  {
+    "osm": "https://www.openstreetmap.org/node/12740988904",
+    "name": "郑州中心洲际酒店",
+    "phone": "0371-86068888",
+    "url": "https://www.ihg.com/intercontinental/hotels/us/en/zhengzhou/cgozw/hoteldetail/amenities",
+    "date": "2026-12-17"
+  },
+  {
+    "osm": "https://www.openstreetmap.org/node/12740990205",
+    "name": "郑州索菲特国际饭店",
+    "phone": "0371-65950088",
+    "url": "https://all.accor.com/hotel/2197/index.en.shtml",
+    "date": "2026-12-17"
+  },
+  {
+    "osm": "https://www.openstreetmap.org/node/12740990227",
+    "name": "郑州富力万达文华酒店",
+    "phone": "0371-53608888",
+    "url": "https://www.wandahotels.com/website/hotels/hotelDetail.html?id=7359030543725367296",
+    "date": "2026-12-17"
+  },
+  {
+    "osm": "https://www.openstreetmap.org/node/12908996318",
+    "name": "郑州美豪诺富特酒店",
+    "phone": "0371-68509999",
+    "url": "https://all.accor.com/hotel/8258/index.en.shtml",
+    "date": "2026-12-17"
+  },
+  {
+    "osm": "https://www.openstreetmap.org/way/1372652384",
+    "name": "郑州天地丽笙酒店",
+    "phone": "0371-56156666",
+    "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-zhengzhou-huiji/contact",
+    "date": "2026-12-17"
+  }
+]
