@@ -1,4 +1,7 @@
 import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 export function nfkc(v) {
   return String(v == null ? '' : v).normalize('NFKC');
@@ -16,13 +19,36 @@ export function normalizeProvince(v) {
   return cleanText(v).replace(/(?:壮族自治区|回族自治区|维吾尔自治区|自治区|特别行政区|省|市)$/g, '').trim();
 }
 
+let CITY_PROVINCE_MAP = null;
+function cityProvinceMap() {
+  if (CITY_PROVINCE_MAP) return CITY_PROVINCE_MAP;
+  const map = new Map();
+  try {
+    const file = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'config', 'cn_cities.json');
+    const arr = JSON.parse(fs.readFileSync(file, 'utf8'));
+    for (const it of arr) {
+      const c = normalizeCity(it.name);
+      const p = normalizeProvince(it.province);
+      if (c && p && !map.has(c)) map.set(c, p);
+    }
+  } catch { /* 缺少城市表时不做省份推断 */ }
+  CITY_PROVINCE_MAP = map;
+  return map;
+}
+
+/** 观察数据缺省省份时，按城市名回退到所属省份（用于跨轮次/名单缺城市比对）。 */
+export function inferProvince(city) {
+  return cityProvinceMap().get(normalizeCity(city)) || '';
+}
+
 const LEGAL_SUFFIXES = [
   '有限责任公司', '股份有限公司', '分公司', '有限公司', '公司',
 ];
 
 /**
  * 归一化酒店/项目名，用于跨来源查重。
- * 处理：全角半角、大小写、分隔符、有限公司后缀、城市前后缀、括号内分店说明。
+ * 门店级口径：保留分店名（括号内外统一写法），去除城市前缀/分店里的城市名，
+ * 归一品牌英文别名、连锁字样、有限公司后缀与标点，避免同城不同分店互相折叠。
  */
 export function normalizeNameKey(name, city = '') {
   let s = cleanText(name).toLowerCase();
@@ -36,26 +62,46 @@ export function normalizeNameKey(name, city = '') {
   }
   // 亚朵酒店管理有限公司 → 亚朵酒店（保留“酒店”，只去掉“管理”）
   if (s.length > 2 && s.endsWith('管理')) s = s.slice(0, -2);
-  // 括号里如果是城市/分店说明就去掉；品牌英文别名如 (Holiday Inn) 保留字母
+  // 连锁字样归一：7天连锁酒店 → 7天酒店
+  s = s.replace(new RegExp(`连锁(${HOTEL_WORDS})`, 'g'), '$1');
+  // 括号统一为分店内容：纯英文/数字别名（如 ATOUR、Holiday Inn）忽略；
+  // 含分店/城市信息的括号内容保留下来（如 (郑州东站店) → 郑州东站店）
   s = s.replace(/[（(]([^）)]*)[）)]/g, (m, inner) => {
-    const c = normalizeCity(city).toLowerCase();
-    const x = inner.toLowerCase();
-    if (/(分店|旗舰店|店$|^.{0,8}店)/.test(x)) return '';
-    if (c && x.includes(c)) return '';
-    return m;
+    const t = cleanText(inner).toLowerCase();
+    if (!t) return '';
+    if (/^[a-z0-9\s.&'\-·]+$/.test(t)) return '';
+    return t;
   });
   const c = normalizeCity(city).toLowerCase();
-  if (c) {
-    if (s.startsWith(c)) s = s.slice(c.length);
-    if (s.startsWith('市')) s = s.slice(1);
-    // 汉庭酒店郑州二七广场店 → 汉庭酒店
-    const re = new RegExp('^(.+?(?:酒店|宾馆|饭店|民宿|客栈|公寓|旅社|招待所))' + escapeRe(c) + '.*店$', 'u');
-    const m = s.match(re);
-    if (m) s = m[1];
+  // 整体前导城市名：仅当去掉城市后仍保留品牌主体才剥离，避免“郑州大酒店”→“大酒店”
+  if (c && s.startsWith(c)) {
+    const rest = s.slice(c.length).replace(/^市/, '');
+    if (hasBrandCore(rest) || (rest && !HOTEL_WORD_RE.test(rest))) s = rest;
   }
-  s = s.replace(/[\s·・•\-—_/\\|,，.。:：;；'"“”‘’`~!！?？&＆()（）【】\[\]{}<>《》「」『』]+/g, '');
-  return s;
+  // 分出品牌主体与其后的分店名（括号已在上面展开成同样的后缀写法）
+  const m = s.match(new RegExp(`^(.*?)(${HOTEL_WORDS})(.*)$`));
+  let brandPart = s;
+  let branch = '';
+  if (m) {
+    brandPart = m[1] + m[2];
+    branch = m[3] || '';
+  }
+  branch = branch.replace(LEADING_SEP_RE, '');
+  if (c && branch.startsWith(c)) branch = branch.slice(c.length).replace(/^市/, '');
+  return (brandPart + branch).replace(PUNCT_RE, '');
 }
+
+const PUNCT_RE = /[\s·・•\-—_/\\|,，.。:：;；'"“”‘’`~!！?？&＆()（）【】\[\]{}<>《》「」『』]+/g;
+const LEADING_SEP_RE = /^[\s·・•\-—_/\\|,，.。:：;；'"“”‘’`~!！?？&＆()（）【】\[\]{}<>《》「」『』]+/;
+
+function hasBrandCore(s) {
+  const m = String(s).match(new RegExp(`^(.*?)(${HOTEL_WORDS})`));
+  if (!m) return false;
+  return m[1].replace(PUNCT_RE, '').length >= 2;
+}
+
+const HOTEL_WORDS = '酒店管理|酒店|宾馆|饭店|民宿|客栈|公寓|旅社|招待所|度假村';
+const HOTEL_WORD_RE = new RegExp(HOTEL_WORDS);
 
 export function escapeRe(s) {
   return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -68,6 +114,30 @@ export function cityKey(city, province) {
 export function dedupeKey(name, city, province) {
   const place = normalizeCity(city) || normalizeProvince(province);
   return `${place}|${normalizeNameKey(name, city)}`;
+}
+
+/**
+ * 检索比对用的候选键（按优先级）：
+ * 1) 城市+门店级名称（或省份/空范围回退）；
+ * 2) 有城市时追加省级回退，兼容名单只填省、城市留空的旧线索（同时尝试带/不带城市前缀的名称归一）。
+ */
+export function dedupeKeys(name, city, province) {
+  const cityN = normalizeCity(city);
+  const provN = normalizeProvince(province) || inferProvince(cityN);
+  const out = [];
+  const add = (k) => { if (k && !out.includes(k)) out.push(k); };
+  if (cityN) {
+    add(`${cityN}|${normalizeNameKey(name, cityN)}`);
+    if (provN) {
+      add(`${provN}|${normalizeNameKey(name, cityN)}`);
+      add(`${provN}|${normalizeNameKey(name, '')}`);
+    }
+  } else if (provN) {
+    add(`${provN}|${normalizeNameKey(name, '')}`);
+  } else {
+    add(`|${normalizeNameKey(name, '')}`);
+  }
+  return out;
 }
 
 export function idOf(prefix, ...parts) {

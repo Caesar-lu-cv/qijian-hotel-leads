@@ -2,11 +2,13 @@ import {
   cleanText, extractPhones, detectOpeningEvidence, openingCandidateFromDate, classifyOpening,
 } from '../normalize.mjs';
 import { loadAreaData } from '../areas.mjs';
+import { attachCursor, CURSOR_VERSION } from '../cursor.mjs';
 
 const OVERPASS_ENDPOINTS = [
-  'https://overpass.private.coffee/api/interpreter',
+  'https://overpass.openstreetmap.fr/api/interpreter',
   'https://overpass-api.de/api/interpreter',
-
+  'https://overpass.private.coffee/api/interpreter',
+  'https://overpass.kumi.systems/api/interpreter',
 ];
 
 export function parseOsmElements(elements, { city = '', province = '', now = new Date() } = {}) {
@@ -69,7 +71,6 @@ export async function geocodeCity({ city = '', province = '', fetchImpl = fetch 
   const url = `https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=cn&q=${encodeURIComponent(q)}`;
   const r = await fetchImpl(url, {
     headers: { 'User-Agent': 'HotelLeadCollector/1.1 (local lead research)' },
-    signal: AbortSignal.timeout(20000),
   });
   if (!r.ok) throw new Error(`Nominatim HTTP ${r.status}`);
   const arr = await r.json();
@@ -83,16 +84,18 @@ export async function geocodeCity({ city = '', province = '', fetchImpl = fetch 
   };
 }
 
-export function buildOverpassQuery(bbox, limit = 200) {
+export function buildOverpassQuery(bbox, limit = 0) {
   const { south, west, north, east } = bbox;
-  return `[out:json][timeout:25];nwr["tourism"~"^(hotel|guest_house|apartment|hostel|motel)$"](${south},${west},${north},${east});out tags center ${Math.max(1, limit)};`;
+  const count = Number(limit) > 0 ? ` ${Math.max(1, Math.floor(limit))}` : '';
+  return `[out:json];nwr["tourism"~"^(hotel|guest_house|apartment|hostel|motel)$"](${south},${west},${north},${east});out tags center${count};`;
 }
 
-export function buildOverpassAreaQuery(limit = 200, countryCode = 'CN') {
-  return `[out:json][timeout:60];area["ISO3166-1"="${countryCode}"][admin_level=2]->.a;nwr["tourism"~"^(hotel|guest_house|apartment|hostel|motel)$"](area.a);out tags center ${Math.max(1, limit)};`;
+export function buildOverpassAreaQuery(limit = 0, countryCode = 'CN') {
+  const count = Number(limit) > 0 ? ` ${Math.max(1, Math.floor(limit))}` : '';
+  return `[out:json];area["ISO3166-1"="${countryCode}"][admin_level=2]->.a;nwr["tourism"~"^(hotel|guest_house|apartment|hostel|motel)$"](area.a);out tags center${count};`;
 }
 
-async function queryOverpass(query, { fetchImpl = fetch, log = () => {}, timeoutMs = 60000 } = {}) {
+async function queryOverpass(query, { fetchImpl = fetch, log = () => {} } = {}) {
   let lastErr = null;
   for (const endpoint of OVERPASS_ENDPOINTS) {
     try {
@@ -104,7 +107,6 @@ async function queryOverpass(query, { fetchImpl = fetch, log = () => {}, timeout
           'User-Agent': 'HotelLeadCollector/1.3 (local lead research)',
         },
         body: 'data=' + encodeURIComponent(query),
-        signal: AbortSignal.timeout(timeoutMs),
       });
       if (!r.ok) {
         lastErr = new Error(`Overpass HTTP ${r.status}`);
@@ -128,49 +130,114 @@ async function queryOverpass(query, { fetchImpl = fetch, log = () => {}, timeout
   throw lastErr || new Error('OSM 查询失败');
 }
 
+/** 把边界框切成 3×3 片区（按纬度从南到北、经度从西到东编号），用于城市级 OSM 采集的跨轮次推进。 */
+export function splitBboxTiles(box, grid = 3) {
+  const { south, west, north, east } = box || {};
+  const n = Math.max(1, Math.floor(Number(grid) || 3));
+  const s = Number(south), w = Number(west), no = Number(north), e = Number(east);
+  const latStep = (no - s) / n;
+  const lonStep = (e - w) / n;
+  const tiles = [];
+  for (let r = 0; r < n; r++) {
+    for (let c = 0; c < n; c++) {
+      tiles.push({
+        south: s + latStep * r,
+        west: w + lonStep * c,
+        north: s + latStep * (r + 1),
+        east: w + lonStep * (c + 1),
+      });
+    }
+  }
+  return tiles;
+}
+
 export async function collectOsm({
-  city = '', province = '', bbox = null, limit = 200, all = false,
-  maxProvinces = 0, shardDelayMs = 1100,
+  city = '', province = '', bbox = null, limit = 0, all = false,
+  maxProvinces = 0, maxTiles = 0, shardDelayMs = 1100,
   fetchImpl = fetch, now = new Date(), log = () => {},
+  cursor = null,
 } = {}) {
+  const cp = cursor && typeof cursor === 'object' ? cursor : {};
+  const startRound = Math.max(1, Math.floor(Number(cp.round) || 1));
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const finish = (arr, state) => {
+    attachCursor(arr, {
+      version: CURSOR_VERSION,
+      round: startRound,
+      wrapped: false,
+      ...state,
+      shardIndex: state.shardIndex || 0,
+      updatedAt: new Date().toISOString(),
+    });
+    return arr;
+  };
   const national = all || /^(全国|全部|all)$/i.test(String(province || '').trim());
   if (national && !bbox) {
-    // 先试一次全国 area 查询；超时/被限流就退回省级分片。
-    try {
-      log('OSM 全国查询：尝试 area 查询');
-      const data = await queryOverpass(buildOverpassAreaQuery(Math.max(1, limit) * 2), { fetchImpl, log });
-      const obs = parseOsmElements(data.elements || [], { now });
-      if (obs.length) {
-        log(`OSM 全国 area 查询返回 ${data.elements?.length || 0} 个元素，解析 ${obs.length} 条`);
-        return obs.slice(0, Math.max(1, limit));
-      }
-    } catch (e) {
-      log(`OSM 全国 area 查询失败，改用省级分片：${e.message}`);
-    }
     const provinces = loadAreaData().provinces;
+    // maxProvinces>0 表示每轮只推进若干个省份分片（不再一次查全国）；<=0 时保留原「先试全国 area 查询」逻辑
+    if (maxProvinces <= 0 || maxProvinces >= provinces.length) {
+      try {
+        log('OSM 全国查询：尝试 area 查询');
+        const data = await queryOverpass(buildOverpassAreaQuery(limit > 0 ? limit * 2 : 0), { fetchImpl, log });
+        const obs = parseOsmElements(data.elements || [], { now });
+        if (obs.length) {
+          log(`OSM 全国 area 查询返回 ${data.elements?.length || 0} 个元素，解析 ${obs.length} 条`);
+          return finish(limit > 0 ? obs.slice(0, limit) : obs, {
+            shardIndex: 0, round: startRound + 1, wrapped: true, totalShards: provinces.length,
+          });
+        }
+      } catch (e) {
+        log(`OSM 全国 area 查询失败，改用省级分片：${e.message}`);
+      }
+    }
     const out = [];
     const seen = new Set();
     let done = 0;
-    for (const p of provinces) {
-      if (maxProvinces > 0 && done >= maxProvinces) break;
+    // 续爬游标：shardIndex = 本轮从第几个省份分片开始（按省份循环推进，全部跑完回绕到第 1 个）
+    const startIdx = provinces.length ? Math.min(Math.max(0, Math.floor(Number(cp.shardIndex) || 0)), provinces.length - 1) : 0;
+    const perRun = maxProvinces > 0 ? Math.min(maxProvinces, provinces.length) : provinces.length;
+    let failedIdx = -1;
+    let wrapped = false;
+    for (let k = 0; k < perRun; k++) {
+      const idx = (startIdx + k) % provinces.length;
+      const p = provinces[idx];
       done++;
       try {
-        if (done > 1 && shardDelayMs > 0) await new Promise((r) => setTimeout(r, shardDelayMs));
+        if (done > 1 && shardDelayMs > 0) await sleep(shardDelayMs);
         const geo = await geocodeCity({ city: '', province: p.fullName || p.name, fetchImpl });
-        const q = buildOverpassQuery({ south: geo.south, west: geo.west, north: geo.north, east: geo.east }, Math.max(1, limit) * 2);
-        const data = await queryOverpass(q, { fetchImpl, log, timeoutMs: 40000 });
+        const q = buildOverpassQuery({ south: geo.south, west: geo.west, north: geo.north, east: geo.east }, limit > 0 ? limit * 2 : 0);
+        const data = await queryOverpass(q, { fetchImpl, log });
         const part = parseOsmElements(data.elements || [], { province: p.name, now });
         for (const o of part) {
           if (seen.has(o.sourceItemId)) continue;
           seen.add(o.sourceItemId);
           out.push(o);
         }
-        log(`OSM 分片 ${done}/${maxProvinces > 0 ? Math.min(maxProvinces, provinces.length) : provinces.length} ${p.name}：${part.length} 条`);
+        log(`OSM 分片 ${done}/${perRun} ${p.name}：${part.length} 条`);
       } catch (e) {
+        if (failedIdx < 0) failedIdx = idx;
         log(`OSM 分片失败 ${p.name}：${e.message}`);
       }
     }
-    return out;
+    const result = limit > 0 ? out.slice(0, limit) : out;
+    // 有省份分片失败 → 下次从失败的那个省份重试（同一省份连续失败超过 2 次则跳过它）
+    if (failedIdx >= 0) {
+      const failKey = `shardIndex:${failedIdx}:1`;
+      const count = (cp.stuckKey === failKey ? Number(cp.stuckCount) || 0 : 0) + 1;
+      if (count > 2) {
+        const skipIdx = (failedIdx + 1) % provinces.length;
+        return finish(result, {
+          shardIndex: skipIdx, round: startRound + (skipIdx === 0 ? 1 : 0), wrapped: skipIdx === 0,
+          skipped: true, skippedKey: failKey, totalShards: provinces.length,
+        });
+      }
+      return finish(result, { shardIndex: failedIdx, round: startRound, wrapped: false, stuckKey: failKey, stuckCount: count, totalShards: provinces.length });
+    }
+    const completedAll = maxProvinces <= 0 || perRun >= provinces.length;
+    if (completedAll) return finish(result, { shardIndex: 0, round: startRound + 1, wrapped: true, totalShards: provinces.length });
+    const nextIdx = (startIdx + perRun) % Math.max(1, provinces.length);
+    wrapped = nextIdx <= startIdx;
+    return finish(result, { shardIndex: nextIdx, round: startRound + (wrapped ? 1 : 0), wrapped, totalShards: provinces.length });
   }
   let box = bbox;
   if (!box) {
@@ -178,8 +245,48 @@ export async function collectOsm({
     log(`OSM 定位：${geo.displayName} → bbox ${geo.south},${geo.west},${geo.north},${geo.east}`);
     box = { south: geo.south, west: geo.west, north: geo.north, east: geo.east };
   }
-  const query = buildOverpassQuery(box, limit * 2);
-  const data = await queryOverpass(query, { fetchImpl, log, timeoutMs: 40000 });
-  const obs = parseOsmElements(data.elements || [], { city, province, now });
-  return obs.slice(0, limit);
+  // 城市/自定义边界框：切成 3×3 片区，一次把所有片区跑完（= 全城全量）；maxTiles>0 时才按轮次截断
+    const tiles = splitBboxTiles(box);
+    const startTile = tiles.length ? Math.min(Math.max(0, Math.floor(Number(cp.tileIndex) || 0)), tiles.length - 1) : 0;
+    const perRun = maxTiles > 0 ? Math.min(maxTiles, tiles.length) : tiles.length;
+    const out = [];
+    const seen = new Set();
+    let done = 0;
+    let failedTile = -1;
+    for (let k = 0; k < perRun; k++) {
+      const idx = (startTile + k) % tiles.length;
+      try {
+        if (k > 0 && shardDelayMs > 0) await sleep(shardDelayMs);
+        const q = buildOverpassQuery(tiles[idx], limit > 0 ? limit * 2 : 0);
+        const data = await queryOverpass(q, { fetchImpl, log });
+        const part = parseOsmElements(data.elements || [], { city, province, now });
+        for (const o of part) {
+          if (seen.has(o.sourceItemId)) continue;
+          seen.add(o.sourceItemId);
+          out.push(o);
+        }
+        done++;
+        log(`OSM 片区 ${idx + 1}/${tiles.length}：${part.length} 条`);
+      } catch (e) {
+        if (failedTile < 0) failedTile = idx;
+        log(`OSM 片区失败 ${idx + 1}/${tiles.length}：${e.message}`);
+      }
+    }
+    const result = limit > 0 ? out.slice(0, limit) : out;
+    if (failedTile >= 0) {
+      const failKey = `tileIndex:${failedTile}:1`;
+      const count = (cp.stuckKey === failKey ? Number(cp.stuckCount) || 0 : 0) + 1;
+      if (count > 2) {
+        const skipIdx = (failedTile + 1) % tiles.length;
+        return finish(result, {
+          tileIndex: skipIdx, round: startRound + (skipIdx === 0 ? 1 : 0), wrapped: skipIdx === 0,
+          skipped: true, skippedKey: failKey, totalTiles: tiles.length,
+        });
+      }
+      return finish(result, { tileIndex: failedTile, round: startRound, wrapped: false, stuckKey: failKey, stuckCount: count, totalTiles: tiles.length });
+    }
+    if (perRun >= tiles.length) return finish(result, { tileIndex: 0, round: startRound + 1, wrapped: true, totalTiles: tiles.length });
+  const nextTile = (startTile + perRun) % tiles.length;
+  const wrapped = nextTile <= startTile;
+  return finish(result, { tileIndex: nextTile, round: startRound + (wrapped ? 1 : 0), wrapped, totalTiles: tiles.length });
 }

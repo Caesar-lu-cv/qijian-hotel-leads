@@ -1,0 +1,4 @@
+{
+  "liveDataAuthorized": false,
+  "note": "未配置授权数据源；当前发布包只提供离线导入、落盘、续跑与导出。"
+}

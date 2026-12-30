@@ -3,35 +3,112 @@
 <title>栖见Hotel Leads</title><link rel="stylesheet" href="../node_modules/element-plus/dist/index.css"><link rel="stylesheet" href="style.css"></head>
 <body><div id="app" v-cloak>
 <aside><h2><i>栖</i> 栖见Hotel Leads</h2><small>业务工作台</small>
-<button v-for="(n,i) in tabs" :class="{on:tab===i}" @click="tab=i"><b>{{['▦','◉','⚙'][i]}}</b>{{n}}</button>
-<footer>●　SQLite 本地数据库<br>桌面版　1.7.5</footer></aside>
+<button v-for="(n,i) in tabs" :class="{on:tab===i}" @click="tab=i"><b>{{['▦','✦','◉','⚙'][i]}}</b>{{n}}</button>
+<footer>●　SQLite 本地数据库<br>桌面版　{{appVersion}}</footer></aside>
 <main><header><div><small>工作台　 /　 {{tabs[tab]}}</small><h1>{{tabs[tab]}}</h1></div>
-<div><el-button v-if="tab===0" @click="phoneDialog=true" :disabled="active||!rows.length">补全电话</el-button><el-button @click="start('import')" :disabled="active">导入名单</el-button><el-button type="primary" @click="tab=1">＋ 新建采集</el-button></div></header>
+<div><el-button type="primary" @click="openAdd">＋ 新增线索</el-button><el-button v-if="tab===0" @click="phoneDialog=true" :disabled="active||!rows.length">补全电话</el-button><el-button @click="start('import')" :disabled="active">导入名单</el-button><el-button type="primary" @click="tab=2">＋ 新建采集</el-button></div></header>
 <section v-show="tab===0">
-<div class="cards"><article v-for="(n,i) in ['全部酒店','开业候选','有联系电话','待首次联系']" @click="filter=i" :class="{chosen:filter===i}">{{n}}<strong>{{groups[i].length}}</strong></article></div>
+<div class="panel"><strong>平台酒店线索</strong>　<el-button type="primary" plain @click="quickSource('boss')">BOSS 直聘</el-button><el-button type="primary" plain @click="quickSource('amap')">高德地图</el-button><el-button type="primary" plain @click="quickSource('fliggy')">飞猪酒店</el-button><el-button type="primary" plain @click="quickSource('dianping')">大众点评酒店</el-button><el-button type="primary" plain @click="quickSource('ctrip')">携程酒店</el-button><span class="muted">　点按钮直达对应渠道，一键采集</span></div>
+<div class="cards"><article v-for="(n,i) in ['全部酒店','开业候选','有联系电话','待首次联系','本次新增']" @click="i===4?tab=1:filter=i" :class="{chosen:i<4&&filter===i}">{{n}}<strong>{{groups[i].length}}</strong></article></div>
 <div class="panel"><div class="line"><h3>酒店线索</h3><el-input v-model="q" clearable placeholder="搜索酒店、城市、电话" style="width:240px"></el-input>
 <el-select v-model="stage" clearable placeholder="跟进状态" style="width:135px"><el-option v-for="s in stages" :label="s" :value="s"></el-option></el-select>
 <el-button @click="download" :disabled="!filtered.length">导出 {{selected.length||filtered.length}} 条</el-button></div>
-<el-table :data="filtered.slice((page-1)*12,page*12)" @selection-change="selected=$event" row-key="leadId">
+<p v-if="addFeedback" class="add-feedback" role="status">{{addFeedback}}</p>
+<el-table :row-class-name="leadRowClass" :data="filtered.slice((page-1)*12,page*12)" @selection-change="selected=$event" row-key="leadId">
 <el-table-column type="selection" width="42"></el-table-column>
 <el-table-column label="酒店 / 地址" min-width="196"><template #default="{row:r}"><strong>{{r.name}}</strong><div class="muted">{{r.city}} {{r.address}}</div></template></el-table-column>
 <el-table-column label="电话" min-width="126"><template #default="{row:r}">{{r.phones.join('、')||'—'}}</template></el-table-column>
-<el-table-column label="来源" width="94"><template #default="{row:r}">{{r.sources.map(x=>sources[x]||x).join('、')}}</template></el-table-column>
+<el-table-column label="来源" width="94"><template #default="{row:r}">{{r.sources.map(x=>x==='manual'?'手动新增':sources[x]||x).join('、')}}</template></el-table-column>
+<el-table-column label="数据标记" width="102"><template #default="{row:r}"><el-tag v-if="newIdSet.has(r.leadId)" type="success" size="small">本次新增</el-tag><el-tag v-else-if="(r.sources||[]).includes('manual')" type="info" size="small">手动新增</el-tag><span v-else class="muted">原有</span></template></el-table-column>
 <el-table-column label="开业判断" width="105"><template #default="{row:r}"><el-tag :type="r.openingCandidate?'success':'info'">{{r.openingCandidate?'开业候选':r.openingStatus==='upcoming'?'筹备中':'待核实'}}</el-tag></template></el-table-column>
 <el-table-column prop="stage" label="跟进状态" width="92"></el-table-column>
 <el-table-column width="72"><template #default="{row:r}"><el-button link type="primary" @click="phone='';edit={...r};visible=true">跟进 ›</el-button></template></el-table-column>
 <template #empty><div class="empty">{{rows.length?'没有符合筛选条件的酒店':'从第一份酒店名单开始'}}<br><el-button v-if="!rows.length" @click="start('sample')" :disabled="active">导入 4 条示例到本地库</el-button><el-button v-else @click="q=stage='';filter=0">清空条件</el-button></div></template>
 </el-table><el-pagination v-model:current-page="page" :total="filtered.length" :page-size="12" layout="prev,pager,next"></el-pagination></div></section>
-<section v-if="tab===1"><div class="panel"><h3>采集范围</h3><div class="line">
+<section v-show="tab===1">
+<div class="panel"><div class="line"><h3>新增数据</h3>
+<el-select v-model="newRunId" @change="pickRun" placeholder="选择检索轮次" style="width:400px">
+<el-option v-for="r in newRuns" :key="r.runId" :value="r.runId" :label="runLabel(r)"></el-option>
+</el-select>
+<el-button @click="loadNewData(newRunId)">刷新</el-button>
+<el-button type="primary" @click="exportNew" :disabled="!newSelected.length&&!newData.rows.length">导出新增数据 {{newSelected.length||newData.rows.length}} 条</el-button>
+</div>
+<p>每次检索结果都会与检索前的本地数据比对，只有本次新出现的酒店进入本栏。新增按门店计算：同城同品牌不同分店分别计入；括号、连锁等写法差异归为同一门店；名单只填省、城市留空的记录会在后续检索时按省份回退匹配；只写品牌名的记录不合并全城分店。基线轮次不参与比对，原有数据保持不变。刚跑完的轮次会自动显示本轮结果（新增 0 条或失败也会明确显示 0 条）；重新打开软件或没有刚完成的轮次时，默认显示最近一次有新增的成功检索轮次；可在上方切换其他历史轮次。</p>
+<p v-if="newData.run" class="add-feedback" role="status">当前轮次：{{new Date(newData.run.startedAt).toLocaleString()}} · {{sources[newData.run.source]||newData.run.source}} {{newData.run.city}} · {{({finished:"完成",failed:"失败",partial:"部分失败",running:"运行中",stopped:"已停止"})[newData.run.status]||newData.run.status}}　本次新增 <strong>{{newData.rows.length}}</strong> 条（观察 {{newData.run.unique||newData.run.scraped||0}} 条，已存在不计入）</p>
+<p v-else class="muted">还没有检索记录，先在「采集中心」新建一次采集或导入名单。</p>
+</div>
+<div class="panel" v-if="newData.run"><div class="line"><h3>本次检索新增酒店</h3><el-button @click="tab=0">查看全部线索</el-button></div>
+<el-table :row-class-name="leadRowClass" :data="newData.rows" @selection-change="newSelected=$event" row-key="leadId">
+<el-table-column type="selection" width="42"></el-table-column>
+<el-table-column label="酒店 / 地址" min-width="196"><template #default="{row:r}"><strong>{{r.name}}</strong><div class="muted">{{r.city}} {{r.address}}</div></template></el-table-column>
+<el-table-column label="电话" min-width="126"><template #default="{row:r}">{{r.phones.join('、')||'—'}}</template></el-table-column>
+<el-table-column label="来源" width="94"><template #default="{row:r}">{{r.sources.map(x=>x==='manual'?'手动新增':sources[x]||x).join('、')}}</template></el-table-column>
+<el-table-column label="开业判断" width="105"><template #default="{row:r}"><el-tag :type="r.openingCandidate?'success':'info'">{{r.openingCandidate?'开业候选':r.openingStatus==='upcoming'?'筹备中':'待核实'}}</el-tag></template></el-table-column>
+<el-table-column label="首次发现" width="150"><template #default="{row:r}">{{r.firstSeenAt?new Date(r.firstSeenAt).toLocaleString():'—'}}</template></el-table-column>
+<el-table-column prop="stage" label="跟进状态" width="92"></el-table-column>
+<el-table-column width="72"><template #default="{row:r}"><el-button link type="primary" @click="phone='';edit={...r};visible=true">跟进 ›</el-button></template></el-table-column>
+<template #empty><div class="empty">本轮检索没有新增酒店，库内已有数据保持不变。<br>可在上方切换其他检索轮次查看，或到采集中心重新检索。</div></template>
+</el-table></div></section>
+<section v-if="tab===2"><div class="panel"><h3>采集范围</h3><div class="line">
 <el-select v-model="source"><el-option v-for="(v,k) in sources" :value="k" :label="v"></el-option></el-select>
 <el-input :disabled="rotate" placeholder="省份" v-model="cfg.defaultProvince"></el-input><el-input :disabled="rotate" placeholder="城市" v-model="cfg.defaultCity"></el-input>
 <el-select v-model="minutes"><el-option v-for="m in [0,30,60,120,360]" :label="m?'每 '+m+' 分钟':'仅一次'" :value="m"></el-option></el-select>
 <el-button type="primary" @click="start(source)" :disabled="active">开始</el-button><el-button @click="call('stop')" :disabled="!active">停止</el-button></div>
-<div class="line" v-if="source!=='import'"><el-switch v-model="rotate" active-text="城市轮换" style="min-width:135px;white-space:nowrap"></el-switch><el-input v-if="rotate" v-model="cfg.queue" placeholder="河南:郑州，四川:成都，重庆:重庆"></el-input></div><p>单次轮换每城一次，间隔 5 秒。定时模式每个间隔切换一城，关窗结束。城市列表可在设置中保存。</p></div>
+<div class="line" v-if="source!=='import'"><el-switch v-model="rotate" active-text="城市轮换" style="min-width:135px;white-space:nowrap"></el-switch><el-input v-if="rotate" v-model="cfg.queue" placeholder="河南:郑州，四川:成都，重庆:重庆"></el-input></div>
+<p>单次轮换每城一次，间隔 5 秒。定时模式每个间隔切换一城，关窗结束。城市列表与当前地区会在点「开始」时自动保存。</p></div>
+<div class="panel status-card"><div class="line"><h3>当前渠道状态</h3><el-tag :type="channelState.type" size="small">{{channelState.label}}</el-tag></div>
+<p>{{channelState.detail}}</p><p class="muted">下一步：{{channelState.next}}</p>
+<p v-if="lastFailAdvice" class="add-feedback" role="alert">上次失败：{{lastFailAdvice}}</p></div>
+<div v-if="platformGuide.isPlatform(source)" class="panel">
+<h3>{{sources[source]}}：三步开始</h3>
+<ol class="steps"><li>点「打开官网登录」，在弹出的浏览器里完成登录和验证。</li><li>回到面板点「我已登录完成」，登录态会自动保存。</li><li>选好城市后点「开始」；也可直接点「登录并开始采集」，登录后自动开跑。</li></ol>
+<template v-if="source==='ctrip'">
+<p>登录窗口会打开携程官方登录页（passport.ctrip.com/user/login），用手机号验证码或携程 App 扫码登录都行；登录后回到面板点「我已登录完成」，登录态只保存在本机，后续采集会自动复用。</p>
+<p class="muted">携程按所选省份/城市自动确定采集范围，不用填列表网址。若采集时携程要求重新登录或验证，上方状态卡会显示「需要验证」，点「打开官网登录」重新登录一次即可。</p>
+</template>
+<template v-else>
+<p v-if="source==='dianping'">列表网址可以留空：系统会按所选城市自动搜索酒店（如 郑州 → dianping.com/search/keyword/160/0_酒店），不再走会跳客户端下载页的旧城市页。要采指定页面时再粘贴自己的网址。</p>
+<p v-else>列表网址可以留空：会按所选城市自动使用飞猪酒店列表页采集（如 郑州 → hotel.fliggy.com/hotel_list3.htm?city=410100），登录窗口也会直接打开所选城市的酒店列表页；也可粘贴自己的官方 HTTPS 酒店列表网址。</p>
+<el-input v-model="cfg[source+'Url']" :placeholder="source==='dianping'?'留空自动按城市生成；也可粘贴官方 HTTPS 酒店列表网址':'留空自动按城市生成飞猪酒店列表页；也可粘贴官方 HTTPS 酒店列表网址'"></el-input>
+<p class="muted">多城市轮换时，自己粘贴的网址需包含 {city} 占位符；大众点评留空会自动按每个城市生成。</p>
+<p v-if="source==='fliggy'" class="muted">采集时登录态被风控会自动切到飞猪公开酒店列表继续，并保留已抓取的数据；仍被拦截会显示部分失败，可稍等几分钟再点「开始」继续。</p>
+<p v-if="source==='dianping'" class="muted">登录窗口会打开大众点评官方 PC 登录页（account.dianping.com/pclogin，可 App 扫码或账号登录）；登录后回到面板点「我已登录完成」，未检测到 dper 登录 Cookie 会提示重新登录。</p>
+</template>
+<p>当前 {{sources[source]}} 登录态：{{platformGuide.loginLabel(source,cfg)}}</p>
+<div class="line"><el-button type="primary" @click="siteLogin(true)" :disabled="active">登录并开始采集</el-button><el-button @click="siteLogin(false)" :disabled="active">打开官网登录</el-button></div>
+<hr>
+<p>已有名单也可以直接导入（CSV / JSON / JSONL）：点下方按钮选文件即可，首行用 name,city,province,address,phone。</p>
+<el-button @click="start('import')" :disabled="active">导入已有名单</el-button><el-button @click="tab=0">查看线索总览</el-button>
+<p class="muted">结果见下方日志和最近轮次，完成后在线索总览查看。新增 0 条可能为重复记录，观察 0 条表示未识别酒店。登录或验证码请在官网完成后再回到这里。</p>
+</div>
+<div v-if="source==='boss'" class="panel"><h3>BOSS 直聘：扫码登录后自动采集</h3>
+<ol class="steps"><li>点「打开 BOSS 登录窗口」，在弹出的浏览器里用手机扫码登录。</li><li>登录后回到面板点「我已登录完成」，登录态会自动保存。</li><li>选好城市后点「开始」；也可直接点「登录并开始采集」，登录后自动开跑。</li></ol>
+<p>搜索关键词　<el-input v-model="cfg.bossQuery" placeholder="默认：酒店（可改成 民宿、前台 等）" style="width:280px"></el-input></p>
+<p>当前 BOSS 直聘登录态：{{platformGuide.loginLabel('boss',cfg)}}。采集时遇到平台安全校验（code=37）会自动刷新登录态/安全令牌并继续；若仍被拦截，已抓取的页面会保留入库并标为「部分失败」，可稍等几分钟重试或重新扫码登录。</p>
+<div class="line"><el-button type="primary" @click="siteLogin(true)" :disabled="active">登录并开始采集</el-button><el-button @click="siteLogin(false)" :disabled="active">打开 BOSS 登录窗口</el-button></div></div>
+<div v-if="source==='amap'" class="panel"><h3>高德地图 Key</h3>
+<ol class="steps"><li>点「去申请高德 Key」，登录高德开放平台，进入「应用管理 → 我的应用 → 创建新应用」。</li><li>在该应用下点「添加 Key」，服务平台选「Web服务」，复制生成的 Key。</li><li>粘贴到下方，点「测试 Key」确认可用后直接点「开始」。</li></ol>
+<p>当前状态：<el-tag :type="cfg.hasKey?'success':'info'" size="small">{{cfg.hasKey?'已配置':'未配置'}}</el-tag>　<span class="muted">Key 保存在本机用户数据目录，不会上传</span></p>
+<el-input v-model="cfg.amapKey" type="password" placeholder="粘贴高德 Web 服务 Key（已配置可留空保留）"></el-input>
+<div class="line"><el-button @click="call('site',{source:'amapkey'})">去申请高德 Key</el-button><el-button type="primary" :loading="amapTesting" @click="testAmap">测试 Key</el-button></div>
+<p v-if="amapResult" class="add-feedback" role="status">{{amapResult}}</p></div>
+<div v-if="source==='news'" class="panel"><h3>新闻线索说明</h3><p>新闻源通过公开新闻搜索最近 180 天的酒店开业、试营业、筹备线索；当期相关新闻较少时可能返回 0 条，轮次仍会正常记录。</p><p class="muted">下一步：选好省份城市，点上方「开始」，无需登录或 Key。</p></div>
+<div v-if="source==='osm'" class="panel"><h3>OSM 说明</h3><p>OSM 通过公开地图数据定位所选城市并检索酒店、民宿、公寓等住宿设施；数据完整度取决于 OSM 收录情况，部分酒店可能没有电话。</p><p class="muted">下一步：选好省份城市，点上方「开始」，无需登录或 Key。</p></div>
+<div v-if="source==='import'" class="panel"><h3>本地导入说明</h3><p>点开始选择 CSV / JSON / JSONL 名单文件；CSV 首行使用 name,city,province,address,phone，name 填酒店名并建议填写城市。</p><p class="muted">下一步：点上方「开始」后在弹窗里选择名单文件，无需登录或 Key。</p></div>
 <div class="panel"><h3>任务日志　<el-tag>{{state.busy?'运行中':state.next?'下次 '+new Date(state.next).toLocaleTimeString():'空闲'}}</el-tag></h3><div v-if="state.summary"><strong>{{state.place}}</strong>　{{state.summary}}</div><pre>{{state.log||'等待启动任务…'}}</pre>
-<h3>最近轮次</h3><p v-for="r in runs">{{new Date(r.startedAt).toLocaleString()}}　 {{sources[r.source]||r.source}}　 {{r.city}}　{{({finished:"完成",failed:"失败",partial:"部分失败",running:"运行中"})[r.status]||r.status}}　新增 {{r.created??"—"}}</p></div></section>
-<section v-if="tab===2" class="panel"><h3>默认地区与渠道</h3><el-form label-width="125px" style="max-width:640px"><el-form-item v-for="(v,k) in fields" :label="v"><el-input v-model="cfg[k]" :type="['amapKey','baiduAk'].includes(k)?'password':'text'" :placeholder="(k==='amapKey'&&cfg.hasKey||k==='baiduAk'&&cfg.hasAk)?'已配置，留空保留':''"></el-input></el-form-item></el-form>
+<h3>最近轮次</h3><p v-for="r in runs">{{new Date(r.startedAt).toLocaleString()}}　 {{sources[r.source]||r.source}}　 {{r.city}}　{{({finished:"完成",failed:"失败",partial:"部分失败",running:"运行中",stopped:"已停止"})[r.status]||r.status}}　新增 {{r.created??"—"}}</p></div></section>
+<section v-if="tab===3" class="panel"><h3>默认地区与渠道</h3><el-form label-width="125px" style="max-width:640px"><el-form-item v-for="(v,k) in fields" :label="v"><el-input v-model="cfg[k]" :type="['amapKey','baiduAk'].includes(k)?'password':'text'" :placeholder="(k==='amapKey'&&cfg.hasKey||k==='baiduAk'&&cfg.hasAk)?'已配置，留空保留':''"></el-input></el-form-item></el-form>
 <p>密钥保存在当前用户数据目录的明文 leads.json 中。请勿分享数据目录。</p><el-button type="primary" @click="settings">保存设置</el-button><el-button @click="call('open')">打开数据目录</el-button><p>{{state.dir}}</p></section>
 </main>
+<el-dialog v-model="addVisible" title="新增酒店线索" width="560px" :close-on-click-modal="false" :close-on-press-escape="!adding" :show-close="!adding">
+<form class="add-lead-form" @submit.prevent="addLead">
+<p>手动录入酒店线索，名称与城市必填；重复酒店不会重复入库，保存后自动定位到列表中的记录。</p>
+<label>酒店名称 <span>*</span><input v-model="newLead.name" required maxlength="120" placeholder="请输入酒店名称" :disabled="adding"></label>
+<div class="add-place"><label>省份<input v-model="newLead.province" maxlength="40" placeholder="选填，如 河南" :disabled="adding"></label><label>城市 <span>*</span><input v-model="newLead.city" required maxlength="40" placeholder="必填，如 郑州" :disabled="adding"></label></div>
+<label>详细地址<input v-model="newLead.address" maxlength="300" placeholder="选填，街道门牌" :disabled="adding"></label>
+<label>联系电话<input v-model="newLead.phone" maxlength="200" placeholder="手机或含区号座机，多个用逗号分隔" :disabled="adding"></label>
+<label>备注<textarea v-model="newLead.notes" maxlength="2000" rows="3" placeholder="选填，补充说明" :disabled="adding"></textarea></label>
+<div class="add-actions"><button type="button" @click="addVisible=false" :disabled="adding">取消</button><button type="submit" class="add-submit" :disabled="adding">{{adding?'保存中…':'保存线索'}}</button></div>
+</form></el-dialog>
 <el-dialog v-model="phoneDialog" width="530px" title="补全酒店电话"><p>优先处理勾选记录，否则处理筛选结果。保留已有号码。</p><p>本地从原始电话字段恢复，也会核对随附的郑州十家酒店官网目录。地图查询需先在设置中保存密钥，每次最多 20 家。</p><el-button type="primary" :loading="checking" @click="restore(false)">本地补全</el-button><el-button :disabled="checking" @click="restore(true)">查询高德 / 百度</el-button><p>{{result}}</p></el-dialog><el-dialog v-model="visible" title="客户跟进" width="485px"><h3>{{edit.name}}</h3><p>{{edit.address}}　{{edit.phones?.join('、')}}</p><p>电话来源　{{edit.contact?.origin|| (edit.phones?.length?"采集或导入":"未找到")}}</p><p style="overflow-wrap:anywhere">{{edit.contact?.url}}</p><div class="line"><el-input placeholder="含区号的座机或手机" v-model="phone"></el-input><el-button @click="manual" :disabled="!phone">保存电话</el-button></div><p>开业依据　{{edit.openingEvidence||'暂无'}}</p><el-radio-group v-model="edit.stage"><el-radio-button v-for="s in stages" :value="s">{{s}}</el-radio-button></el-radio-group><br><br><el-input type="textarea" :rows="5" v-model="edit.memo" placeholder="记录沟通结果和下次回访计划"></el-input><template #footer><el-button type="primary" @click="save">保存跟进</el-button></template></el-dialog>
-</div><script src="../node_modules/vue/dist/vue.global.prod.js"></script><script src="../node_modules/element-plus/dist/index.full.min.js"></script><script src="app.js"></script></body></html>
+</div><script src="../node_modules/vue/dist/vue.global.prod.js"></script><script src="../node_modules/element-plus/dist/index.full.min.js"></script><script src="platform-guide.js"></script><script src="app.js"></script></body></html>

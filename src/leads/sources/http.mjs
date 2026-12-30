@@ -27,6 +27,13 @@ export function cookieHeader(cookie) {
   return s.replace(/^cookie:\s*/i, '');
 }
 
+const SOURCE_NAMES = {
+  boss: 'BOSS 直聘', fliggy: '飞猪', dianping: '大众点评', news: '新闻', osm: 'OSM', amap: '高德', ctrip: '携程',
+};
+export function sourceDisplayName(source) {
+  return SOURCE_NAMES[String(source || '').toLowerCase()] || String(source || '来源');
+}
+
 export function looksLikeLoginWall({ url = '', status = 0, text = '' } = {}) {
   const u = String(url).toLowerCase();
   const t = String(text).slice(0, 12000);
@@ -35,7 +42,10 @@ export function looksLikeLoginWall({ url = '', status = 0, text = '' } = {}) {
       !/hotels?\/(list|search|city)/.test(u)) {
     return { wall: true, kind: 'login', reason: '跳转到登录/验证页面' };
   }
-  if (/(请登录|登录后查看|扫码登录|手机号登录|账号登录|请先登录|安全验证|滑块验证|人机验证|验证码|访问受限|访问异常|环境存在异常)/.test(t)) {
+  if (/app-m-user-growth|noshop|download\/|\/app\/app-/.test(u)) {
+    return { wall: true, kind: 'blocked', reason: '页面被重定向到下载页或异常页面' };
+  }
+  if (/(请登录|登录后查看|扫码登录|手机号登录|账号登录|请先登录|安全验证|滑块验证|人机验证|验证码|访问受限|访问异常|环境存在异常|客户端官方下载|扫码下载|下载客户端|APP最新版|打开APP查看)/.test(t)) {
     return { wall: true, kind: 'captcha', reason: '页面要求登录或验证' };
   }
   return { wall: false, kind: '', reason: '' };
@@ -44,16 +54,17 @@ export function looksLikeLoginWall({ url = '', status = 0, text = '' } = {}) {
 export function assertNotWall({ url = '', status = 200, text = '', source = '来源' } = {}) {
   const hit = looksLikeLoginWall({ url, status, text });
   if (hit.wall) {
+    const env = source === 'boss' ? 'BOSS_COOKIE' : source === 'fliggy' ? 'FLIGGY_COOKIE' : source === 'dianping' ? 'DIANPING_COOKIE' : 'COOKIE';
     throw new SourceAuthError(
-      `${source} ${hit.reason}（${text ? String(text).slice(0, 120).replace(/\s+/g, ' ') : 'HTTP ' + status}）；` +
-      `目标页面被限流或要求验证，请稍后重试，或改用本地导入（--source import）`,
+      `${sourceDisplayName(source)} ${hit.reason}（${text ? String(text).slice(0, 120).replace(/\s+/g, ' ') : 'HTTP ' + status}）；` +
+      `请在面板点「打开官网登录」完成人工登录后再试（命令行可配置 ${env}），或改用 --${source}-url 提供可访问的页面`,
       { code: hit.kind === 'captcha' ? 'CAPTCHA_REQUIRED' : 'AUTH_REQUIRED', status, url },
     );
   }
 }
 
 export async function fetchText(url, {
-  fetchImpl = fetch, cookie = '', headers = {}, timeoutMs = 20000, source = '来源',
+  fetchImpl = fetch, cookie = '', headers = {}, timeoutMs = 0, source = '来源', wallCheck = true,
 } = {}) {
   const h = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
@@ -63,18 +74,33 @@ export async function fetchText(url, {
   };
   const c = cookieHeader(cookie);
   if (c) h.Cookie = c;
-  const r = await fetchImpl(url, { headers: h, signal: AbortSignal.timeout(timeoutMs), redirect: 'follow' });
+  let r;
+  try {
+    const init = { headers: h, redirect: 'follow' };
+    if (timeoutMs > 0) init.signal = AbortSignal.timeout(timeoutMs);
+    r = await fetchImpl(url, init);
+  } catch (e) {
+    const msg = String((e && e.message) || e || '');
+    if ((e && (e.name === 'TimeoutError' || e.name === 'AbortError')) || /aborted|timeout|timed out/i.test(msg)) {
+      const limit = timeoutMs > 0 ? `（${Math.round(timeoutMs / 1000)} 秒）` : '';
+      throw new Error(`${sourceDisplayName(source)} 请求超时${limit}，请检查网络/代理或稍后重试`);
+    }
+    throw e;
+  }
   const text = await r.text();
-  assertNotWall({ url: r.url || url, status: r.status, text, source });
+  if (wallCheck !== false) assertNotWall({ url: r.url || url, status: r.status, text, source });
   if (!r.ok) {
     throw new Error(`${source} HTTP ${r.status}：${text.slice(0, 120).replace(/\s+/g, ' ')}`);
   }
-  return { text, status: r.status, url: r.url || url };
+  const setCookies = typeof r.headers?.getSetCookie === 'function' ? r.headers.getSetCookie() : [];
+  return { text, status: r.status, url: r.url || url, setCookies };
 }
 
 export async function fetchJson(url, opts = {}) {
-  const res = await fetchText(url, { ...opts, headers: { Accept: 'application/json,text/plain,*/*', ...(opts.headers || {}) } });
+  const wallCheck = opts.wallCheck !== false;
+  const res = await fetchText(url, { ...opts, wallCheck, headers: { Accept: 'application/json,text/plain,*/*', ...(opts.headers || {}) } });
   try { return { ...res, json: JSON.parse(res.text) }; } catch (e) {
+    if (!wallCheck) assertNotWall({ url: res.url || url, status: res.status, text: res.text, source: opts.source || '来源' });
     throw new Error(`${opts.source || '来源'} 返回非 JSON 内容：${e.message}`);
   }
 }

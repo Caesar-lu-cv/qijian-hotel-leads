@@ -34,7 +34,7 @@ export async function notifyRun({
   retries = 2, retryDelayMs = 800, sleepImpl = (ms) => new Promise((r) => setTimeout(r, ms)),
 } = {}) {
   const payload = buildNotification({ runId, source, stats, leads, files, now });
-  const runCreated = await store.listLeads({ limit: 5000, runId });
+  const runCreated = await store.listLeads({ runId });
   payload.newLeads = runCreated.filter((l) => l.firstRunId === runId)
     .filter((l) => Number(l.isNew) === 1)
     .map((l) => ({

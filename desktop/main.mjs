@@ -8,6 +8,7 @@ else app.whenReady().then(async()=>{
  app.on('second-instance',()=>{win.restore();win.focus()})
  const pick=async(properties,filters)=>(await dialog.showOpenDialog(win,{properties,filters})).filePaths[0]
  const api=await service(path.join(app.getPath('userData'),'data'),{
+  version:app.getVersion(),
   site:url=>shell.openExternal(url),pick:()=>pick(['openFile'],[{name:'酒店名单',extensions:['csv','json','jsonl']}]),
   folder:()=>pick(['openDirectory','createDirectory']),show:p=>shell.showItemInFolder(p),open:p=>shell.openPath(p)
  })

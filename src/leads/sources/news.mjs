@@ -1,6 +1,7 @@
 import {
   cleanText, idOf, extractPhones, extractHotelName, detectOpeningEvidence, stripHtml,
 } from '../normalize.mjs';
+import { attachCursor, CURSOR_VERSION } from '../cursor.mjs';
 
 export function decodeXml(s) {
   let out = String(s || '');
@@ -49,10 +50,16 @@ export function buildNewsQueries({ city = '', province = '', queries = null } = 
     return arr.map((x) => cleanText(x)).filter(Boolean);
   }
   const place = cleanText(city || province || '全国');
+  // 默认查询词轮换（每轮查 1 个，查完一圈回绕）：前 3 个是酒店开业阶段，后面扩展住宿类型，避免很快回到同一批
   return [
     `${place} 酒店 新开业`,
     `${place} 酒店 试营业`,
     `${place} 酒店 开业筹备`,
+    `${place} 酒店 开业`,
+    `${place} 民宿 开业`,
+    `${place} 公寓 开业`,
+    `${place} 宾馆 开业`,
+    `${place} 客栈 开业`,
   ];
 }
 
@@ -94,13 +101,26 @@ export function newsItemsToObservations(items, { city = '', province = '', now =
 }
 
 export async function collectNews({
-  city = '', province = '', queries = null, pages = 1, limit = 60,
+  city = '', province = '', queries = null, pages = 1, limit = 0,
   fetchImpl = fetch, now = new Date(), log = () => {},
+  cursor = null, maxQueries = 0,
 } = {}) {
   const qs = buildNewsQueries({ city, province, queries });
   const all = [], failures = [];
   let successful=0;
-  for (const q of qs) {
+  // 续爬游标：queryIndex = 本轮从第几个查询词开始（Google News RSS 无翻页，靠查询词轮换推进）；
+  // maxQueries=0（默认）一次把全部查询词跑完；>0 才会截断，下次从下一个查询词继续
+  const cp = cursor && typeof cursor === 'object' ? cursor : {};
+  const startIdx = qs.length ? Math.min(Math.max(0, Math.floor(Number(cp.queryIndex) || 0)), qs.length - 1) : 0;
+  const startRound = Math.max(1, Math.floor(Number(cp.round) || 1));
+  const loopCount = maxQueries > 0 ? Math.min(maxQueries, qs.length) : qs.length;
+  let failedIdx = -1;
+  let failedKey = '';
+  let stoppedEarly = false;
+  let processed = 0;
+  for (let qi = 0; qi < loopCount; qi++) {
+    const idx = (startIdx + qi) % qs.length;
+    const q = qs[idx];
     for (let page = 0; page < Math.max(1, pages); page++) {
       // Google News RSS（Bing 的 RSS 入口已重定向到首页，不可用于程序化采集）。
       const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans`;
@@ -108,7 +128,6 @@ export async function collectNews({
       try {
         const r = await fetchImpl(url, {
           headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) HotelLeadCollector/1.1' },
-          signal: AbortSignal.timeout(20000),
         });
         if (!r.ok) throw Error("HTTP "+r.status);
         xml = await r.text();
@@ -116,6 +135,7 @@ export async function collectNews({
           successful++;
       } catch (e) {
           failures.push(e.message);
+          if (failedIdx < 0) { failedIdx = idx; failedKey = `queryIndex:${idx}:${page + 1}`; }
         log(`新闻源请求失败（${q}）：${e.message}`);
         continue;
       }
@@ -123,9 +143,10 @@ export async function collectNews({
       const obs = newsItemsToObservations(items, { city, province, now });
       log(`新闻查询「${q}」第 ${page + 1} 页：抓取 ${items.length} 条，开业相关 ${obs.length} 条`);
       all.push(...obs);
-      if (all.length >= limit) break;
+      if (limit > 0 && all.length >= limit) { stoppedEarly = true; break; }
     }
-    if (all.length >= limit) break;
+    processed += 1;
+    if (stoppedEarly) break;
   }
   if(!successful && failures.length)throw Error("新闻请求全部失败，"+failures[0]);
   const seen = new Set();
@@ -134,8 +155,29 @@ export async function collectNews({
     if (seen.has(o.sourceItemId)) continue;
     seen.add(o.sourceItemId);
     unique.push(o);
-    if (unique.length >= limit) break;
+    if (limit > 0 && unique.length >= limit) break;
   }
   if(failures.length)unique.partialFailure=failures.length+" 个新闻请求失败，"+failures[0];
+  // 游标：有失败 → 下次从失败的查询词重试（同一查询词连续失败超过 2 次则跳过它）；
+  // 否则推进到本轮之后的那个查询词（查完一圈回绕并从下一轮开始）
+  const nowIso = new Date().toISOString();
+  const base = { version: CURSOR_VERSION, totalQueries: qs.length, updatedAt: nowIso };
+  let nextCursor;
+  if (failedIdx >= 0) {
+    const count = (cp.stuckKey === failedKey ? Number(cp.stuckCount) || 0 : 0) + 1;
+    if (count > 2) {
+      const skipIdx = qs.length ? (failedIdx + 1) % qs.length : 0;
+      const skipRound = startRound + (skipIdx === 0 && failedIdx === qs.length - 1 ? 1 : 0);
+      nextCursor = { ...base, queryIndex: skipIdx, round: skipRound, wrapped: skipIdx === 0, skipped: true, skippedKey: failedKey };
+    } else {
+      nextCursor = { ...base, queryIndex: failedIdx, round: startRound, wrapped: false, stuckKey: failedKey, stuckCount: count };
+    }
+  } else {
+    const used = processed || loopCount;
+    const wrapped = qs.length > 0 && startIdx + used >= qs.length;
+    const nextIdx = wrapped ? 0 : (qs.length ? (startIdx + used) % qs.length : 0);
+    nextCursor = { ...base, queryIndex: nextIdx, round: startRound + (wrapped ? 1 : 0), wrapped };
+  }
+  attachCursor(unique, nextCursor);
   return unique;
 }

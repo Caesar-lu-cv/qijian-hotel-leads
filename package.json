@@ -1,9 +1,9 @@
 {
   "name": "qijian-hotel-leads",
-  "version": "1.7.5",
+  "version": "1.8.20",
   "private": true,
   "type": "module",
-  "description": "栖见Hotel Leads —— 酒店线索发现与跟进管理桌面工具（Electron + Fastify + SQLite + Vue 3）：本地名单导入、OpenStreetMap / 新闻公开来源采集、增量去重、开业阶段判断、城市轮换、电话补全、跟进记录与 Excel/CSV 导出。",
+  "description": "栖见Hotel Leads —— 多渠道酒店线索增量发现、持久化与导出客户端（携程 / 高德 / BOSS / 飞猪 / 大众点评 / OSM / 新闻 / CSV-JSON，含开业阶段判定、全国分片、城市队列自动轮换、联系方式回查、后台监控、配置弹窗与浏览器登录助手）",
   "license": "MIT",
   "main": "desktop/main.mjs",
   "bin": {
@@ -50,10 +50,10 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "artifactName": "栖见Hotel Leads-Setup.exe"
+      "artifactName": "栖见Hotel Leads-${version}-Caesar-Setup.exe"
     },
     "directories": {
-      "output": "release"
+      "output": "release1820"
     },
     "compression": "store",
     "asarUnpack": [

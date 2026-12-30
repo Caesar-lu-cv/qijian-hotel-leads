@@ -71,9 +71,15 @@ CREATE TABLE IF NOT EXISTS run_leads (
   created_at TEXT NOT NULL,
   PRIMARY KEY (run_id, lead_id)
 );
+CREATE TABLE IF NOT EXISTS lead_keys (
+  lookup_key TEXT NOT NULL,
+  lead_id TEXT NOT NULL,
+  PRIMARY KEY (lookup_key, lead_id)
+);
 CREATE INDEX IF NOT EXISTS idx_leads_city ON leads(city);
 CREATE INDEX IF NOT EXISTS idx_leads_province ON leads(province);
 CREATE INDEX IF NOT EXISTS idx_leads_new ON leads(is_new);
 CREATE INDEX IF NOT EXISTS idx_leads_opening ON leads(opening_candidate);
 CREATE INDEX IF NOT EXISTS idx_observations_lead ON observations(lead_id);
 CREATE INDEX IF NOT EXISTS idx_observations_source ON observations(source);
+CREATE INDEX IF NOT EXISTS idx_lead_keys_lead ON lead_keys(lead_id);

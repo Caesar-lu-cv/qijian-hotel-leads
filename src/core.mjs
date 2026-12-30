@@ -5,7 +5,16 @@ import { fileURLToPath } from 'node:url';
 import { buildZip, buildStoreZip } from './zip.mjs';
 
 export const APP_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-export const VERSION = '1.1.0';
+// 运行时从 package.json 取版本号（不再写死）
+export const VERSION = (() => {
+  for (const p of [path.join(APP_ROOT, 'package.json'), path.join(APP_ROOT, '..', 'app.asar', 'package.json')]) {
+    try {
+      const v = JSON.parse(fs.readFileSync(p, 'utf8')).version;
+      if (v) return String(v);
+    } catch { /* 试下一个位置 */ }
+  }
+  return '0.0.0';
+})();
 export const SCHEMA_VERSION = 1;
 export const DEFAULT_UNIT_SIZE = 100;
 export const XLSX_MAX_DATA_ROWS = 1048575;

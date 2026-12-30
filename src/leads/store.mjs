@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {
-  cleanText, normalizeCity, normalizeProvince, normalizeNameKey, dedupeKey,
+  cleanText, normalizeCity, normalizeProvince, normalizeNameKey, dedupeKey, dedupeKeys,
   idOf, phonesFrom, extractPhones, uniqueStrings, detectOpeningEvidence, classifyOpening, todayIso,
 } from './normalize.mjs';
 
@@ -80,12 +80,23 @@ CREATE TABLE IF NOT EXISTS run_leads (
   created_at TEXT NOT NULL,
   PRIMARY KEY (run_id, lead_id)
 );
+CREATE TABLE IF NOT EXISTS lead_keys (
+  lookup_key TEXT NOT NULL,
+  lead_id TEXT NOT NULL,
+  PRIMARY KEY (lookup_key, lead_id)
+);
+CREATE TABLE IF NOT EXISTS source_cursors (
+  cursor_key TEXT PRIMARY KEY,
+  state_json TEXT NOT NULL DEFAULT '{}',
+  updated_at TEXT NOT NULL
+);
 CREATE INDEX IF NOT EXISTS idx_leads_city ON leads(city);
 CREATE INDEX IF NOT EXISTS idx_leads_province ON leads(province);
 CREATE INDEX IF NOT EXISTS idx_leads_new ON leads(is_new);
 CREATE INDEX IF NOT EXISTS idx_leads_opening ON leads(opening_candidate);
 CREATE INDEX IF NOT EXISTS idx_observations_lead ON observations(lead_id);
 CREATE INDEX IF NOT EXISTS idx_observations_source ON observations(source);
+CREATE INDEX IF NOT EXISTS idx_lead_keys_lead ON lead_keys(lead_id);
 `;
 
 export const POSTGRES_SCHEMA_SQL = SCHEMA_SQL;
@@ -165,9 +176,24 @@ class SqliteStore {
     this.db.exec(SCHEMA_SQL);
     const cols = this.db.prepare('PRAGMA table_info(leads)').all().map((c) => c.name);
     if (!cols.includes('opening_status')) this.db.exec("ALTER TABLE leads ADD COLUMN opening_status TEXT NOT NULL DEFAULT ''");
+    this.backfillLeadKeys();
   }
 
   q(sql, ...params) { return this.db.prepare(sql); }
+
+  /** 兼容旧库：为已有 leads 回填门店级规范化键（只新增 lead_keys 映射，不改动 leads/run_leads 原数据）。 */
+  backfillLeadKeys() {
+    const rows = this.q('SELECT lead_id,name,city,province FROM leads').all();
+    const ins = this.q('INSERT OR IGNORE INTO lead_keys (lookup_key,lead_id) VALUES (?,?)');
+    for (const r of rows) {
+      for (const k of dedupeKeys(r.name, r.city, r.province).slice(0, 1)) ins.run(k, r.lead_id);
+    }
+    // 旧库曾被品牌级 dedupe 折叠的分店名只存在于 observations 中，一并回填其门店级键，避免升级后首轮被误报新增
+    const obsRows = this.q("SELECT DISTINCT lead_id,name,city,province FROM observations WHERE lead_id<>''").all();
+    for (const r of obsRows) {
+      for (const k of dedupeKeys(r.name, r.city, r.province).slice(0, 1)) ins.run(k, r.lead_id);
+    }
+  }
 
   async startRun(run) {
     const r = {
@@ -187,8 +213,25 @@ class SqliteStore {
       .run(todayIso(), status, JSON.stringify(stats || {}), runId);
   }
 
+  async findLeadByKeys(keys) {
+    const list = [...new Set((keys || []).filter(Boolean))];
+    if (!list.length) return null;
+    const ph = list.map(() => '?').join(',');
+    let row = this.q(`SELECT * FROM leads WHERE dedupe_key IN (${ph}) ORDER BY first_seen_at ASC, lead_id ASC LIMIT 1`).get(...list);
+    if (!row) {
+      row = this.q(`SELECT l.* FROM leads l JOIN lead_keys k ON k.lead_id=l.lead_id
+        WHERE k.lookup_key IN (${ph}) ORDER BY l.first_seen_at ASC, l.lead_id ASC LIMIT 1`).get(...list);
+    }
+    return leadFromRow(row);
+  }
+
   async getLeadByDedupeKey(key) {
-    return leadFromRow(this.q('SELECT * FROM leads WHERE dedupe_key=?').get(key));
+    return this.findLeadByKeys([key]);
+  }
+
+  async addLeadKey(key, leadId) {
+    if (!key || !leadId) return;
+    this.q('INSERT OR IGNORE INTO lead_keys (lookup_key,lead_id) VALUES (?,?)').run(key, leadId);
   }
 
   async getLeadById(id) {
@@ -207,6 +250,7 @@ class SqliteStore {
       lead.firstRunId || '', lead.lastRunId || '', lead.firstSource || '', lead.seenCount || 1,
       lead.isNew ? 1 : 0, lead.openingCandidate ? 1 : 0, lead.isNewOpening ? 1 : 0,
       lead.status || '库内', lead.notes || '', lead.lat ?? null, lead.lng ?? null);
+    await this.addLeadKey(lead.dedupeKey, lead.leadId);
     return lead;
   }
 
@@ -259,8 +303,40 @@ class SqliteStore {
       runId, leadId, changeType, at);
   }
 
+  /** 渠道续爬游标：按 key 读取上次进度（首次运行返回 null）。 */
+  async getCursor(key) {
+    if (!key) return null;
+    const row = this.q('SELECT state_json FROM source_cursors WHERE cursor_key=?').get(String(key));
+    if (!row) return null;
+    const v = parseJson(row.state_json, null);
+    return v && typeof v === 'object' && !Array.isArray(v) ? v : null;
+  }
+
+  async setCursor(key, state, at = todayIso()) {
+    if (!key) return null;
+    const cur = state && typeof state === 'object' ? state : {};
+    this.q(`INSERT INTO source_cursors (cursor_key,state_json,updated_at) VALUES (?,?,?)
+            ON CONFLICT(cursor_key) DO UPDATE SET state_json=excluded.state_json, updated_at=excluded.updated_at`)
+      .run(String(key), JSON.stringify(cur), at);
+    return cur;
+  }
+
+  async listCursors() {
+    return this.q('SELECT cursor_key,state_json,updated_at FROM source_cursors ORDER BY cursor_key').all()
+      .map((r) => ({ key: r.cursor_key, state: parseJson(r.state_json, {}), updatedAt: r.updated_at }));
+  }
+
   async listRuns(limit = 20) {
-    return this.q('SELECT * FROM runs ORDER BY started_at DESC LIMIT ?').all(limit).map(runFromRow);
+    const n = Number(limit) || 0;
+    const rows = n > 0
+      ? this.q('SELECT * FROM runs ORDER BY started_at DESC LIMIT ?').all(n)
+      : this.q('SELECT * FROM runs ORDER BY started_at DESC').all();
+    return rows.map(runFromRow);
+  }
+
+  async getRun(runId) {
+    if (!runId) return null;
+    return runFromRow(this.q('SELECT * FROM runs WHERE run_id=?').get(runId));
   }
 
   _where(filters = {}) {
@@ -299,6 +375,12 @@ class SqliteStore {
       if (filters.offset) { q += ' OFFSET ?'; params.push(Number(filters.offset)); }
     }
     return this.q(q).all(...params).map(leadFromRow);
+  }
+
+  /** 检索比对：返回某次检索（run）相对检索前库内已有数据新出现的线索（run_leads.change_type='created'）。 */
+  async listRunNewLeads(runId, limit = 0) {
+    if (!runId) return [];
+    return this.listLeads({ runId, limit });
   }
 
   async getStats() {
@@ -342,6 +424,22 @@ class PgStore {
     this.pool = new this.Pool({ connectionString: this.connectionString, max: 3, idleTimeoutMillis: 5000, connectionTimeoutMillis: 8000 });
     await this.pool.query(POSTGRES_SCHEMA_SQL);
     await this.pool.query("ALTER TABLE leads ADD COLUMN IF NOT EXISTS opening_status TEXT NOT NULL DEFAULT ''");
+    await this.backfillLeadKeys();
+  }
+
+  async backfillLeadKeys() {
+    const r = await this.pool.query('SELECT lead_id,name,city,province FROM leads');
+    for (const row of r.rows) {
+      for (const k of dedupeKeys(row.name, row.city, row.province).slice(0, 1)) {
+        await this.pool.query('INSERT INTO lead_keys (lookup_key,lead_id) VALUES ($1,$2) ON CONFLICT DO NOTHING', [k, row.lead_id]);
+      }
+    }
+    const o = await this.pool.query("SELECT DISTINCT lead_id,name,city,province FROM observations WHERE lead_id<>''");
+    for (const row of o.rows) {
+      for (const k of dedupeKeys(row.name, row.city, row.province).slice(0, 1)) {
+        await this.pool.query('INSERT INTO lead_keys (lookup_key,lead_id) VALUES ($1,$2) ON CONFLICT DO NOTHING', [k, row.lead_id]);
+      }
+    }
   }
 
   async startRun(run) {
@@ -359,9 +457,25 @@ class PgStore {
       [todayIso(), status, JSON.stringify(stats || {}), runId]);
   }
 
-  async getLeadByDedupeKey(key) {
-    const r = await this.pool.query('SELECT * FROM leads WHERE dedupe_key=$1', [key]);
+  async findLeadByKeys(keys) {
+    const list = [...new Set((keys || []).filter(Boolean))];
+    if (!list.length) return null;
+    let r = await this.pool.query(`SELECT * FROM leads WHERE dedupe_key = ANY($1::text[])
+      ORDER BY first_seen_at ASC, lead_id ASC LIMIT 1`, [list]);
+    if (!r.rows.length) {
+      r = await this.pool.query(`SELECT l.* FROM leads l JOIN lead_keys k ON k.lead_id=l.lead_id
+        WHERE k.lookup_key = ANY($1::text[]) ORDER BY l.first_seen_at ASC, l.lead_id ASC LIMIT 1`, [list]);
+    }
     return leadFromRow(r.rows[0]);
+  }
+
+  async getLeadByDedupeKey(key) {
+    return this.findLeadByKeys([key]);
+  }
+
+  async addLeadKey(key, leadId) {
+    if (!key || !leadId) return;
+    await this.pool.query('INSERT INTO lead_keys (lookup_key,lead_id) VALUES ($1,$2) ON CONFLICT DO NOTHING', [key, leadId]);
   }
 
   async getLeadById(id) {
@@ -383,6 +497,7 @@ class PgStore {
       lead.isNew ? 1 : 0, lead.openingCandidate ? 1 : 0, lead.isNewOpening ? 1 : 0,
       lead.status || '库内', lead.notes || '', lead.lat ?? null, lead.lng ?? null,
     ]);
+    await this.addLeadKey(lead.dedupeKey, lead.leadId);
     return lead;
   }
 
@@ -439,9 +554,42 @@ class PgStore {
       [runId, leadId, changeType, at]);
   }
 
+  /** 渠道续爬游标：按 key 读取上次进度（首次运行返回 null）。 */
+  async getCursor(key) {
+    if (!key) return null;
+    const r = await this.pool.query('SELECT state_json FROM source_cursors WHERE cursor_key=$1', [String(key)]);
+    const row = r.rows[0];
+    if (!row) return null;
+    const v = parseJson(row.state_json, null);
+    return v && typeof v === 'object' && !Array.isArray(v) ? v : null;
+  }
+
+  async setCursor(key, state, at = todayIso()) {
+    if (!key) return null;
+    const cur = state && typeof state === 'object' ? state : {};
+    await this.pool.query(`INSERT INTO source_cursors (cursor_key,state_json,updated_at) VALUES ($1,$2,$3)
+      ON CONFLICT(cursor_key) DO UPDATE SET state_json=EXCLUDED.state_json, updated_at=EXCLUDED.updated_at`,
+      [String(key), JSON.stringify(cur), at]);
+    return cur;
+  }
+
+  async listCursors() {
+    const r = await this.pool.query('SELECT cursor_key,state_json,updated_at FROM source_cursors ORDER BY cursor_key');
+    return r.rows.map((row) => ({ key: row.cursor_key, state: parseJson(row.state_json, {}), updatedAt: row.updated_at }));
+  }
+
   async listRuns(limit = 20) {
-    const r = await this.pool.query('SELECT * FROM runs ORDER BY started_at DESC LIMIT $1', [limit]);
+    const n = Number(limit) || 0;
+    const r = n > 0
+      ? await this.pool.query('SELECT * FROM runs ORDER BY started_at DESC LIMIT $1', [n])
+      : await this.pool.query('SELECT * FROM runs ORDER BY started_at DESC');
     return r.rows.map(runFromRow);
+  }
+
+  async getRun(runId) {
+    if (!runId) return null;
+    const r = await this.pool.query('SELECT * FROM runs WHERE run_id=$1', [runId]);
+    return runFromRow(r.rows[0]);
   }
 
   async listLeads(filters = {}) {
@@ -473,6 +621,12 @@ class PgStore {
     }
     const r = await this.pool.query(q, vals);
     return r.rows.map(leadFromRow);
+  }
+
+  /** 检索比对：返回某次检索（run）相对检索前库内已有数据新出现的线索（run_leads.change_type='created'）。 */
+  async listRunNewLeads(runId, limit = 0) {
+    if (!runId) return [];
+    return this.listLeads({ runId, limit });
   }
 
   async getStats() {
@@ -545,8 +699,9 @@ export async function ingestObservation(store, raw, ctx = {}) {
   if (raw.hasOpeningEvidence === false) { openingEvidence = ''; }
   const openingScore = openingStatus === 'opened' ? 100 : (openingStatus === 'unknown' ? 0 : Number(info.score) || 50);
   const openingCandidate = openingStatus === 'opened' ? 1 : 0;
-  const key = dedupeKey(name, city, province);
-  let lead = await store.getLeadByDedupeKey(key);
+  const keys = dedupeKeys(name, city, province);
+  const key = keys[0] || dedupeKey(name, city, province);
+  let lead = await store.findLeadByKeys(keys);
   const created = !lead;
 
   if (created) {
@@ -600,6 +755,8 @@ export async function ingestObservation(store, raw, ctx = {}) {
     lead.isNewOpening = lead.isNew && lead.openingCandidate ? 1 : 0;
     lead.status = statusOf(lead.isNew, lead.openingCandidate);
   }
+
+  if (!created) await store.addLeadKey(key, lead.leadId);
 
   const observation = {
     obsId: idOf('obs', runId, source, sourceItemId),

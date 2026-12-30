@@ -9,6 +9,22 @@ export const LEAD_HEADERS = [
   '首次发现时间', '最近发现时间', '出现次数', '备注',
 ];
 
+export const NEW_RUN_HEADER = '本次新增轮次';
+
+export function newDataHeaders() {
+  return LEAD_HEADERS.map((h) => (h === '是否新发现' ? '本次新增' : h)).concat(NEW_RUN_HEADER);
+}
+
+function newDataRow(lead, runId) {
+  const row = leadToRow(lead);
+  if (runId) {
+    // 新增导出不再复用粘性的 is_new 字段，而是按本轮 run_leads.change_type='created' 的集合标为本次新增
+    row[7] = '是';
+    row.push(runId);
+  }
+  return row;
+}
+
 export function openingStatusLabel(status) {
   return ({
     opened: '近期已开业', upcoming: '即将开业/筹备中（未计入候选）',
@@ -45,20 +61,26 @@ export function csvEscape(v) {
   return s;
 }
 
-export function leadsCsv(leads) {
-  const lines = [LEAD_HEADERS.map(csvEscape).join(',')];
-  for (const l of leads) lines.push(leadToRow(l).map(csvEscape).join(','));
+export function leadsCsv(leads, options = {}) {
+  const runId = options.runId || '';
+  const headers = runId ? newDataHeaders() : LEAD_HEADERS;
+  const lines = [headers.map(csvEscape).join(',')];
+  for (const l of leads) {
+    lines.push(newDataRow(l, runId).map(csvEscape).join(','));
+  }
   return `\uFEFF${lines.join('\r\n')}\r\n`;
 }
 
-export function exportLeads(leads, outDir, stem = '酒店线索') {
+export function exportLeads(leads, outDir, stem = '酒店线索', options = {}) {
   fs.mkdirSync(outDir, { recursive: true });
   const base = path.join(outDir, stem);
-  const rows = leads.map(leadToRow);
+  const runId = options.runId || '';
+  const headers = runId ? newDataHeaders() : LEAD_HEADERS;
+  const rows = leads.map((l) => newDataRow(l, runId));
   const csvPath = `${base}.csv`;
   const xlsxPath = `${base}.xlsx`;
-  fs.writeFileSync(csvPath, leadsCsv(leads), 'utf8');
-  const xlsx = buildXlsx(rows, LEAD_HEADERS, '酒店线索');
+  fs.writeFileSync(csvPath, leadsCsv(leads, runId ? { runId } : {}), 'utf8');
+  const xlsx = buildXlsx(rows, headers, runId ? '新增数据' : '酒店线索');
   fs.writeFileSync(xlsxPath, buildZip(xlsx.entries, { level: 6 }));
   return { files: [csvPath, xlsxPath], csvPath, xlsxPath, rows: leads.length };
 }
